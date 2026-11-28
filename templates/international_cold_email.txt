@@ -1,0 +1,16 @@
+Subject: Summer Research Internship Inquiry ([Month–Month 2026]) — [Your Research Focus]
+
+Dear Prof. [Last Name],
+
+I am [Your Full Name], a [3rd-Year B.Tech / Master's] student in [Major] at [Your University] (GPA: [X.X/10 or 3.X/4.0]). I am writing to inquire about a funded remote or onsite summer research internship in the [Lab Name] at [University / Institute].
+
+I recently read your group's paper "[Specific Paper Title]" (specifically your approach to [technical detail]) and built a related open-source benchmark:
+• [Project Name]: [Concrete result e.g. 28% speedup / reproduced baseline with unit tests — GitHub/arXiv Link]
+
+I am preparing to apply via [Program Name e.g. ETH SSRF / Mitacs / Self-Funded Lab Route] and would be honored to contribute for [8–12 weeks]. My 1-page Academic CV and transcripts are attached.
+
+Thank you for your time.
+
+Best regards,
+[Your Name]
+[GitHub] | [Google Scholar / Website] | [LinkedIn]

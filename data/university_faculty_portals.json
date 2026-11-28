@@ -1,0 +1,44 @@
+[
+  {
+    "university": "ETH Zurich (Dept. of Computer Science & D-ITET)",
+    "country": "Switzerland",
+    "window": "Nov 01 - Dec 15 (SSRF) & Direct PI Labs",
+    "directory_url": "https://inf.ethz.ch/people/faculty.html",
+    "tip": "Pair SSRF portal submission with strong GitHub code links and concise project PDF."
+  },
+  {
+    "university": "EPFL (School of Computer & Communication Sciences)",
+    "country": "Switzerland",
+    "window": "Nov - Jan 31 (Summer@EPFL)",
+    "directory_url": "https://www.epfl.ch/schools/ic/research/laboratories/",
+    "tip": "Name 2–3 exact EPFL IC labs inside your application ranking for highest matching odds."
+  },
+  {
+    "university": "Max Planck Institutes (MPI-IS, MPI-INF, MPI-SWS)",
+    "country": "Germany",
+    "window": "Oct - Jan (Summer) + Rolling Direct Labs",
+    "directory_url": "https://www.mpg.de/institutes",
+    "tip": "Direct cold emails to Postdocs & Group Leaders work exceptionally well outside main cycles."
+  },
+  {
+    "university": "OIST (Okinawa Institute of Science & Technology)",
+    "country": "Japan",
+    "window": "Apr (Fall Intake) & Oct (Spring Intake)",
+    "directory_url": "https://www.oist.jp/research/research-units",
+    "tip": "Browse specific Research Units first and state clearly which unit's methods you want to apply."
+  },
+  {
+    "university": "MIT CSAIL & Stanford AI Lab",
+    "country": "USA",
+    "window": "Sep - Jan (Direct Research Funding / MISTI)",
+    "directory_url": "https://www.csail.mit.edu/people",
+    "tip": "Check whether your home university has an exchange MOU or external scholarship sponsor (e.g., SN Bose / Fulbright / Khorana)."
+  },
+  {
+    "university": "NUS School of Computing & NTU SCSE",
+    "country": "Singapore",
+    "window": "Nov - Feb (SERIUS / NTU India Connect / Direct PIs)",
+    "directory_url": "https://www.comp.nus.edu.sg/about/depts/cs/faculty/",
+    "tip": "High acceptance for Asian undergrads when backed by strong benchmarks or arXiv preprints."
+  }
+]

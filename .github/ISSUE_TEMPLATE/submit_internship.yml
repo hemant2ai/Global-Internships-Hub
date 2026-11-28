@@ -1,0 +1,100 @@
+name: Submit International Internship or Fellowship
+description: Add a Top University lab, UN/NGO program, Foreign Government traineeship, or Tech company internship.
+title: "[Global Opportunity]: "
+labels: ["global-submission"]
+body:
+  - type: input
+    id: org
+    attributes:
+      label: Organization / University / Agency
+      placeholder: "ETH Zurich / UNESCO / European Space Agency"
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Program / Internship Title
+      placeholder: "Summer Research Fellowship 2026"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Top Universities & Labs
+        - UN & Top NGOs
+        - Global Govts & Agencies
+        - Private Tech & Quant
+    validations:
+      required: true
+  - type: dropdown
+    id: region
+    attributes:
+      label: Region
+      options: [Europe, North America, Asia-Pacific, UK, Global / Remote]
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      placeholder: "Zurich (Switzerland) / Remote"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options: [Onsite, Hybrid, Remote]
+    validations:
+      required: true
+  - type: input
+    id: visa
+    attributes:
+      label: Visa / Citizenship Eligibility
+      placeholder: "Open Globally (Visa Arranged)"
+    validations:
+      required: true
+  - type: input
+    id: domain
+    attributes:
+      label: Domain / Field
+      placeholder: "AI / Policy / Finance / Biology"
+    validations:
+      required: false
+  - type: input
+    id: eligibility
+    attributes:
+      label: Academic Eligibility
+      placeholder: "UG / Masters / PhD"
+    validations:
+      required: false
+  - type: input
+    id: window
+    attributes:
+      label: Open Window / Months
+      placeholder: "Nov - Jan / Year-Round"
+    validations:
+      required: false
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline (YYYY-MM-DD / Seasonal / Rolling)
+      placeholder: "Seasonal"
+    validations:
+      required: false
+  - type: input
+    id: funding
+    attributes:
+      label: Funding / Stipend
+      placeholder: "Fully Funded (Stipend + Housing + Flight)"
+    validations:
+      required: false
+  - type: input
+    id: link
+    attributes:
+      label: Official Application Link (https://...)
+      placeholder: "https://example.org/apply"
+    validations:
+      required: true

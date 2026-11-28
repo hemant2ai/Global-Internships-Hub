@@ -1,0 +1,14 @@
+MOTIVATION LETTER TEMPLATE — UN / UNDP / WHO / WORLD BANK / EU BLUE BOOK
+------------------------------------------------------------------------
+
+Dear Hiring Committee / Selection Panel,
+
+I am applying for the [Internship Title] within the [Unit / Division e.g. Digital Governance / Macroeconomic Policy Division] at [Organization Name]. Currently completing my [Degree & Major] at [University], I combine strong quantitative training ([Python / R / Econometrics / International Law]) with direct execution on [specific public-good/policy dataset or project].
+
+Specifically, in [Project / Prior Role], I analyzed [X dataset / policy brief] across [Region/Topic], uncovering [specific measurable insight]. This matches [Organization]'s current initiative on [Program / Report Name, e.g. UNDP Human Development Report / WHO Digital Health].
+
+As an applicant fluent in [Languages], comfortable across multicultural teams, and available full-time from [Start Date] to [End Date], I am eager to support [Organization]'s mission with rigor and reliability.
+
+Sincerely,
+[Your Name]
+[Country of Citizenship] | [LinkedIn] | [Portfolio Link]

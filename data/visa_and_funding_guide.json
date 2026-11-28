@@ -1,0 +1,26 @@
+[
+  {
+    "track": "Fully Funded Fellowships (ETH / EPFL / CERN / OIST / Mitacs / METI Japan)",
+    "visa_path": "Host institute issues official invitation / research hosting agreement (J-1, Swiss Canton Permit, Japanese CoE, Canadian Mitacs Work Permit).",
+    "english_test": "Usually NO paid IELTS/TOEFL required — university proof of English-medium instruction suffices.",
+    "timeline_warning": "Apply 5–7 months early (Nov–Jan for Summer; Apr/Oct for OIST) so passport & embassy visa stamping finish cleanly."
+  },
+  {
+    "track": "UN Agencies & Multilaterals (UNDP / WHO / World Bank / IMF / ADB / WTO)",
+    "visa_path": "Official organization-sponsored G-4 (USA) or UN Carte de Légitimation (Geneva/Vienna) — never apply on tourist visas.",
+    "english_test": "Fluent written English required; UN Secretariat wants a second official UN language (French/Spanish/Arabic) as a strong plus.",
+    "timeline_warning": "Always verify PAID vs UNPAID status first: UNDP, UN Women, WHO (allowance), World Bank, IMF, and ADB pay interns; core UN Secretariat usually does not."
+  },
+  {
+    "track": "Country-Restricted Traps to Check Early (DAAD RISE Germany / NASA OSTEM / CSIRO)",
+    "visa_path": "Strictly restricted by citizenship or local university enrollment — do not spend days drafting SOPs before reading eligibility fine print.",
+    "english_test": "Check nationality rules first: e.g., non-US students should target NASA I2 partner routes or ESA Cooperating States rather than US-only NASA OSTEM.",
+    "timeline_warning": "Always verify 'Open Globally' vs 'Partner Countries Only' tags right inside the portal filter."
+  },
+  {
+    "track": "Zero-Visa Global Remote Fellowships (GSoC / LFX / Outreachy / MLH)",
+    "visa_path": "No embassy visit or passport stamping required — stipends pay out digitally worldwide via Payoneer/Wise/crypto.",
+    "english_test": "Demonstrated through GitHub PRs, issue discussions, and a clear technical proposal Markdown doc.",
+    "timeline_warning": "Start landing 2-3 Pull Requests 6–8 weeks BEFORE official March/February application windows."
+  }
+]

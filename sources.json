@@ -1,0 +1,30 @@
+{
+  "greenhouse_boards": [
+    { "slug": "stripe", "organization": "Stripe", "category": "Private Tech & Quant", "domain": "Fintech / Distributed Systems" },
+    { "slug": "databricks", "organization": "Databricks", "category": "Private Tech & Quant", "domain": "Data & AI" },
+    { "slug": "figma", "organization": "Figma", "category": "Private Tech & Quant", "domain": "Design / Web Infrastructure" },
+    { "slug": "cloudflare", "organization": "Cloudflare", "category": "Private Tech & Quant", "domain": "Edge Cloud & Security" },
+    { "slug": "datadog", "organization": "Datadog", "category": "Private Tech & Quant", "domain": "Cloud Observability" },
+    { "slug": "mongodb", "organization": "MongoDB", "category": "Private Tech & Quant", "domain": "Databases / Distributed Cloud" },
+    { "slug": "coinbase", "organization": "Coinbase", "category": "Private Tech & Quant", "domain": "FinTech / Web3" },
+    { "slug": "gitlab", "organization": "GitLab", "category": "Private Tech & Quant", "domain": "Remote DevSecOps" },
+    { "slug": "canonical", "organization": "Canonical", "category": "Private Tech & Quant", "domain": "Open Source / Linux" },
+    { "slug": "elastic", "organization": "Elastic", "category": "Private Tech & Quant", "domain": "Search & AI" },
+    { "slug": "twilio", "organization": "Twilio", "category": "Private Tech & Quant", "domain": "Cloud APIs" },
+    { "slug": "rubrik", "organization": "Rubrik", "category": "Private Tech & Quant", "domain": "Zero-Trust Cloud Security" }
+  ],
+  "lever_boards": [
+    { "slug": "spotify", "organization": "Spotify", "category": "Private Tech & Quant", "domain": "Consumer Tech & Audio ML" }
+  ],
+  "ashby_boards": [
+    { "slug": "notion", "organization": "Notion", "category": "Private Tech & Quant", "domain": "Productivity / Software" },
+    { "slug": "linear", "organization": "Linear", "category": "Private Tech & Quant", "domain": "Developer Tools" },
+    { "slug": "supabase", "organization": "Supabase", "category": "Private Tech & Quant", "domain": "Remote Open-Source Backend" },
+    { "slug": "perplexity", "organization": "Perplexity", "category": "Private Tech & Quant", "domain": "AI Search" },
+    { "slug": "replit", "organization": "Replit", "category": "Private Tech & Quant", "domain": "AI Developer Platforms" }
+  ],
+  "remotive": {
+    "enabled": true,
+    "url": "https://remotive.com/api/remote-jobs?category=software-dev&limit=50"
+  }
+}
