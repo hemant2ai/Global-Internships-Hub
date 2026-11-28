@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:26:18Z",
+  "generated_at": "2026-11-28T18:27:36Z",
   "as_of_date": "2026-11-28",
   "total": 135,
   "paid_count": 134,
@@ -18,9 +18,9 @@
   "region_counts": {
     "Europe": 25,
     "North America": 81,
-    "Asia-Pacific": 11,
+    "Asia-Pacific": 10,
     "Global / Remote": 13,
-    "UK": 5
+    "UK": 6
   },
   "visa_guide": [
     {
@@ -1489,7 +1489,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
       "Region": "North America",
-      "Location": "San Francisco, New York City, Seattle",
+      "Location": "Toronto",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -1497,7 +1497,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8333074",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8333122",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -1557,7 +1557,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
       "Region": "North America",
-      "Location": "Toronto",
+      "Location": "San Francisco, New York City, Seattle",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -1565,7 +1565,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8328664",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8328662",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -1591,15 +1591,15 @@
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
       "Region": "North America",
-      "Location": "Toronto",
+      "Location": "San Francisco, Seattle, New York City",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
       "Open Window": "Live Opening",
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
-      "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8332683",
+      "Perks": "Live Global ATS Opening (Updated 2026-11-23)",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8332681",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -1624,8 +1624,8 @@
       "Program/Role": "Software Engineer, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "Asia-Pacific",
-      "Location": "Singapore",
+      "Region": "UK",
+      "Location": "London",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -1633,7 +1633,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130883",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130867",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -2815,7 +2815,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Cloud Observability",
       "Region": "Europe",
-      "Location": "Paris, France",
+      "Location": "Madrid, Spain",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -2823,7 +2823,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-05)",
-      "Application Link": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+      "Application Link": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [

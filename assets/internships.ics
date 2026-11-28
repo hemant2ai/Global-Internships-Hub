@@ -1,278 +1,278 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//Global-Internships-Hub//EN
-CALSCALE:GREGORIAN
-X-WR-CALNAME:Global Internships & Fellowships Deadlines
-BEGIN:VEVENT
-UID:global-intern-1-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] CERN - Summer Student & Openlab Programme
-DESCRIPTION:Funding: Fully Funded (CHF ~90/day + Travel + Insurance) | Visa: Open Globally (Member & Non-Member Quotas) | Portal: https://careers.cern
-URL:https://careers.cern
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-2-20261101@hemant2ai
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261101
-SUMMARY:[Apply Window] ETH Zurich - Student Summer Research Fellowship (CS)
-DESCRIPTION:Funding: Fully Funded (CHF ~4000 Total + Travel + Visa) | Visa: Open Globally (Visa Support Provided) | Portal: https://inf.ethz.ch/studies/summer-research-fellowship.html
-URL:https://inf.ethz.ch/studies/summer-research-fellowship.html
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-3-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] EPFL - Summer@EPFL & Life Sciences SSRP
-DESCRIPTION:Funding: Fully Funded (CHF 1700/mo + Housing + Flight) | Visa: Open Globally (All Nationalities Eligible) | Portal: https://summer.epfl.ch
-URL:https://summer.epfl.ch
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-4-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] Mitacs - Mitacs Globalink Research Internship (GRI)
-DESCRIPTION:Funding: Fully Funded (Airfare + Stipend + Housing Support) | Visa: Open to Eligible Partner Countries (Incl. India/Brazil/Mexico/UK/Germany) | Portal: https://www.mitacs.ca
-URL:https://www.mitacs.ca
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-5-20260401@hemant2ai
-DTSTART;VALUE=DATE:20260401
-DTEND;VALUE=DATE:20260401
-SUMMARY:[Apply Window] OIST (Okinawa Inst. of Science & Tech) - OIST Research Internship Programme
-DESCRIPTION:Funding: Fully Funded (JPY 2400/day + Free Apartment + Flight) | Visa: Open Globally (Visa & Flight Arranged) | Portal: https://www.oist.jp/admissions/research-internships
-URL:https://www.oist.jp/admissions/research-internships
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-8-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Caltech - SURF & WAVE Research Fellowships
-DESCRIPTION:Funding: Fully Funded (USD 7000 - 7740 Total) | Visa: Open Globally (SURF Sponsor Route Exists) | Portal: https://sfp.caltech.edu
-URL:https://sfp.caltech.edu
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-9-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Amgen Scholars Program - Amgen Scholars Global (Harvard/ETH/Cambridge/UTokyo/NUS)
-DESCRIPTION:Funding: Fully Funded (Stipend + Housing + Flights + Symposium) | Visa: Regional Quotas (Asia Track Open Across Asia; EU Track Across Europe) | Portal: https://amgenscholars.com
-URL:https://amgenscholars.com
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-10-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] University of Tokyo - UTRIP (Research Internship Program)
-DESCRIPTION:Funding: Fully Funded (Stipend + Travel + Housing) | Visa: Open Globally (Non-Japanese Universities) | Portal: https://www.s.u-tokyo.ac.jp/en/utrip
-URL:https://www.s.u-tokyo.ac.jp/en/utrip
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-11-20261101@hemant2ai
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261101
-SUMMARY:[Apply Window] DAAD Germany - DAAD RISE Germany & RISE Worldwide
-DESCRIPTION:Funding: Fully Funded (EUR ~934/mo + Health/Travel) | Visa: RISE Germany: US/Canada/UK/Ireland Citizen or Student | Portal: https://www.daad.de/rise/en/rise-germany
-URL:https://www.daad.de/rise/en/rise-germany
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-12-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] KAIST & SNU (South Korea) - KAIST Global Summer Research / GKS Fellowship
-DESCRIPTION:Funding: Paid (KRW Living Allowance + Housing Varies) | Visa: Open Globally (ASEAN/India/Global Programs) | Portal: https://www.kaist.ac.kr
-URL:https://www.kaist.ac.kr
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-13-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] NUS & NTU (Singapore) - SERIUS / NTU India Connect & Global Research
-DESCRIPTION:Funding: Paid (SGD 1500+/mo or Housing Subsidy) | Visa: Open to Partner Univs & International Applicants | Portal: https://www.nus.edu.sg
-URL:https://www.nus.edu.sg
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-14-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Academia Sinica & NTHU (Taiwan) - TIGP-IIP (International Internship Program)
-DESCRIPTION:Funding: Fully Funded (NTD 30000/mo + Roundtrip Airfare) | Visa: Open Globally (English Taught) | Portal: https://tigp.sinica.edu.tw
-URL:https://tigp.sinica.edu.tw
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-15-20260701@hemant2ai
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20260701
-SUMMARY:[Apply Window] CSIRO (Australia) - CSIRO Vacation Scholarships & Research Internships
-DESCRIPTION:Funding: Paid (AUD ~1600/fortnight) | Visa: Primarily Aus/NZ Citizens & Residents (Check PhD Scholarships) | Portal: https://www.csiro.au
-URL:https://www.csiro.au
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-16-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] University of Oxford & Cambridge - Summer Research & Turing / Laidlaw Programmes
-DESCRIPTION:Funding: Paid / Grant Varies by Dept | Visa: Varies by Host Lab (Direct PI + College Funding) | Portal: https://www.ox.ac.uk
-URL:https://www.ox.ac.uk
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-19-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] World Bank Group (WBG) - WBG Pioneers / Bank Internship Program
-DESCRIPTION:Funding: Paid (Competitive Hourly USD Salary + Travel Allowance) | Visa: Open Globally (Member Country Citizens Eligible) | Portal: https://www.worldbank.org/en/about/careers/talent-programs
-URL:https://www.worldbank.org/en/about/careers/talent-programs
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-20-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] International Monetary Fund (IMF) - IMF Fund Internship Program (FIP)
-DESCRIPTION:Funding: Paid (USD ~7000+/mo + Roundtrip Airfare) | Visa: Open Globally (Member Country Citizens Eligible) | Portal: https://www.imf.org/en/About/Recruitment
-URL:https://www.imf.org/en/About/Recruitment
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-22-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Asian Development Bank (ADB) - ADB Internship Program
-DESCRIPTION:Funding: Paid (USD Stipend + Return Airfare Contribution) | Visa: Open to Citizens of ADB Member Countries | Portal: https://www.adb.org/work-with-us/careers/internship-program
-URL:https://www.adb.org/work-with-us/careers/internship-program
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-27-20260901@hemant2ai
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260901
-SUMMARY:[Apply Window] Gates Foundation & PATH Global - Global Health & Development Internships
-DESCRIPTION:Funding: Paid (USD $28-$45/hr Competitive US Stipend) | Visa: University Students (Check Country Track) | Portal: https://www.gatesfoundation.org/about/careers
-URL:https://www.gatesfoundation.org/about/careers
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-29-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] European Commission - EU Blue Book Traineeship
-DESCRIPTION:Funding: Paid (EUR ~1538/month + Travel Reimbursement) | Visa: Primarily EU Nationals + Limited Non-EU Quotas | Portal: https://traineeships.ec.europa.eu
-URL:https://traineeships.ec.europa.eu
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-30-20260501@hemant2ai
-DTSTART;VALUE=DATE:20260501
-DTEND;VALUE=DATE:20260501
-SUMMARY:[Apply Window] European Parliament - Schuman Traineeships
-DESCRIPTION:Funding: Paid (EUR ~1700+/month) | Visa: EU Nationals Primarily + Limited Non-EU Quota | Portal: https://ep-stages.gestmax.eu
-URL:https://ep-stages.gestmax.eu
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-31-20261101@hemant2ai
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261101
-SUMMARY:[Apply Window] European Space Agency (ESA) - ESA Student Internship Programme
-DESCRIPTION:Funding: Paid (Monthly Allowance + Travel Reimbursement) | Visa: Citizens of ESA Member / Associate / Cooperating States | Portal: https://jobs.esa.int
-URL:https://jobs.esa.int
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-32-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] NASA (USA) - NASA International Internship (NASA I2) & OSTEM
-DESCRIPTION:Funding: Paid / Country Agency Supported | Visa: OSTEM: US Citizens | NASA I2: Partner Country Agencies Only | Portal: https://stemgateway.nasa.gov
-URL:https://stemgateway.nasa.gov
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-33-20260501@hemant2ai
-DTSTART;VALUE=DATE:20260501
-DTEND;VALUE=DATE:20260501
-SUMMARY:[Apply Window] Government of Japan (METI) - METI Government of Japan International Internship
-DESCRIPTION:Funding: Fully Funded (JPY Stipend + Roundtrip Flight + Housing) | Visa: Open to Developing / Partner Country Students (Very Popular globally) | Portal: https://internshipprogram.go.jp/english
-URL:https://internshipprogram.go.jp/english
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-34-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] Alan Turing Institute (UK) - Turing Enrichment & Data Science Internships
-DESCRIPTION:Funding: Paid (Living Grant / Top-Up Bursary) | Visa: Varies by Visa Route & UK University Enrollment | Portal: https://www.turing.ac.uk/work-turing/studentships
-URL:https://www.turing.ac.uk/work-turing/studentships
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-35-20260301@hemant2ai
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260301
-SUMMARY:[Apply Window] Google - Google Summer of Code (GSoC) & Global STEP/SWE
-DESCRIPTION:Funding: Paid (USD 1500-6000 GSoC; USD 40-65/hr US SWE) | Visa: No Visa Needed for GSoC (Global 18+) | Portal: https://summerofcode.withgoogle.com
-URL:https://summerofcode.withgoogle.com
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-36-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] Linux Foundation - LFX Mentorship Program
-DESCRIPTION:Funding: Paid (USD 3000 - 6600 PPP Adjusted) | Visa: No Visa Needed (Open Globally) | Portal: https://lfx.linuxfoundation.org/tools/mentorship
-URL:https://lfx.linuxfoundation.org/tools/mentorship
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-37-20260201@hemant2ai
-DTSTART;VALUE=DATE:20260201
-DTEND;VALUE=DATE:20260201
-SUMMARY:[Apply Window] Outreachy - Outreachy Remote Open-Source Internships
-DESCRIPTION:Funding: Paid (USD 7000 Flat Stipend Worldwide) | Visa: No Visa Needed (Underrepresented Tech Groups Globally) | Portal: https://www.outreachy.org
-URL:https://www.outreachy.org
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-39-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] Jane Street - Quant Trader / Software Engineer Global Internship
-DESCRIPTION:Funding: Paid (USD $200k+ Pro-Rated Annual Base + Housing) | Visa: Full International Visa Sponsorship Provided | Portal: https://www.janestreet.com/join-jane-street/internships
-URL:https://www.janestreet.com/join-jane-street/internships
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-40-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] Citadel & IMC Trading - Quant Research & Trading Global Internships
-DESCRIPTION:Funding: Paid (USD $10000 - $20000/month + Housing) | Visa: Visa Sponsorship Provided Across Hubs | Portal: https://www.citadel.com/careers/students
-URL:https://www.citadel.com/careers/students
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-41-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] Microsoft Global - Microsoft Explore / Software & Research Internships
-DESCRIPTION:Funding: Paid (Competitive Salary + Relocation Package) | Visa: Regional Campus Hiring + Relocation/Visa Support | Portal: https://careers.microsoft.com/students
-URL:https://careers.microsoft.com/students
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-42-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] NVIDIA Global - NVIDIA Deep Learning / Hardware / Robotics Intern
-DESCRIPTION:Funding: Paid (USD $45-$65/hr + Housing Support) | Visa: Global Hubs + Visa Support for Top Talent | Portal: https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting
-URL:https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-43-20260801@hemant2ai
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260801
-SUMMARY:[Apply Window] McKinsey / BCG / Bain - Global Summer Business Analyst & Associate Intern
-DESCRIPTION:Funding: Paid (Top Global Consulting Stipend Rate) | Visa: Country Language Fluency & Local Recruiting Rules Vary | Portal: https://www.mckinsey.com/careers/students
-URL:https://www.mckinsey.com/careers/students
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-44-20260701@hemant2ai
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20260701
-SUMMARY:[Apply Window] Goldman Sachs Global - Summer Analyst (Engineering / Investment Banking)
-DESCRIPTION:Funding: Paid (Full Pro-Rated Analyst Salary) | Visa: Regional Work Authorization / Visa Rules Vary by Desk | Portal: https://www.goldmansachs.com/careers/students
-URL:https://www.goldmansachs.com/careers/students
-END:VEVENT
-BEGIN:VEVENT
-UID:global-intern-45-20260101@hemant2ai
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260101
-SUMMARY:[Apply Window] CERN Openlab - CERN Openlab Summer Student Programme
-DESCRIPTION:Funding: Fully Funded (CHF ~90/day + Travel Support) | Visa: Open Globally (All Nationalities Welcome!) | Portal: https://openlab.cern/education
-URL:https://openlab.cern/education
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Global-Internships-Hub//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Global Internships & Fellowships Deadlines
+BEGIN:VEVENT
+UID:global-intern-1-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] CERN - Summer Student & Openlab Programme
+DESCRIPTION:Funding: Fully Funded (CHF ~90/day + Travel + Insurance) | Visa: Open Globally (Member & Non-Member Quotas) | Portal: https://careers.cern
+URL:https://careers.cern
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-2-20261101@hemant2ai
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261101
+SUMMARY:[Apply Window] ETH Zurich - Student Summer Research Fellowship (CS)
+DESCRIPTION:Funding: Fully Funded (CHF ~4000 Total + Travel + Visa) | Visa: Open Globally (Visa Support Provided) | Portal: https://inf.ethz.ch/studies/summer-research-fellowship.html
+URL:https://inf.ethz.ch/studies/summer-research-fellowship.html
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-3-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] EPFL - Summer@EPFL & Life Sciences SSRP
+DESCRIPTION:Funding: Fully Funded (CHF 1700/mo + Housing + Flight) | Visa: Open Globally (All Nationalities Eligible) | Portal: https://summer.epfl.ch
+URL:https://summer.epfl.ch
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-4-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] Mitacs - Mitacs Globalink Research Internship (GRI)
+DESCRIPTION:Funding: Fully Funded (Airfare + Stipend + Housing Support) | Visa: Open to Eligible Partner Countries (Incl. India/Brazil/Mexico/UK/Germany) | Portal: https://www.mitacs.ca
+URL:https://www.mitacs.ca
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-5-20260401@hemant2ai
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260401
+SUMMARY:[Apply Window] OIST (Okinawa Inst. of Science & Tech) - OIST Research Internship Programme
+DESCRIPTION:Funding: Fully Funded (JPY 2400/day + Free Apartment + Flight) | Visa: Open Globally (Visa & Flight Arranged) | Portal: https://www.oist.jp/admissions/research-internships
+URL:https://www.oist.jp/admissions/research-internships
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-8-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Caltech - SURF & WAVE Research Fellowships
+DESCRIPTION:Funding: Fully Funded (USD 7000 - 7740 Total) | Visa: Open Globally (SURF Sponsor Route Exists) | Portal: https://sfp.caltech.edu
+URL:https://sfp.caltech.edu
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-9-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Amgen Scholars Program - Amgen Scholars Global (Harvard/ETH/Cambridge/UTokyo/NUS)
+DESCRIPTION:Funding: Fully Funded (Stipend + Housing + Flights + Symposium) | Visa: Regional Quotas (Asia Track Open Across Asia; EU Track Across Europe) | Portal: https://amgenscholars.com
+URL:https://amgenscholars.com
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-10-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] University of Tokyo - UTRIP (Research Internship Program)
+DESCRIPTION:Funding: Fully Funded (Stipend + Travel + Housing) | Visa: Open Globally (Non-Japanese Universities) | Portal: https://www.s.u-tokyo.ac.jp/en/utrip
+URL:https://www.s.u-tokyo.ac.jp/en/utrip
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-11-20261101@hemant2ai
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261101
+SUMMARY:[Apply Window] DAAD Germany - DAAD RISE Germany & RISE Worldwide
+DESCRIPTION:Funding: Fully Funded (EUR ~934/mo + Health/Travel) | Visa: RISE Germany: US/Canada/UK/Ireland Citizen or Student | Portal: https://www.daad.de/rise/en/rise-germany
+URL:https://www.daad.de/rise/en/rise-germany
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-12-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] KAIST & SNU (South Korea) - KAIST Global Summer Research / GKS Fellowship
+DESCRIPTION:Funding: Paid (KRW Living Allowance + Housing Varies) | Visa: Open Globally (ASEAN/India/Global Programs) | Portal: https://www.kaist.ac.kr
+URL:https://www.kaist.ac.kr
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-13-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] NUS & NTU (Singapore) - SERIUS / NTU India Connect & Global Research
+DESCRIPTION:Funding: Paid (SGD 1500+/mo or Housing Subsidy) | Visa: Open to Partner Univs & International Applicants | Portal: https://www.nus.edu.sg
+URL:https://www.nus.edu.sg
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-14-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Academia Sinica & NTHU (Taiwan) - TIGP-IIP (International Internship Program)
+DESCRIPTION:Funding: Fully Funded (NTD 30000/mo + Roundtrip Airfare) | Visa: Open Globally (English Taught) | Portal: https://tigp.sinica.edu.tw
+URL:https://tigp.sinica.edu.tw
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-15-20260701@hemant2ai
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260701
+SUMMARY:[Apply Window] CSIRO (Australia) - CSIRO Vacation Scholarships & Research Internships
+DESCRIPTION:Funding: Paid (AUD ~1600/fortnight) | Visa: Primarily Aus/NZ Citizens & Residents (Check PhD Scholarships) | Portal: https://www.csiro.au
+URL:https://www.csiro.au
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-16-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] University of Oxford & Cambridge - Summer Research & Turing / Laidlaw Programmes
+DESCRIPTION:Funding: Paid / Grant Varies by Dept | Visa: Varies by Host Lab (Direct PI + College Funding) | Portal: https://www.ox.ac.uk
+URL:https://www.ox.ac.uk
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-19-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] World Bank Group (WBG) - WBG Pioneers / Bank Internship Program
+DESCRIPTION:Funding: Paid (Competitive Hourly USD Salary + Travel Allowance) | Visa: Open Globally (Member Country Citizens Eligible) | Portal: https://www.worldbank.org/en/about/careers/talent-programs
+URL:https://www.worldbank.org/en/about/careers/talent-programs
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-20-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] International Monetary Fund (IMF) - IMF Fund Internship Program (FIP)
+DESCRIPTION:Funding: Paid (USD ~7000+/mo + Roundtrip Airfare) | Visa: Open Globally (Member Country Citizens Eligible) | Portal: https://www.imf.org/en/About/Recruitment
+URL:https://www.imf.org/en/About/Recruitment
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-22-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Asian Development Bank (ADB) - ADB Internship Program
+DESCRIPTION:Funding: Paid (USD Stipend + Return Airfare Contribution) | Visa: Open to Citizens of ADB Member Countries | Portal: https://www.adb.org/work-with-us/careers/internship-program
+URL:https://www.adb.org/work-with-us/careers/internship-program
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-27-20260901@hemant2ai
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260901
+SUMMARY:[Apply Window] Gates Foundation & PATH Global - Global Health & Development Internships
+DESCRIPTION:Funding: Paid (USD $28-$45/hr Competitive US Stipend) | Visa: University Students (Check Country Track) | Portal: https://www.gatesfoundation.org/about/careers
+URL:https://www.gatesfoundation.org/about/careers
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-29-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] European Commission - EU Blue Book Traineeship
+DESCRIPTION:Funding: Paid (EUR ~1538/month + Travel Reimbursement) | Visa: Primarily EU Nationals + Limited Non-EU Quotas | Portal: https://traineeships.ec.europa.eu
+URL:https://traineeships.ec.europa.eu
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-30-20260501@hemant2ai
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260501
+SUMMARY:[Apply Window] European Parliament - Schuman Traineeships
+DESCRIPTION:Funding: Paid (EUR ~1700+/month) | Visa: EU Nationals Primarily + Limited Non-EU Quota | Portal: https://ep-stages.gestmax.eu
+URL:https://ep-stages.gestmax.eu
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-31-20261101@hemant2ai
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261101
+SUMMARY:[Apply Window] European Space Agency (ESA) - ESA Student Internship Programme
+DESCRIPTION:Funding: Paid (Monthly Allowance + Travel Reimbursement) | Visa: Citizens of ESA Member / Associate / Cooperating States | Portal: https://jobs.esa.int
+URL:https://jobs.esa.int
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-32-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] NASA (USA) - NASA International Internship (NASA I2) & OSTEM
+DESCRIPTION:Funding: Paid / Country Agency Supported | Visa: OSTEM: US Citizens | NASA I2: Partner Country Agencies Only | Portal: https://stemgateway.nasa.gov
+URL:https://stemgateway.nasa.gov
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-33-20260501@hemant2ai
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260501
+SUMMARY:[Apply Window] Government of Japan (METI) - METI Government of Japan International Internship
+DESCRIPTION:Funding: Fully Funded (JPY Stipend + Roundtrip Flight + Housing) | Visa: Open to Developing / Partner Country Students (Very Popular globally) | Portal: https://internshipprogram.go.jp/english
+URL:https://internshipprogram.go.jp/english
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-34-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] Alan Turing Institute (UK) - Turing Enrichment & Data Science Internships
+DESCRIPTION:Funding: Paid (Living Grant / Top-Up Bursary) | Visa: Varies by Visa Route & UK University Enrollment | Portal: https://www.turing.ac.uk/work-turing/studentships
+URL:https://www.turing.ac.uk/work-turing/studentships
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-35-20260301@hemant2ai
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260301
+SUMMARY:[Apply Window] Google - Google Summer of Code (GSoC) & Global STEP/SWE
+DESCRIPTION:Funding: Paid (USD 1500-6000 GSoC; USD 40-65/hr US SWE) | Visa: No Visa Needed for GSoC (Global 18+) | Portal: https://summerofcode.withgoogle.com
+URL:https://summerofcode.withgoogle.com
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-36-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] Linux Foundation - LFX Mentorship Program
+DESCRIPTION:Funding: Paid (USD 3000 - 6600 PPP Adjusted) | Visa: No Visa Needed (Open Globally) | Portal: https://lfx.linuxfoundation.org/tools/mentorship
+URL:https://lfx.linuxfoundation.org/tools/mentorship
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-37-20260201@hemant2ai
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260201
+SUMMARY:[Apply Window] Outreachy - Outreachy Remote Open-Source Internships
+DESCRIPTION:Funding: Paid (USD 7000 Flat Stipend Worldwide) | Visa: No Visa Needed (Underrepresented Tech Groups Globally) | Portal: https://www.outreachy.org
+URL:https://www.outreachy.org
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-39-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] Jane Street - Quant Trader / Software Engineer Global Internship
+DESCRIPTION:Funding: Paid (USD $200k+ Pro-Rated Annual Base + Housing) | Visa: Full International Visa Sponsorship Provided | Portal: https://www.janestreet.com/join-jane-street/internships
+URL:https://www.janestreet.com/join-jane-street/internships
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-40-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] Citadel & IMC Trading - Quant Research & Trading Global Internships
+DESCRIPTION:Funding: Paid (USD $10000 - $20000/month + Housing) | Visa: Visa Sponsorship Provided Across Hubs | Portal: https://www.citadel.com/careers/students
+URL:https://www.citadel.com/careers/students
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-41-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] Microsoft Global - Microsoft Explore / Software & Research Internships
+DESCRIPTION:Funding: Paid (Competitive Salary + Relocation Package) | Visa: Regional Campus Hiring + Relocation/Visa Support | Portal: https://careers.microsoft.com/students
+URL:https://careers.microsoft.com/students
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-42-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] NVIDIA Global - NVIDIA Deep Learning / Hardware / Robotics Intern
+DESCRIPTION:Funding: Paid (USD $45-$65/hr + Housing Support) | Visa: Global Hubs + Visa Support for Top Talent | Portal: https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting
+URL:https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-43-20260801@hemant2ai
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Apply Window] McKinsey / BCG / Bain - Global Summer Business Analyst & Associate Intern
+DESCRIPTION:Funding: Paid (Top Global Consulting Stipend Rate) | Visa: Country Language Fluency & Local Recruiting Rules Vary | Portal: https://www.mckinsey.com/careers/students
+URL:https://www.mckinsey.com/careers/students
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-44-20260701@hemant2ai
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260701
+SUMMARY:[Apply Window] Goldman Sachs Global - Summer Analyst (Engineering / Investment Banking)
+DESCRIPTION:Funding: Paid (Full Pro-Rated Analyst Salary) | Visa: Regional Work Authorization / Visa Rules Vary by Desk | Portal: https://www.goldmansachs.com/careers/students
+URL:https://www.goldmansachs.com/careers/students
+END:VEVENT
+BEGIN:VEVENT
+UID:global-intern-45-20260101@hemant2ai
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260101
+SUMMARY:[Apply Window] CERN Openlab - CERN Openlab Summer Student Programme
+DESCRIPTION:Funding: Fully Funded (CHF ~90/day + Travel Support) | Visa: Open Globally (All Nationalities Welcome!) | Portal: https://openlab.cern/education
+URL:https://openlab.cern/education
+END:VEVENT
+END:VCALENDAR
