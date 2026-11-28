@@ -216,6 +216,35 @@ def _load_templates(t_dir: Path = TEMPLATES_DIR) -> list[dict[str, str]]:
     ]
 
 
+def infer_degree_levels(elig_text: str) -> list[str]:
+    low = (elig_text or "").lower()
+    levels: list[str] = []
+    if any(k in low for k in ("ug", "b.sc", "b.tech", "bachelor", "undergrad", "sophomore", "junior", "senior", "2+", "3+", "all students", "universit", "credits")):
+        levels.append("UG")
+    if any(k in low for k in ("pg", "master", "m.sc", "m.tech", "graduate", "mba")):
+        levels.append("Masters")
+    if "phd" in low or "doctoral" in low:
+        levels.append("PhD")
+    if any(k in low for k in ("recent grad", "graduates")):
+        levels.append("Recent Grad")
+    return levels or ["UG", "Masters"]
+
+
+def infer_domain_group(domain_text: str) -> str:
+    low = (domain_text or "").lower()
+    if any(k in low for k in ("ai", "ml", "computer science", "cs", "cyber", "cloud", "software", "data", "security", "informatics", "open source", "rust", "api")):
+        return "AI, CS & Data"
+    if any(k in low for k in ("physics", "quantum", "space", "aerospace", "robotics", "planetary", "particle", "math")):
+        return "Physics, Space & Robotics"
+    if any(k in low for k in ("bio", "health", "medicine", "neuro", "life science", "epidemiology", "marine", "climate")):
+        return "Bio, Health & Climate"
+    if any(k in low for k in ("policy", "law", "economics", "human", "trade", "diplomacy", "development")):
+        return "Policy, Econ & Law"
+    if any(k in low for k in ("quant", "finance", "consulting", "strategy", "banking")):
+        return "Quant, Finance & Strategy"
+    return "Engineering & Interdisciplinary"
+
+
 def write_json_export(rows: list[dict[str, str]], json_path: Path = JSON_PATH, today: date | None = None) -> dict[str, Any]:
     ref = today or datetime.now(timezone.utc).date()
     cat_counts = Counter(r["Category"] for r in rows)
@@ -225,13 +254,19 @@ def write_json_export(rows: list[dict[str, str]], json_path: Path = JSON_PATH, t
     fully_funded_count = sum(1 for r in rows if is_fully_funded(r["Funding/Stipend"]))
 
     enriched: list[dict[str, Any]] = []
+    domain_counts: Counter[str] = Counter()
     for r in rows:
+        d_group = infer_domain_group(r.get("Domain", ""))
+        domain_counts[d_group] += 1
         enriched.append(
             {
                 **r,
                 "open_months": parse_open_months(r.get("Open Window", "")),
                 "is_paid": is_paid(r["Funding/Stipend"]),
                 "is_fully_funded": is_fully_funded(r["Funding/Stipend"]),
+                "degree_levels": infer_degree_levels(r.get("Eligibility", "")),
+                "domain_group": d_group,
+                "no_ielts_friendly": "no ielts" in f"{r.get('Eligibility','')} {r.get('Perks','')}".lower() or "open globally" in r.get("Visa/Citizenship Rule", "").lower(),
             }
         )
 
@@ -244,6 +279,7 @@ def write_json_export(rows: list[dict[str, str]], json_path: Path = JSON_PATH, t
         "status_counts": dict(st_counts),
         "category_counts": dict(cat_counts),
         "region_counts": dict(reg_counts),
+        "domain_counts": dict(domain_counts),
         "visa_guide": _load_json_list(VISA_PATH),
         "faculty_portals": _load_json_list(FACULTY_PATH),
         "templates": _load_templates(),
@@ -279,7 +315,7 @@ def update_readme(rows: list[dict[str, str]], payload: dict[str, Any], readme_pa
     cat_lines = [
         "| Category | Count | Key Institutions |",
         "|---|---:|---|",
-        f"| **Top Universities & Labs** | {cats.get('Top Universities & Labs', 0)} | CERN, ETH Zurich, EPFL, Mitacs Canada, OIST Japan, Max Planck, Caltech, Amgen, UTokyo, NUS/NTU, Oxford |",
+        f"| **Top Universities & Labs** | {cats.get('Top Universities & Labs', 0)} | CERN, ETH Zurich, EPFL, INSAIT, CISPA, Aalto, DESY, INRIA, Max Planck, ISTA, CMU RISS, Caltech, WHOI, LPI, Mitacs, KAUST, MBZUAI, OIST, NII, UTokyo, Kyoto, A*STAR SIPGA, NUS/NTU, CUHK/HKUST/HKU, Westlake, Tsinghua, Amgen Scholars |",
         f"| **UN & Top NGOs** | {cats.get('UN & Top NGOs', 0)} | UNDP, UN Women, World Bank, IMF, WHO, ADB, OECD, WTO, Amnesty, HRW, WWF, Gates Foundation, MSF |",
         f"| **Global Govts & Agencies** | {cats.get('Global Govts & Agencies', 0)} | EU Blue Book, European Parliament Schuman, ESA Space, NASA I², METI Japan, Alan Turing Institute UK |",
         f"| **Private Tech & Quant** | {cats.get('Private Tech & Quant', 0)} | Google, Microsoft, NVIDIA, Jane Street, Citadel, McKinsey/BCG, Goldman, GSoC/LFX/Outreachy + Live ATS Feeds |",

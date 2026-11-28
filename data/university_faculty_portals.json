@@ -4,41 +4,69 @@
     "country": "Switzerland",
     "window": "Nov 01 - Dec 15 (SSRF) & Direct PI Labs",
     "directory_url": "https://inf.ethz.ch/people/faculty.html",
-    "tip": "Pair SSRF portal submission with strong GitHub code links and concise project PDF."
+    "tip": "No IELTS required for SSRF; pair application with clean GitHub repositories."
   },
   {
     "university": "EPFL (School of Computer & Communication Sciences)",
     "country": "Switzerland",
     "window": "Nov - Jan 31 (Summer@EPFL)",
     "directory_url": "https://www.epfl.ch/schools/ic/research/laboratories/",
-    "tip": "Name 2–3 exact EPFL IC labs inside your application ranking for highest matching odds."
+    "tip": "Rank 2-3 exact EPFL IC labs inside your application for higher host matching odds."
   },
   {
-    "university": "Max Planck Institutes (MPI-IS, MPI-INF, MPI-SWS)",
+    "university": "Max Planck Institutes (MPI-IS, MPI-INF, MPI-SWS) & CISPA",
     "country": "Germany",
-    "window": "Oct - Jan (Summer) + Rolling Direct Labs",
+    "window": "Oct - Feb (Summer) + Rolling Direct Labs",
     "directory_url": "https://www.mpg.de/institutes",
-    "tip": "Direct cold emails to Postdocs & Group Leaders work exceptionally well outside main cycles."
+    "tip": "Direct cold emails to Group Leaders & Postdocs work year-round outside main portals."
   },
   {
-    "university": "OIST (Okinawa Institute of Science & Technology)",
-    "country": "Japan",
-    "window": "Apr (Fall Intake) & Oct (Spring Intake)",
-    "directory_url": "https://www.oist.jp/research/research-units",
-    "tip": "Browse specific Research Units first and state clearly which unit's methods you want to apply."
-  },
-  {
-    "university": "MIT CSAIL & Stanford AI Lab",
+    "university": "Carnegie Mellon University Robotics Institute (CMU RISS)",
     "country": "USA",
-    "window": "Sep - Jan (Direct Research Funding / MISTI)",
-    "directory_url": "https://www.csail.mit.edu/people",
-    "tip": "Check whether your home university has an exchange MOU or external scholarship sponsor (e.g., SN Bose / Fulbright / Khorana)."
+    "window": "Nov - Jan (Official RISS Application)",
+    "directory_url": "https://www.ri.cmu.edu/ri-people/faculty/",
+    "tip": "Mention 2-3 RI faculty mentors whose robotics/vision papers you studied."
   },
   {
-    "university": "NUS School of Computing & NTU SCSE",
+    "university": "Caltech (SURF — All STEM Divisions)",
+    "country": "USA",
+    "window": "Oct - Jan Mentor Match; Feb Deadline",
+    "directory_url": "https://www.eas.caltech.edu/people",
+    "tip": "Mandatory: email Caltech faculty by December to secure sponsorship before applying."
+  },
+  {
+    "university": "University of Oxford & University of Cambridge",
+    "country": "UK",
+    "window": "Dec - Feb (Amgen Cambridge / Direct PIs)",
+    "directory_url": "https://www.cs.ox.ac.uk/people/faculty.html",
+    "tip": "Direct PI outreach works best alongside external travel grants or college stipends."
+  },
+  {
+    "university": "OIST & University of Tokyo (Science / AI / Neuro)",
+    "country": "Japan",
+    "window": "Oct & Apr (OIST) | Dec - Feb (UTRIP)",
+    "directory_url": "https://www.oist.jp/research/research-units",
+    "tip": "Specify the exact OIST Research Unit or UTokyo lab equipment you want to work with."
+  },
+  {
+    "university": "KAUST & MBZUAI (Middle East AI & STEM Hubs)",
+    "country": "Saudi Arabia & UAE",
+    "window": "Year-Round (KAUST VSRP) | Jan - Mar (MBZUAI UGRIP)",
+    "directory_url": "https://www.kaust.edu.sa/en/study/faculty",
+    "tip": "Contact KAUST faculty directly alongside VSRP — fully funded with flight & private housing."
+  },
+  {
+    "university": "NUS, NTU & A*STAR Research Institutes",
     "country": "Singapore",
-    "window": "Nov - Feb (SERIUS / NTU India Connect / Direct PIs)",
+    "window": "Oct - Feb (NTU/NUS) & Year-Round (A*STAR SIPGA)",
     "directory_url": "https://www.comp.nus.edu.sg/about/depts/cs/faculty/",
-    "tip": "High acceptance for Asian undergrads when backed by strong benchmarks or arXiv preprints."
+    "tip": "Strong arXiv preprints or competitive coding / ML benchmarks stand out quickly."
+  },
+  {
+    "university": "CUHK, HKUST & HKU (Hong Kong Research Hubs)",
+    "country": "Hong Kong",
+    "window": "Oct - Feb (SURP / IVISP)",
+    "directory_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+    "tip": "Great springboard into fully funded Hong Kong PhD Fellowship Scheme (HKPFS)."
   }
 ]

@@ -1,26 +1,33 @@
 {
-  "generated_at": "2026-11-28T18:27:36Z",
+  "generated_at": "2026-11-28T18:38:20Z",
   "as_of_date": "2026-11-28",
-  "total": 135,
-  "paid_count": 134,
-  "fully_funded_count": 13,
+  "total": 168,
+  "paid_count": 167,
+  "fully_funded_count": 31,
   "status_counts": {
-    "Open Now": 17,
-    "Seasonal Window": 18,
-    "Rolling": 100
+    "Open Now": 31,
+    "Seasonal Window": 34,
+    "Rolling": 103
   },
   "category_counts": {
-    "Top Universities & Labs": 17,
+    "Top Universities & Labs": 50,
     "UN & Top NGOs": 12,
     "Global Govts & Agencies": 6,
     "Private Tech & Quant": 100
   },
   "region_counts": {
-    "Europe": 25,
-    "North America": 81,
-    "Asia-Pacific": 10,
-    "Global / Remote": 13,
-    "UK": 6
+    "Europe": 33,
+    "UK": 7,
+    "North America": 91,
+    "Global / Remote": 16,
+    "Asia-Pacific": 21
+  },
+  "domain_counts": {
+    "AI, CS & Data": 117,
+    "Policy, Econ & Law": 2,
+    "Bio, Health & Climate": 5,
+    "Quant, Finance & Strategy": 2,
+    "Engineering & Interdisciplinary": 42
   },
   "visa_guide": [
     {
@@ -54,42 +61,70 @@
       "country": "Switzerland",
       "window": "Nov 01 - Dec 15 (SSRF) & Direct PI Labs",
       "directory_url": "https://inf.ethz.ch/people/faculty.html",
-      "tip": "Pair SSRF portal submission with strong GitHub code links and concise project PDF."
+      "tip": "No IELTS required for SSRF; pair application with clean GitHub repositories."
     },
     {
       "university": "EPFL (School of Computer & Communication Sciences)",
       "country": "Switzerland",
       "window": "Nov - Jan 31 (Summer@EPFL)",
       "directory_url": "https://www.epfl.ch/schools/ic/research/laboratories/",
-      "tip": "Name 2–3 exact EPFL IC labs inside your application ranking for highest matching odds."
+      "tip": "Rank 2-3 exact EPFL IC labs inside your application for higher host matching odds."
     },
     {
-      "university": "Max Planck Institutes (MPI-IS, MPI-INF, MPI-SWS)",
+      "university": "Max Planck Institutes (MPI-IS, MPI-INF, MPI-SWS) & CISPA",
       "country": "Germany",
-      "window": "Oct - Jan (Summer) + Rolling Direct Labs",
+      "window": "Oct - Feb (Summer) + Rolling Direct Labs",
       "directory_url": "https://www.mpg.de/institutes",
-      "tip": "Direct cold emails to Postdocs & Group Leaders work exceptionally well outside main cycles."
+      "tip": "Direct cold emails to Group Leaders & Postdocs work year-round outside main portals."
     },
     {
-      "university": "OIST (Okinawa Institute of Science & Technology)",
-      "country": "Japan",
-      "window": "Apr (Fall Intake) & Oct (Spring Intake)",
-      "directory_url": "https://www.oist.jp/research/research-units",
-      "tip": "Browse specific Research Units first and state clearly which unit's methods you want to apply."
-    },
-    {
-      "university": "MIT CSAIL & Stanford AI Lab",
+      "university": "Carnegie Mellon University Robotics Institute (CMU RISS)",
       "country": "USA",
-      "window": "Sep - Jan (Direct Research Funding / MISTI)",
-      "directory_url": "https://www.csail.mit.edu/people",
-      "tip": "Check whether your home university has an exchange MOU or external scholarship sponsor (e.g., SN Bose / Fulbright / Khorana)."
+      "window": "Nov - Jan (Official RISS Application)",
+      "directory_url": "https://www.ri.cmu.edu/ri-people/faculty/",
+      "tip": "Mention 2-3 RI faculty mentors whose robotics/vision papers you studied."
     },
     {
-      "university": "NUS School of Computing & NTU SCSE",
+      "university": "Caltech (SURF — All STEM Divisions)",
+      "country": "USA",
+      "window": "Oct - Jan Mentor Match; Feb Deadline",
+      "directory_url": "https://www.eas.caltech.edu/people",
+      "tip": "Mandatory: email Caltech faculty by December to secure sponsorship before applying."
+    },
+    {
+      "university": "University of Oxford & University of Cambridge",
+      "country": "UK",
+      "window": "Dec - Feb (Amgen Cambridge / Direct PIs)",
+      "directory_url": "https://www.cs.ox.ac.uk/people/faculty.html",
+      "tip": "Direct PI outreach works best alongside external travel grants or college stipends."
+    },
+    {
+      "university": "OIST & University of Tokyo (Science / AI / Neuro)",
+      "country": "Japan",
+      "window": "Oct & Apr (OIST) | Dec - Feb (UTRIP)",
+      "directory_url": "https://www.oist.jp/research/research-units",
+      "tip": "Specify the exact OIST Research Unit or UTokyo lab equipment you want to work with."
+    },
+    {
+      "university": "KAUST & MBZUAI (Middle East AI & STEM Hubs)",
+      "country": "Saudi Arabia & UAE",
+      "window": "Year-Round (KAUST VSRP) | Jan - Mar (MBZUAI UGRIP)",
+      "directory_url": "https://www.kaust.edu.sa/en/study/faculty",
+      "tip": "Contact KAUST faculty directly alongside VSRP — fully funded with flight & private housing."
+    },
+    {
+      "university": "NUS, NTU & A*STAR Research Institutes",
       "country": "Singapore",
-      "window": "Nov - Feb (SERIUS / NTU India Connect / Direct PIs)",
+      "window": "Oct - Feb (NTU/NUS) & Year-Round (A*STAR SIPGA)",
       "directory_url": "https://www.comp.nus.edu.sg/about/depts/cs/faculty/",
-      "tip": "High acceptance for Asian undergrads when backed by strong benchmarks or arXiv preprints."
+      "tip": "Strong arXiv preprints or competitive coding / ML benchmarks stand out quickly."
+    },
+    {
+      "university": "CUHK, HKUST & HKU (Hong Kong Research Hubs)",
+      "country": "Hong Kong",
+      "window": "Oct - Feb (SURP / IVISP)",
+      "directory_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "tip": "Great springboard into fully funded Hong Kong PhD Fellowship Scheme (HKPFS)."
     }
   ],
   "templates": [
@@ -124,7 +159,7 @@
       "Location": "Geneva (Switzerland)",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Open Globally (Member & Non-Member Quotas)",
-      "Eligibility": "3+ Yrs Completed B.Sc / B.Tech / Masters",
+      "Eligibility": "3+ Yrs Completed B.Sc / B.Tech / Masters (All Nationalities)",
       "Open Window": "Nov - Jan",
       "Deadline": "Seasonal",
       "Funding/Stipend": "Fully Funded (CHF ~90/day + Travel + Insurance)",
@@ -138,7 +173,44 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": true
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "CERN Openlab",
+      "Program/Role": "CERN Openlab Summer Student Programme",
+      "Category": "Top Universities & Labs",
+      "Domain": "Exascale Computing / AI Physics / Quantum / Rust",
+      "Region": "Europe",
+      "Location": "Geneva (Switzerland)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (All Nationalities Welcome)",
+      "Eligibility": "B.Sc / M.Sc CS & Computing (3+ Yrs Done)",
+      "Open Window": "Nov - Jan",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (CHF ~90/day + Travel Support)",
+      "Perks": "Mentorship With CERN & Industry Partners",
+      "Application Link": "https://openlab.cern/education",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "ETH Zurich",
@@ -149,11 +221,11 @@
       "Location": "Zurich (Switzerland)",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Open Globally (Visa Support Provided)",
-      "Eligibility": "B.Sc / M.Sc Students (2+ Yrs Completed)",
+      "Eligibility": "B.Sc / M.Sc CS Students Worldwide (2+ Yrs Done)",
       "Open Window": "Nov - Dec",
       "Deadline": "Seasonal",
       "Funding/Stipend": "Fully Funded (CHF ~4000 Total + Travel + Visa)",
-      "Perks": "Top-Ranked European CS Department",
+      "Perks": "Top-Ranked European CS Department (No IELTS Needed)",
       "Application Link": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
       "Status": "Open Now",
       "Source": "Curated",
@@ -162,7 +234,13 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": true
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "EPFL",
@@ -177,7 +255,7 @@
       "Open Window": "Nov - Jan",
       "Deadline": "Seasonal",
       "Funding/Stipend": "Fully Funded (CHF 1700/mo + Housing + Flight)",
-      "Perks": "World-Class Swiss Research Labs",
+      "Perks": "World-Class Swiss Labs (No IELTS Mandatory)",
       "Application Link": "https://summer.epfl.ch",
       "Status": "Open Now",
       "Source": "Curated",
@@ -187,55 +265,178 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": true
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
-      "Organization": "Mitacs",
-      "Program/Role": "Mitacs Globalink Research Internship (GRI)",
+      "Organization": "INSAIT (Sofia University)",
+      "Program/Role": "INSAIT SURF Summer Research Fellowship",
       "Category": "Top Universities & Labs",
-      "Domain": "All STEM / Social Sciences / Humanities",
-      "Region": "North America",
-      "Location": "Canadian Universities (Multi-City)",
+      "Domain": "Artificial Intelligence / Deep Tech / CS / Systems",
+      "Region": "Europe",
+      "Location": "Sofia (Bulgaria)",
       "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Open to Eligible Partner Countries (Incl. India/Brazil/Mexico/UK/Germany)",
-      "Eligibility": "Pre-Final Year UG (High GPA + Research Potential)",
-      "Open Window": "Aug - Sep",
+      "Visa/Citizenship Rule": "Open Globally (Visa Arranged)",
+      "Eligibility": "High-GPA B.Sc / B.Tech / Masters Globally (No IELTS Required)",
+      "Open Window": "Nov - Feb",
       "Deadline": "Seasonal",
-      "Funding/Stipend": "Fully Funded (Airfare + Stipend + Housing Support)",
-      "Perks": "12-Week Mentored Project + Graduate Fellowship Path",
-      "Application Link": "https://www.mitacs.ca",
-      "Status": "Seasonal Window",
+      "Funding/Stipend": "Fully Funded (EUR 1500/mo + Housing + Travel + Visa)",
+      "Perks": "Modeled After MIT & ETH Zurich Labs",
+      "Application Link": "https://insait.ai",
+      "Status": "Open Now",
       "Source": "Curated",
       "open_months": [
-        8,
-        9
+        1,
+        2,
+        11,
+        12
       ],
       "is_paid": true,
-      "is_fully_funded": true
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
-      "Organization": "OIST (Okinawa Inst. of Science & Tech)",
-      "Program/Role": "OIST Research Internship Programme",
+      "Organization": "CISPA Helmholtz Center",
+      "Program/Role": "CISPA Summer Research Internship (CSR)",
       "Category": "Top Universities & Labs",
-      "Domain": "AI / Neuroscience / Physics / Marine / Bio",
-      "Region": "Asia-Pacific",
-      "Location": "Okinawa (Japan)",
+      "Domain": "Cybersecurity / Cryptography / Privacy / Trustworthy AI",
+      "Region": "Europe",
+      "Location": "Saarbrucken (Germany)",
       "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Open Globally (Visa & Flight Arranged)",
-      "Eligibility": "Final 2 Yrs UG & Masters Students Worldwide",
-      "Open Window": "Oct & Apr (2 Cycles)",
+      "Visa/Citizenship Rule": "Open Globally (Visa Coordination Included)",
+      "Eligibility": "B.Sc / M.Sc STEM & CS Students Worldwide",
+      "Open Window": "Dec - Feb",
       "Deadline": "Seasonal",
-      "Funding/Stipend": "Fully Funded (JPY 2400/day + Free Apartment + Flight)",
-      "Perks": "Year-Round 2-6 Month Research Immersion",
-      "Application Link": "https://www.oist.jp/admissions/research-internships",
+      "Funding/Stipend": "Paid (EUR ~2500+/mo German Public Research Scale)",
+      "Perks": "Europe's Top Security & Privacy Center",
+      "Application Link": "https://cispa.de",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
+        1,
+        2,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "Aalto University (AScI)",
+      "Program/Role": "Aalto Science Institute International Summer Research",
+      "Category": "Top Universities & Labs",
+      "Domain": "CS / Math / Physics / Data Science / Engineering",
+      "Region": "Europe",
+      "Location": "Espoo / Helsinki (Finland)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (Visa / Residence Support)",
+      "Eligibility": "B.Sc (2nd Yr+) & Masters Students Worldwide",
+      "Open Window": "Jan - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Paid (EUR 2000+/mo + Travel Bonus EUR 400-800)",
+      "Perks": "Includes Poster Exhibition & Nordic Social Events",
+      "Application Link": "https://www.aalto.fi/en/aalto-science-institute-asci",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "DESY (Germany)",
+      "Program/Role": "DESY Summer Student Programme",
+      "Category": "Top Universities & Labs",
+      "Domain": "Particle Physics / Accelerators / Scientific Computing",
+      "Region": "Europe",
+      "Location": "Hamburg & Zeuthen (Germany)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (All Nationalities Eligible)",
+      "Eligibility": "B.Sc (3+ Yrs Completed) & Masters Physics/CS",
+      "Open Window": "Nov - Jan",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (Daily Allowance + Travel + Housing Help)",
+      "Perks": "Premier German Accelerator Center",
+      "Application Link": "https://summerstudents.desy.de",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "INRIA France",
+      "Program/Role": "INRIA International Research Internships",
+      "Category": "Top Universities & Labs",
+      "Domain": "Computer Science / Applied Math / ML / Robotics",
+      "Region": "Europe",
+      "Location": "Paris / Sophia Antipolis / Grenoble (France)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (Hosting Convention Provided)",
+      "Eligibility": "Enrolled B.Sc / Masters / PhD Globally",
+      "Open Window": "Year-Round & Jan - Mar",
+      "Deadline": "Rolling",
+      "Funding/Stipend": "Paid (French Statutory Stipend + Subsidized Meals)",
+      "Perks": "France's National CS & Digital Research Institute",
+      "Application Link": "https://www.inria.fr/en",
+      "Status": "Rolling",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3,
         4,
-        10
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
       ],
       "is_paid": true,
-      "is_fully_funded": true
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "Max Planck Institutes",
@@ -269,22 +470,28 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": true
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
-      "Organization": "ISTA (Inst. of Science & Technology Austria)",
+      "Organization": "ISTA (Austria)",
       "Program/Role": "ISTA Scientific Research Internships",
       "Category": "Top Universities & Labs",
       "Domain": "CS / Math / Biology / Neuroscience / Physics",
       "Region": "Europe",
-      "Location": "Klosterneuburg (Austria)",
+      "Location": "Klosterneuburg / Vienna (Austria)",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Open Globally (Residence Support)",
-      "Eligibility": "B.Sc / M.Sc / B.Tech Students (Direct Lab Application)",
+      "Eligibility": "B.Sc / M.Sc / B.Tech Students (Year-Round Direct PI)",
       "Open Window": "Year-Round",
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (EUR ~1150+/month Monthly Salary)",
-      "Perks": "Work Year-Round With Faculty Outside Summer Call",
+      "Perks": "Year-Round Direct Lab Placement Outside Summer Call",
       "Application Link": "https://phd.ista.ac.at",
       "Status": "Rolling",
       "Source": "Curated",
@@ -303,82 +510,13 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
-    },
-    {
-      "Organization": "Caltech",
-      "Program/Role": "SURF & WAVE Research Fellowships",
-      "Category": "Top Universities & Labs",
-      "Domain": "Aerospace / CS / Physics / Bioengineering",
-      "Region": "North America",
-      "Location": "Pasadena (California USA)",
-      "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Open Globally (SURF Sponsor Route Exists)",
-      "Eligibility": "UG Students With Faculty Mentor Match",
-      "Open Window": "Dec - Feb",
-      "Deadline": "Seasonal",
-      "Funding/Stipend": "Fully Funded (USD 7000 - 7740 Total)",
-      "Perks": "Direct Caltech / JPL Campus Collaboration",
-      "Application Link": "https://sfp.caltech.edu",
-      "Status": "Seasonal Window",
-      "Source": "Curated",
-      "open_months": [
-        1,
-        2,
-        12
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
       ],
-      "is_paid": true,
-      "is_fully_funded": true
-    },
-    {
-      "Organization": "Amgen Scholars Program",
-      "Program/Role": "Amgen Scholars Global (Harvard/ETH/Cambridge/UTokyo/NUS)",
-      "Category": "Top Universities & Labs",
-      "Domain": "Biotechnology / Biomedical / Bioengineering",
-      "Region": "Global / Remote",
-      "Location": "USA / Europe / Asia Host Campuses",
-      "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Regional Quotas (Asia Track Open Across Asia; EU Track Across Europe)",
-      "Eligibility": "UG Students Entering Final Year",
-      "Open Window": "Nov - Feb",
-      "Deadline": "Seasonal",
-      "Funding/Stipend": "Fully Funded (Stipend + Housing + Flights + Symposium)",
-      "Perks": "Premier Life Sciences Fellowship Network",
-      "Application Link": "https://amgenscholars.com",
-      "Status": "Open Now",
-      "Source": "Curated",
-      "open_months": [
-        1,
-        2,
-        11,
-        12
-      ],
-      "is_paid": true,
-      "is_fully_funded": true
-    },
-    {
-      "Organization": "University of Tokyo",
-      "Program/Role": "UTRIP (Research Internship Program)",
-      "Category": "Top Universities & Labs",
-      "Domain": "Physics / Astronomy / Chemistry / Earth / Biology",
-      "Region": "Asia-Pacific",
-      "Location": "Tokyo (Japan)",
-      "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Open Globally (Non-Japanese Universities)",
-      "Eligibility": "UG Students Completing 2+ Yrs Outside Japan",
-      "Open Window": "Dec - Jan",
-      "Deadline": "Seasonal",
-      "Funding/Stipend": "Fully Funded (Stipend + Travel + Housing)",
-      "Perks": "Premier Japanese National University",
-      "Application Link": "https://www.s.u-tokyo.ac.jp/en/utrip",
-      "Status": "Seasonal Window",
-      "Source": "Curated",
-      "open_months": [
-        1,
-        12
-      ],
-      "is_paid": true,
-      "is_fully_funded": true
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "DAAD Germany",
@@ -388,12 +526,12 @@
       "Region": "Europe",
       "Location": "German Universities Nationwide",
       "Mode": "Onsite",
-      "Visa/Citizenship Rule": "RISE Germany: US/Canada/UK/Ireland Citizen or Student",
-      "Eligibility": "UG Science & Engineering Students",
+      "Visa/Citizenship Rule": "RISE Germany: US / Canada / UK / Ireland Enrolled Only",
+      "Eligibility": "UG Science & Engineering (2nd+ Year)",
       "Open Window": "Nov - Dec",
       "Deadline": "Seasonal",
-      "Funding/Stipend": "Fully Funded (EUR ~934/mo + Health/Travel)",
-      "Perks": "Check Country Eligibility Before Applying",
+      "Funding/Stipend": "Fully Funded (EUR ~934/mo + Health + Travel)",
+      "Perks": "Check Nationality Quota vs Max Planck/CISPA",
       "Application Link": "https://www.daad.de/rise/en/rise-germany",
       "Status": "Open Now",
       "Source": "Curated",
@@ -402,23 +540,122 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": true
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
-      "Organization": "KAIST & SNU (South Korea)",
-      "Program/Role": "KAIST Global Summer Research / GKS Fellowship",
+      "Organization": "KTH Royal Institute (Sweden)",
+      "Program/Role": "KTH Visiting & Summer Research Projects",
       "Category": "Top Universities & Labs",
-      "Domain": "AI / Robotics / Semiconductors / Mechanical",
-      "Region": "Asia-Pacific",
-      "Location": "Daejeon / Seoul (South Korea)",
+      "Domain": "Robotics / Sustainable Energy / CS / Electrical",
+      "Region": "Europe",
+      "Location": "Stockholm (Sweden)",
       "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Open Globally (ASEAN/India/Global Programs)",
-      "Eligibility": "UG/Masters STEM Students",
+      "Visa/Citizenship Rule": "Open Globally (Direct PI Match / Exchange)",
+      "Eligibility": "B.Sc / Masters Engineering Students",
+      "Open Window": "Dec - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Varies (Dept Grant / Erasmus / Self-Funded)",
+      "Perks": "Top Nordic Technical University",
+      "Application Link": "https://www.kth.se",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "TU Delft (Netherlands)",
+      "Program/Role": "TU Delft Aerospace / CS / Engineering Research",
+      "Category": "Top Universities & Labs",
+      "Domain": "Aerospace / Quantum QuTech / Robotics / AI",
+      "Region": "Europe",
+      "Location": "Delft (Netherlands)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open to EU & Partner Non-EU University Agreements",
+      "Eligibility": "Pre-Final UG / Masters Students (Direct PI / Lab)",
+      "Open Window": "Nov - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Varies by Faculty / QuTech Grant",
+      "Perks": "World-Leading Aerospace & Quantum QuTech Labs",
+      "Application Link": "https://www.tudelft.nl",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
+    },
+    {
+      "Organization": "University of Oxford & Cambridge",
+      "Program/Role": "Oxford / Cambridge Visiting & Amgen / Laidlaw Research",
+      "Category": "Top Universities & Labs",
+      "Domain": "ML / Economics / Law / Clinical / Engineering",
+      "Region": "UK",
+      "Location": "Oxford / Cambridge (UK)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Amgen Cambridge Open to EU/UK; Dept Labs Open Globally With Grant",
+      "Eligibility": "UG / Masters Students With Strong Research Proposal",
+      "Open Window": "Dec - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (Amgen Cambridge) / Dept Grants Vary",
+      "Perks": "World-Class Oxbridge Research Supervision",
+      "Application Link": "https://www.ox.ac.uk",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "Imperial College London & UCL",
+      "Program/Role": "UROP & Departmental Summer Research Internships",
+      "Category": "Top Universities & Labs",
+      "Domain": "AI / Bioengineering / Physics / Fintech Computing",
+      "Region": "UK",
+      "Location": "London (UK)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Enrolled UK/EU Students & Direct Sponsored Visitors",
+      "Eligibility": "2nd/3rd Year STEM Students",
       "Open Window": "Jan - Mar",
       "Deadline": "Seasonal",
-      "Funding/Stipend": "Paid (KRW Living Allowance + Housing Varies)",
-      "Perks": "Asia's Top Robotics & Hardware Labs",
-      "Application Link": "https://www.kaist.ac.kr",
+      "Funding/Stipend": "Paid (Weekly Bursary GBP ~350-450/wk When Funded)",
+      "Perks": "Flagship UK Engineering Research Hubs",
+      "Application Link": "https://www.imperial.ac.uk",
       "Status": "Seasonal Window",
       "Source": "Curated",
       "open_months": [
@@ -427,22 +664,753 @@
         3
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
-      "Organization": "NUS & NTU (Singapore)",
-      "Program/Role": "SERIUS / NTU India Connect & Global Research",
+      "Organization": "University of Edinburgh",
+      "Program/Role": "Informatics & AI Summer Research Internships",
       "Category": "Top Universities & Labs",
-      "Domain": "AI / FinTech / Robotics / Materials / Clean Energy",
+      "Domain": "NLP / Robotics / Theory / Data Science",
+      "Region": "UK",
+      "Location": "Edinburgh (Scotland UK)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open to International Applicants With Visa / Grant Route",
+      "Eligibility": "UG / M.Sc Computer Science & Math",
+      "Open Window": "Jan - Mar",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Varies by Lab / EPSRC / UKRI Grant",
+      "Perks": "One of Europe's Largest AI Informatics Schools",
+      "Application Link": "https://www.ed.ac.uk",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
+    },
+    {
+      "Organization": "Mitacs (Canada)",
+      "Program/Role": "Mitacs Globalink Research Internship (GRI)",
+      "Category": "Top Universities & Labs",
+      "Domain": "All STEM / Social Sciences / Humanities",
+      "Region": "North America",
+      "Location": "Canadian Universities Nationwide",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open to Partner Countries (India / Brazil / Mexico / UK / EU)",
+      "Eligibility": "Pre-Final Year UG (Min 80% / High GPA)",
+      "Open Window": "Aug - Sep",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (Airfare + Stipend + Housing Support)",
+      "Perks": "12-Week Mentored Research + CAD $15k Grad Fellowship",
+      "Application Link": "https://www.mitacs.ca",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        8,
+        9
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "Policy, Econ & Law",
+      "no_ielts_friendly": false
+    },
+    {
+      "Organization": "Carnegie Mellon University (CMU)",
+      "Program/Role": "CMU RISS (Robotics Institute Summer Scholars)",
+      "Category": "Top Universities & Labs",
+      "Domain": "Robotics / AI / Computer Vision / Autonomous Systems",
+      "Region": "North America",
+      "Location": "Pittsburgh (PA USA)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (International UG Welcome + J-1 Support)",
+      "Eligibility": "UG Students Worldwide (Sophomore / Junior)",
+      "Open Window": "Nov - Jan",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded / Scholarship Supported (Stipend + Travel Options)",
+      "Perks": "Premier Global Robotics Undergraduate Cohort",
+      "Application Link": "https://riss.ri.cmu.edu",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "Caltech",
+      "Program/Role": "SURF & WAVE Research Fellowships",
+      "Category": "Top Universities & Labs",
+      "Domain": "Aerospace / CS / Physics / Bioengineering / Math",
+      "Region": "North America",
+      "Location": "Pasadena (California USA)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Campus Projects Open Globally (J-1 Visa); JPL US Only",
+      "Eligibility": "UG Students With Confirmed Caltech Faculty Sponsor",
+      "Open Window": "Dec - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (USD 7400 - 7740 Total)",
+      "Perks": "Requires Securing Caltech Prof Before Submitting",
+      "Application Link": "https://sfp.caltech.edu",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "WHOI (Woods Hole Oceanographic)",
+      "Program/Role": "WHOI Summer Student Fellowship",
+      "Category": "Top Universities & Labs",
+      "Domain": "Oceanography / Marine Robotics / Climate / Engineering",
+      "Region": "North America",
+      "Location": "Woods Hole (MA USA)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (All Nationalities Eligible + J-1)",
+      "Eligibility": "Completed 3rd Year UG (STEM / Marine Policy)",
+      "Open Window": "Dec - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (USD ~721/week + Housing + Roundtrip Airfare)",
+      "Perks": "10-12 Weeks Independent Research With Ocean Scientists",
+      "Application Link": "https://www.whoi.edu/what-we-do/educate/undergraduate/summer-student-fellowship",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "Lunar and Planetary Institute (LPI)",
+      "Program/Role": "LPI Summer Intern Program in Planetary Science",
+      "Category": "Top Universities & Labs",
+      "Domain": "Planetary Science / Astrophysics / AI Geo-Imaging / CS",
+      "Region": "North America",
+      "Location": "Houston (Texas USA)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (International UG Eligible With Visa)",
+      "Eligibility": "50+ Semester Credits in STEM / CS / Physics",
+      "Open Window": "Oct - Dec",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (USD $13000+ Stipend/Living + Travel)",
+      "Perks": "Work With NASA JSC & LPI Scientists",
+      "Application Link": "https://www.lpi.usra.edu/lpiintern",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        10,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "Harvard University",
+      "Program/Role": "Harvard PRISE / Herchel Smith / Amgen Scholars",
+      "Category": "Top Universities & Labs",
+      "Domain": "Biomedical / Physical Sciences / Engineering / CS",
+      "Region": "North America",
+      "Location": "Cambridge (MA USA)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Amgen & Dept Fellows Vary (Check International Eligibility)",
+      "Eligibility": "Enrolled Undergraduates (GPA 3.5+ Equivalent)",
+      "Open Window": "Dec - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (Housing + Meals + Stipend)",
+      "Perks": "Vibrant Residential Research Cohort at Harvard",
+      "Application Link": "https://seo.harvard.edu",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "Recent Grad"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
+    },
+    {
+      "Organization": "Stanford University",
+      "Program/Role": "Stanford Amgen Scholars / CSLI / SURGE",
+      "Category": "Top Universities & Labs",
+      "Domain": "Biomedical / Cognitive Science / Sustainability / AI",
+      "Region": "North America",
+      "Location": "Stanford (CA USA)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Stanford Amgen Open to Non-US Studying Abroad & US Students",
+      "Eligibility": "UG Pre-Final Year Students (Strong Transcripts)",
+      "Open Window": "Dec - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (Amgen: Stipend + Housing + Travel + Symposium)",
+      "Perks": "Premier Silicon Valley Research Access",
+      "Application Link": "https://amgenscholars.stanford.edu",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
+    },
+    {
+      "Organization": "MIT",
+      "Program/Role": "MIT MSRP / Global Diversity Lab / CSAIL Visiting",
+      "Category": "Top Universities & Labs",
+      "Domain": "CS / AI / Mechanical / Economics / Policy",
+      "Region": "North America",
+      "Location": "Cambridge (MA USA)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "MSRP: US/PR Primarily | CSAIL & GDL Open via PI/Partners",
+      "Eligibility": "UG & Masters Researchers Worldwide",
+      "Open Window": "Nov - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Paid (MSRP Fully Funded; Lab Visitors Vary)",
+      "Perks": "Verify Sub-Program Visa Track Before Applying",
+      "Application Link": "https://oge.mit.edu/msrp",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
+    },
+    {
+      "Organization": "Princeton University",
+      "Program/Role": "Princeton MolBio SURP / PPPL Plasma Internships",
+      "Category": "Top Universities & Labs",
+      "Domain": "Molecular Bio / Quantum Plasma / Physics / CS",
+      "Region": "North America",
+      "Location": "Princeton (NJ USA)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Departmental Tracks Vary (Check Visa Sponsorship Route)",
+      "Eligibility": "Pre-Final Year STEM Undergraduates",
+      "Open Window": "Dec - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Paid (USD $5000+ Stipend + Housing Options)",
+      "Perks": "Elite Theoretical & Experimental Labs",
+      "Application Link": "https://molbio.princeton.edu",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "Recent Grad"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
+    },
+    {
+      "Organization": "UCLA",
+      "Program/Role": "UCLA Amgen Scholars & CARE Research Programs",
+      "Category": "Top Universities & Labs",
+      "Domain": "Biotechnology / Neuroscience / Biomedical / Chemistry",
+      "Region": "North America",
+      "Location": "Los Angeles (CA USA)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "UCLA Amgen Open Globally to 4-Year UG Students",
+      "Eligibility": "Pre-Final Year Life Science & Biotech Undergrads",
+      "Open Window": "Nov - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (Stipend + Housing + Food + Travel)",
+      "Perks": "Flagship Public Research Fellowship in California",
+      "Application Link": "https://bioscience.ucla.edu",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "Bio, Health & Climate",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "UC Berkeley",
+      "Program/Role": "SUPERB / Amgen Scholars / Berkeley Lab",
+      "Category": "Top Universities & Labs",
+      "Domain": "EECS / Bioengineering / Materials / Climate Data",
+      "Region": "North America",
+      "Location": "Berkeley (CA USA)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Amgen Accepts International Students; SUPERB NSF US Only",
+      "Eligibility": "UG Students (Verify NSF REU Citizenship Rules)",
+      "Open Window": "Dec - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (Amgen Track Includes Housing & Airfare)",
+      "Perks": "Important Split: Apply Amgen Not NSF-REU If Non-US",
+      "Application Link": "https://amgenscholars.com",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
+    },
+    {
+      "Organization": "University of Toronto & UWaterloo",
+      "Program/Role": "UofT Summer Research / Vector Institute / Waterloo",
+      "Category": "Top Universities & Labs",
+      "Domain": "Machine Learning / Robotics / Quantum Computing / SE",
+      "Region": "North America",
+      "Location": "Toronto & Waterloo (Canada)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally via Partner Exchange / Mitacs Globalink",
+      "Eligibility": "UG / Masters STEM Students Worldwide",
+      "Open Window": "Nov - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Paid via Mitacs / Dept Fellowships (CAD 6000+)",
+      "Perks": "North America's AI Deep-Learning & Quantum Hub",
+      "Application Link": "https://www.utoronto.ca",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "KAUST (Saudi Arabia)",
+      "Program/Role": "KAUST Visiting Student Research Program (VSRP)",
+      "Category": "Top Universities & Labs",
+      "Domain": "AI / Energy / Marine / Bio / Electrical / Mechanical",
+      "Region": "Global / Remote",
+      "Location": "Thuwal (Saudi Arabia)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (Full Visa & Flight Support)",
+      "Eligibility": "3rd+ Year B.Sc / B.Tech & Masters (GPA 3.5+/4.0)",
+      "Open Window": "Year-Round",
+      "Deadline": "Rolling",
+      "Funding/Stipend": "Fully Funded (USD 1000/mo + Private Housing + Flight + Visa)",
+      "Perks": "One of Highest-Paying & Most Accessible Global Internships",
+      "Application Link": "https://vsrp.kaust.edu.sa",
+      "Status": "Rolling",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "MBZUAI (UAE)",
+      "Program/Role": "MBZUAI Undergraduate Research Internship (UGRIP)",
+      "Category": "Top Universities & Labs",
+      "Domain": "Artificial Intelligence / Computer Vision / NLP / ML",
+      "Region": "Global / Remote",
+      "Location": "Abu Dhabi (UAE)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (Visa & Relocation Covered)",
+      "Eligibility": "Pre-Final / Final Year B.Sc / B.Tech in CS/Math/AI",
+      "Open Window": "Jan - Mar",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (Generous Monthly Stipend + Housing + Travel)",
+      "Perks": "World's First Dedicated Graduate AI University",
+      "Application Link": "https://mbzuai.ac.ae",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "NYU Abu Dhabi",
+      "Program/Role": "NYUAD Visiting Student & Summer Research",
+      "Category": "Top Universities & Labs",
+      "Domain": "CS / Economics / Urban Science / Robotics / Physics",
+      "Region": "Global / Remote",
+      "Location": "Abu Dhabi (UAE)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (UAE Research Permit Covered)",
+      "Eligibility": "High-Achieving International Undergraduates",
+      "Open Window": "Dec - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Paid / Housing & Travel Grants Provided",
+      "Perks": "Multicultural Liberal Arts & STEM Campus in UAE",
+      "Application Link": "https://nyuad.nyu.edu",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "Recent Grad"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "Weizmann Institute of Science",
+      "Program/Role": "Kupcinet-Getz International Summer Science School",
+      "Category": "Top Universities & Labs",
+      "Domain": "Mathematics / Physics / Chemistry / Life Sciences / CS",
+      "Region": "Europe",
+      "Location": "Rehovot (Israel)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (All Nationalities Eligible)",
+      "Eligibility": "Exceptional B.Sc / B.Tech Science Students (GPA 3.6+)",
+      "Open Window": "Oct - Dec",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (Weekly Stipend + Free Dorms + Roundtrip Flight)",
+      "Perks": "8 Weeks Working Directly With Weizmann Scientists",
+      "Application Link": "https://www.weizmann.ac.il",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        10,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "OIST (Japan)",
+      "Program/Role": "OIST Research Internship Programme",
+      "Category": "Top Universities & Labs",
+      "Domain": "AI / Neuroscience / Physics / Marine / Bio",
+      "Region": "Asia-Pacific",
+      "Location": "Okinawa (Japan)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (Visa & Flight Arranged)",
+      "Eligibility": "Final 2 Yrs UG & Masters Students Worldwide",
+      "Open Window": "Oct & Apr (2 Cycles)",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (JPY 2400/day + Free Apartment + Flight)",
+      "Perks": "Year-Round 2-6 Month Research Immersion",
+      "Application Link": "https://www.oist.jp/admissions/research-internships",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        4,
+        10
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "NII (National Inst. of Informatics Japan)",
+      "Program/Role": "NII International Internship Program",
+      "Category": "Top Universities & Labs",
+      "Domain": "Informatics / Data Science / NLP / Software Engineering",
+      "Region": "Asia-Pacific",
+      "Location": "Tokyo (Japan)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Requires Active Home University MOU With NII",
+      "Eligibility": "Enrolled Masters & PhD Students Only",
+      "Open Window": "Mar & Sep (2 Calls)",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (JPY ~171000/mo Living Allowance)",
+      "Perks": "Japan's National Informatics Center",
+      "Application Link": "https://www.nii.ac.jp/en/about/international/mouresearch",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        3,
+        9
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
+    },
+    {
+      "Organization": "University of Tokyo",
+      "Program/Role": "UTRIP & UTokyo Amgen Scholars Program",
+      "Category": "Top Universities & Labs",
+      "Domain": "Physics / Astronomy / Chemistry / Bio / Earth Sciences",
+      "Region": "Asia-Pacific",
+      "Location": "Tokyo (Japan)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (Enrolled Outside Japan)",
+      "Eligibility": "UG Completing 2+ Yrs Outside Japan",
+      "Open Window": "Dec - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (JPY Stipend + Flight + Housing)",
+      "Perks": "Premier Japanese National University",
+      "Application Link": "https://www.s.u-tokyo.ac.jp/en/utrip",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "Kyoto University",
+      "Program/Role": "Kyoto University Amgen Scholars & Research Track",
+      "Category": "Top Universities & Labs",
+      "Domain": "Biotechnology / Chemistry / Biophysics / Genomics",
+      "Region": "Asia-Pacific",
+      "Location": "Kyoto (Japan)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open to Asian & Global Colleges (Check Track Rules)",
+      "Eligibility": "UG Pre-Final Year in Biology / Chemistry / Engg",
+      "Open Window": "Nov - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (Stipend + Housing + Airfare)",
+      "Perks": "8-Week Lab Research in Historic Kyoto",
+      "Application Link": "https://www.kyoto-u.ac.jp",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
+    },
+    {
+      "Organization": "NIMS (Japan)",
+      "Program/Role": "NIMS Internship Program",
+      "Category": "Top Universities & Labs",
+      "Domain": "Materials Science / Nanotech / Semiconductors / AI Materials",
+      "Region": "Asia-Pacific",
+      "Location": "Tsukuba (Japan)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (Visa Support Provided)",
+      "Eligibility": "UG (3rd+ Yr) / Masters / PhD Worldwide",
+      "Open Window": "Jan - Mar & Jul",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (JPY ~2760/day + Free Guest House)",
+      "Perks": "Japan's National Materials Research Hub",
+      "Application Link": "https://www.nims.go.jp/eng/hr-development/icys/nims_internship.html",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "A*STAR (Singapore)",
+      "Program/Role": "A*STAR SIPGA (Pre-Graduate Award)",
+      "Category": "Top Universities & Labs",
+      "Domain": "AI (I2R) / Genomics (GIS) / Quantum / Bioengineering",
+      "Region": "Asia-Pacific",
+      "Location": "Singapore (Fusionopolis / Biopolis)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (Visa Arranged by A*STAR)",
+      "Eligibility": "3rd/4th Yr UG & Masters Worldwide (GPA Top Tier)",
+      "Open Window": "Year-Round (3 Intakes)",
+      "Deadline": "Rolling",
+      "Funding/Stipend": "Paid (SGD ~2000/month + Airfare Grant + Insurance)",
+      "Perks": "Singapore's Premier Public R&D Agency",
+      "Application Link": "https://www.a-star.edu.sg/Scholarships/for-undergraduate-studies/singapore-international-pre-graduate-award-sipga",
+      "Status": "Rolling",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "NUS (Singapore)",
+      "Program/Role": "NUS Computing Workshop / Direct PI & SERIUS",
+      "Category": "Top Universities & Labs",
+      "Domain": "AI / FinTech / Systems / Bio / Robotics",
       "Region": "Asia-Pacific",
       "Location": "Singapore",
       "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Open to Partner Univs & International Applicants",
+      "Visa/Citizenship Rule": "SERIUS: US/CA Only | NUS SoC & PI Labs Open Globally",
       "Eligibility": "Pre-Final Year UG/PG STEM Students",
       "Open Window": "Nov - Feb",
       "Deadline": "Seasonal",
       "Funding/Stipend": "Paid (SGD 1500+/mo or Housing Subsidy)",
-      "Perks": "Gateway to PhD & Tech Hubs in APAC",
+      "Perks": "Gateway to APAC Research & PhD Tracks",
       "Application Link": "https://www.nus.edu.sg",
       "Status": "Open Now",
       "Source": "Curated",
@@ -453,7 +1421,143 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "NTU (Singapore)",
+      "Program/Role": "NTU India Connect & Global Research Programme",
+      "Category": "Top Universities & Labs",
+      "Domain": "Computer Science / AI / Materials / Smart Grid / FinTech",
+      "Region": "Asia-Pacific",
+      "Location": "Singapore",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "India Connect: Indian Univs | NTU Research Open Globally",
+      "Eligibility": "Pre-Final Year UG / Masters Students",
+      "Open Window": "Oct - Jan",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Paid (SGD Stipend + Housing Grant + Airfare Partial)",
+      "Perks": "Very High International Cohort Size",
+      "Application Link": "https://www.ntu.edu.sg",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "CUHK (Hong Kong)",
+      "Program/Role": "CUHK SURP (Summer Undergraduate Research Programme)",
+      "Category": "Top Universities & Labs",
+      "Domain": "Engineering / Science / Medicine / Social Sciences",
+      "Region": "Asia-Pacific",
+      "Location": "Hong Kong",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (Overseas UG Outside Hong Kong)",
+      "Eligibility": "Overseas Undergraduate Students (8 Weeks)",
+      "Open Window": "Nov - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Paid / Housing Guaranteed On Campus",
+      "Perks": "Earn Academic Credits + Cultural Excursions",
+      "Application Link": "https://www.summer.cuhk.edu.hk/surp",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "Bio, Health & Climate",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "HKUST (Hong Kong)",
+      "Program/Role": "HKUST IVISP (International Visiting Internship)",
+      "Category": "Top Universities & Labs",
+      "Domain": "AI / Robotics / Finance Tech / Civil / Bio",
+      "Region": "Asia-Pacific",
+      "Location": "Clear Water Bay (Hong Kong)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (Non-Local Bachelor's/Master's + Visa)",
+      "Eligibility": "Senior-Year UG & Masters Students Worldwide",
+      "Open Window": "Oct - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Paid (HK$ 10000 - 12000/month Allowance Options)",
+      "Perks": "Top Asian Tech University Campus",
+      "Application Link": "https://pg.hkust.edu.hk",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "HKU (University of Hong Kong)",
+      "Program/Role": "HKU Summer Research Programme",
+      "Category": "Top Universities & Labs",
+      "Domain": "Biomedical / Computer Science / Physics / Economics",
+      "Region": "Asia-Pacific",
+      "Location": "Hong Kong",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (Undergraduate Students Outside HK)",
+      "Eligibility": "High-Achieving Undergraduates Globally (10 Weeks)",
+      "Open Window": "Nov - Feb",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Paid (Fellowship Up to HK$ 10000 + Housing Aid)",
+      "Perks": "Gateway to HKU Presidential PhD Scholarship",
+      "Application Link": "https://www.hku.hk",
+      "Status": "Open Now",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "Recent Grad"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "Academia Sinica & NTHU (Taiwan)",
@@ -468,7 +1572,7 @@
       "Open Window": "Jan - Feb",
       "Deadline": "Seasonal",
       "Funding/Stipend": "Fully Funded (NTD 30000/mo + Roundtrip Airfare)",
-      "Perks": "High Acceptance Rate for Asian Applicants",
+      "Perks": "High Acceptance Rate & Strong Stipend",
       "Application Link": "https://tigp.sinica.edu.tw",
       "Status": "Seasonal Window",
       "Source": "Curated",
@@ -477,18 +1581,116 @@
         2
       ],
       "is_paid": true,
-      "is_fully_funded": true
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "Westlake University (China)",
+      "Program/Role": "Westlake Summer Research Internship",
+      "Category": "Top Universities & Labs",
+      "Domain": "Life Sciences / AI Engineering / Medicine / Physics",
+      "Region": "Asia-Pacific",
+      "Location": "Hangzhou (China)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (Visa Support Provided)",
+      "Eligibility": "UG / Masters / Recent Grads Globally",
+      "Open Window": "Feb - Mar",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Paid (Free On-Campus Housing + ~1760 RMB Living Allowance)",
+      "Perks": "Zero Tuition & Free Housing in Hangzhou",
+      "Application Link": "https://en.westlake.edu.cn",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "Recent Grad"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "Tsinghua University",
+      "Program/Role": "Tsinghua Amgen Scholars & Global Research",
+      "Category": "Top Universities & Labs",
+      "Domain": "Biomedicine / CS / Engineering / Economics",
+      "Region": "Asia-Pacific",
+      "Location": "Beijing (China)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally to Students Outside Mainland China",
+      "Eligibility": "UG Pre-Final Year Students Worldwide",
+      "Open Window": "Feb - Apr",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Fully Funded (Amgen Covers Flight/Housing/Stipend)",
+      "Perks": "China's Top STEM University Network",
+      "Application Link": "https://tsinghuaamgenscholars.com",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        2,
+        3,
+        4
+      ],
+      "is_paid": true,
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
+    },
+    {
+      "Organization": "KAIST & SNU (South Korea)",
+      "Program/Role": "KAIST Global Summer Research / GKS Fellowship",
+      "Category": "Top Universities & Labs",
+      "Domain": "AI / Robotics / Semiconductors / Mechanical",
+      "Region": "Asia-Pacific",
+      "Location": "Daejeon / Seoul (South Korea)",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Open Globally (ASEAN / India / Global Programs)",
+      "Eligibility": "UG / Masters STEM Students",
+      "Open Window": "Jan - Mar",
+      "Deadline": "Seasonal",
+      "Funding/Stipend": "Paid (KRW Living Allowance + Housing Varies)",
+      "Perks": "Asia's Top Robotics & Semiconductor Labs",
+      "Application Link": "https://www.kaist.ac.kr",
+      "Status": "Seasonal Window",
+      "Source": "Curated",
+      "open_months": [
+        1,
+        2,
+        3
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "CSIRO (Australia)",
-      "Program/Role": "CSIRO Vacation Scholarships & Research Internships",
+      "Program/Role": "CSIRO Vacation Scholarships & Data61 Internships",
       "Category": "Top Universities & Labs",
       "Domain": "Data61 AI / Astronomy / Climate / Agriculture",
       "Region": "Asia-Pacific",
       "Location": "Sydney / Melbourne / Brisbane (Australia)",
       "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Primarily Aus/NZ Citizens & Residents (Check PhD Scholarships)",
-      "Eligibility": "UG Penultimate Year Students",
+      "Visa/Citizenship Rule": "Primarily Aus / NZ Citizens & Residents (PhD Open Globally)",
+      "Eligibility": "Penultimate Year STEM Undergraduates",
       "Open Window": "Jul - Aug",
       "Deadline": "Seasonal",
       "Funding/Stipend": "Paid (AUD ~1600/fortnight)",
@@ -501,32 +1703,45 @@
         8
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "Recent Grad"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
-      "Organization": "University of Oxford & Cambridge",
-      "Program/Role": "Summer Research & Turing / Laidlaw Programmes",
+      "Organization": "Amgen Scholars Program",
+      "Program/Role": "Amgen Scholars Global (US / Europe / Asia Hosts)",
       "Category": "Top Universities & Labs",
-      "Domain": "ML / Economics / Law / Clinical / Engineering",
-      "Region": "UK",
-      "Location": "Oxford / Cambridge (UK)",
+      "Domain": "Biotechnology / Biomedical / Bioengineering / Chem",
+      "Region": "Global / Remote",
+      "Location": "Harvard / Stanford / UCLA / ETH / Cambridge / UTokyo / NUS",
       "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Varies by Host Lab (Direct PI + College Funding)",
-      "Eligibility": "UG/Masters Students With Strong Research Pitch",
-      "Open Window": "Dec - Feb",
+      "Visa/Citizenship Rule": "Regional Eligibility Quotas (US Track / EU Track / Asia Track)",
+      "Eligibility": "UG Entering Final Year in Life Sciences/Chem",
+      "Open Window": "Nov - Feb",
       "Deadline": "Seasonal",
-      "Funding/Stipend": "Paid / Grant Varies by Dept",
-      "Perks": "World-Class Tutorial Research Ecosystem",
-      "Application Link": "https://www.ox.ac.uk",
-      "Status": "Seasonal Window",
+      "Funding/Stipend": "Fully Funded (Stipend + Housing + Flights + Symposium)",
+      "Perks": "Premier Global Life Sciences Fellowship Network",
+      "Application Link": "https://amgenscholars.com",
+      "Status": "Open Now",
       "Source": "Curated",
       "open_months": [
         1,
         2,
+        11,
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "Bio, Health & Climate",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "United Nations (UNDP & UN Women)",
@@ -560,7 +1775,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "Recent Grad"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "UN Secretariat (UN Careers)",
@@ -594,7 +1816,13 @@
         12
       ],
       "is_paid": false,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "World Bank Group (WBG)",
@@ -619,7 +1847,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "International Monetary Fund (IMF)",
@@ -644,7 +1879,13 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "World Health Organization (WHO)",
@@ -655,7 +1896,7 @@
       "Location": "Geneva & Regional WHO Offices",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Open Globally (WHO Member States Nationals)",
-      "Eligibility": "Enrolled UG/PG in Public Health / Data / Social Sci",
+      "Eligibility": "Enrolled UG / PG in Public Health / Data / Social Sci",
       "Open Window": "Year-Round",
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Living Allowance if Needing Financial Support + Insurance)",
@@ -678,7 +1919,13 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "Asian Development Bank (ADB)",
@@ -704,7 +1951,13 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "OECD (Paris)",
@@ -715,7 +1968,7 @@
       "Location": "Paris (France)",
       "Mode": "Hybrid",
       "Visa/Citizenship Rule": "Open Globally (Visa Support for Paris)",
-      "Eligibility": "Full-Time Enrolled Students (UG/PG)",
+      "Eligibility": "Full-Time Enrolled Students (UG / PG)",
       "Open Window": "Year-Round (2 Terms)",
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (EUR ~1000/month)",
@@ -738,7 +1991,13 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "World Trade Organization (WTO)",
@@ -772,7 +2031,12 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Amnesty International & Human Rights Watch",
@@ -783,7 +2047,7 @@
       "Location": "London / New York / Brussels / Remote",
       "Mode": "Hybrid",
       "Visa/Citizenship Rule": "Work Authorization or Paid Global Remote Slots Vary",
-      "Eligibility": "UG/PG Law / Policy / Journalism Students",
+      "Eligibility": "UG / PG Law / Policy / Journalism Students",
       "Open Window": "Year-Round",
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (London/EU Living Wage or Academic Stipend)",
@@ -806,7 +2070,13 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "Policy, Econ & Law",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "WWF & Greenpeace International",
@@ -817,7 +2087,7 @@
       "Location": "Switzerland / Netherlands / UK / Regional Offices",
       "Mode": "Hybrid",
       "Visa/Citizenship Rule": "Open by Regional Office Eligibility",
-      "Eligibility": "UG/PG Students in Environmental / Data / Policy",
+      "Eligibility": "UG / PG Students in Environmental / Data / Policy",
       "Open Window": "Year-Round",
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Varies by National Office)",
@@ -840,7 +2110,13 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "Bio, Health & Climate",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Gates Foundation & PATH Global",
@@ -865,7 +2141,12 @@
         11
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "Bio, Health & Climate",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Doctors Without Borders (MSF)",
@@ -899,7 +2180,13 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "Masters",
+        "Recent Grad"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "European Commission",
@@ -925,7 +2212,12 @@
         8
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "European Parliament",
@@ -949,7 +2241,14 @@
         10
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "Recent Grad"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "European Space Agency (ESA)",
@@ -973,7 +2272,12 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "NASA (USA)",
@@ -988,7 +2292,7 @@
       "Open Window": "Mar & Oct",
       "Deadline": "Seasonal",
       "Funding/Stipend": "Paid / Country Agency Supported",
-      "Perks": "International Path via ISRO/JAXA/DLR/CSA Partners",
+      "Perks": "International Path via ISRO / JAXA / DLR / CSA Partners",
       "Application Link": "https://stemgateway.nasa.gov",
       "Status": "Seasonal Window",
       "Source": "Curated",
@@ -997,7 +2301,12 @@
         10
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Government of Japan (METI)",
@@ -1007,7 +2316,7 @@
       "Region": "Asia-Pacific",
       "Location": "Tokyo / Osaka / Pan-Japan Companies",
       "Mode": "Hybrid",
-      "Visa/Citizenship Rule": "Open to Developing / Partner Country Students (Very Popular globally)",
+      "Visa/Citizenship Rule": "Open to Developing / Partner Country Students Globally",
       "Eligibility": "University Students & Young Grads Globally",
       "Open Window": "May - Jul",
       "Deadline": "Seasonal",
@@ -1022,7 +2331,12 @@
         7
       ],
       "is_paid": true,
-      "is_fully_funded": true
+      "is_fully_funded": true,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Alan Turing Institute (UK)",
@@ -1047,7 +2361,13 @@
         3
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Google",
@@ -1055,7 +2375,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Open Source / AI / Distributed Systems / Cloud",
       "Region": "Global / Remote",
-      "Location": "Global Remote & International Hubs (US/EU/APAC)",
+      "Location": "Global Remote & International Hubs (US / EU / APAC)",
       "Mode": "Remote",
       "Visa/Citizenship Rule": "No Visa Needed for GSoC (Global 18+)",
       "Eligibility": "Students & Open-Source Contributors (18+)",
@@ -1075,7 +2395,13 @@
         11
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Linux Foundation",
@@ -1103,7 +2429,13 @@
         9
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "Outreachy",
@@ -1127,13 +2459,19 @@
         8
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Major League Hacking (MLH)",
       "Program/Role": "MLH Fellowship (Software / Production / Web3)",
       "Category": "Private Tech & Quant",
-      "Domain": "Open Source / SRE / Full-Stack (Meta/GitHub Sponsors)",
+      "Domain": "Open Source / SRE / Full-Stack (Meta / GitHub Sponsors)",
       "Region": "Global / Remote",
       "Location": "100% Remote Worldwide",
       "Mode": "Remote",
@@ -1161,7 +2499,12 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": true
     },
     {
       "Organization": "Jane Street",
@@ -1187,7 +2530,13 @@
         11
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Citadel & IMC Trading",
@@ -1213,7 +2562,13 @@
         11
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "Quant, Finance & Strategy",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Microsoft Global",
@@ -1223,8 +2578,8 @@
       "Region": "Global / Remote",
       "Location": "Redmond / Cambridge / Dublin / Munich / Vancouver",
       "Mode": "Hybrid",
-      "Visa/Citizenship Rule": "Regional Campus Hiring + Relocation/Visa Support",
-      "Eligibility": "UG/MS/PhD Students Globally",
+      "Visa/Citizenship Rule": "Regional Campus Hiring + Relocation / Visa Support",
+      "Eligibility": "UG / MS / PhD Students Globally",
       "Open Window": "Aug - Nov",
       "Deadline": "Seasonal",
       "Funding/Stipend": "Paid (Competitive Salary + Relocation Package)",
@@ -1239,7 +2594,13 @@
         11
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "NVIDIA Global",
@@ -1250,7 +2611,7 @@
       "Location": "Santa Clara / Zurich / Tel Aviv / Taipei / Munich",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Global Hubs + Visa Support for Top Talent",
-      "Eligibility": "UG/MS/PhD Engineering Students Worldwide",
+      "Eligibility": "UG / MS / PhD Engineering Students Worldwide",
       "Open Window": "Sep - Feb",
       "Deadline": "Seasonal",
       "Funding/Stipend": "Paid (USD $45-$65/hr + Housing Support)",
@@ -1267,7 +2628,13 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "McKinsey / BCG / Bain",
@@ -1293,7 +2660,13 @@
         11
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Goldman Sachs Global",
@@ -1320,32 +2693,13 @@
         11
       ],
       "is_paid": true,
-      "is_fully_funded": false
-    },
-    {
-      "Organization": "CERN Openlab",
-      "Program/Role": "CERN Openlab Summer Student Programme",
-      "Category": "Top Universities & Labs",
-      "Domain": "Exascale Computing / AI Physics / Quantum / Rust",
-      "Region": "Europe",
-      "Location": "Geneva (Switzerland)",
-      "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Open Globally (All Nationalities Welcome!)",
-      "Eligibility": "B.Sc/M.Sc Computer Science & Computing Students",
-      "Open Window": "Nov - Jan",
-      "Deadline": "Seasonal",
-      "Funding/Stipend": "Fully Funded (CHF ~90/day + Travel Support)",
-      "Perks": "Direct Mentorship With CERN & Intel/Oracle Partners",
-      "Application Link": "https://openlab.cern/education",
-      "Status": "Open Now",
-      "Source": "Curated",
-      "open_months": [
-        1,
-        11,
-        12
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters"
       ],
-      "is_paid": true,
-      "is_fully_funded": true
+      "domain_group": "Quant, Finance & Strategy",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Stripe",
@@ -1379,7 +2733,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Stripe",
@@ -1413,7 +2774,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Stripe",
@@ -1447,7 +2815,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Stripe",
@@ -1481,7 +2856,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Stripe",
@@ -1489,7 +2871,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
       "Region": "North America",
-      "Location": "Toronto",
+      "Location": "San Francisco, New York City, Seattle",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -1497,7 +2879,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8333122",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8333074",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -1515,7 +2897,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Stripe",
@@ -1549,7 +2938,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Stripe",
@@ -1557,7 +2953,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
       "Region": "North America",
-      "Location": "San Francisco, New York City, Seattle",
+      "Location": "Toronto",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -1565,7 +2961,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8328662",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8328664",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -1583,7 +2979,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Stripe",
@@ -1591,41 +2994,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
       "Region": "North America",
-      "Location": "San Francisco, Seattle, New York City",
-      "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
-      "Eligibility": "UG / Masters / PhD Students Globally",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Funding/Stipend": "Paid (Company Standard)",
-      "Perks": "Live Global ATS Opening (Updated 2026-11-23)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8332681",
-      "Status": "Rolling",
-      "Source": "Greenhouse",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true,
-      "is_fully_funded": false
-    },
-    {
-      "Organization": "Stripe",
-      "Program/Role": "Software Engineer, Intern",
-      "Category": "Private Tech & Quant",
-      "Domain": "Fintech / Distributed Systems",
-      "Region": "UK",
-      "Location": "London",
+      "Location": "Toronto",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -1633,7 +3002,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130867",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8332683",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -1651,7 +3020,55 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
+    },
+    {
+      "Organization": "Stripe",
+      "Program/Role": "Software Engineer, Intern",
+      "Category": "Private Tech & Quant",
+      "Domain": "Fintech / Distributed Systems",
+      "Region": "Asia-Pacific",
+      "Location": "Singapore",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
+      "Eligibility": "UG / Masters / PhD Students Globally",
+      "Open Window": "Live Opening",
+      "Deadline": "Rolling",
+      "Funding/Stipend": "Paid (Company Standard)",
+      "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130883",
+      "Status": "Rolling",
+      "Source": "Greenhouse",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Stripe",
@@ -1685,7 +3102,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Stripe",
@@ -1719,7 +3143,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -1753,7 +3184,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -1787,7 +3225,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -1821,7 +3266,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -1855,7 +3307,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -1889,7 +3348,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -1923,7 +3389,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -1957,7 +3430,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -1991,7 +3471,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -2025,7 +3512,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -2059,7 +3553,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -2093,7 +3594,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -2127,7 +3635,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Databricks",
@@ -2161,7 +3676,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Figma",
@@ -2195,7 +3717,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Figma",
@@ -2229,7 +3758,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Figma",
@@ -2263,7 +3799,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Figma",
@@ -2297,7 +3840,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Figma",
@@ -2331,7 +3881,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Figma",
@@ -2365,7 +3922,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Figma",
@@ -2399,7 +3963,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Figma",
@@ -2433,7 +4004,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Figma",
@@ -2467,7 +4045,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Cloudflare",
@@ -2501,7 +4086,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Cloudflare",
@@ -2535,7 +4127,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Cloudflare",
@@ -2569,7 +4168,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Cloudflare",
@@ -2603,7 +4209,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Cloudflare",
@@ -2637,7 +4250,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Cloudflare",
@@ -2671,7 +4291,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Cloudflare",
@@ -2705,7 +4332,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Datadog",
@@ -2739,7 +4373,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Datadog",
@@ -2773,7 +4414,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Datadog",
@@ -2807,7 +4455,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Datadog",
@@ -2815,7 +4470,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Cloud Observability",
       "Region": "Europe",
-      "Location": "Madrid, Spain",
+      "Location": "Paris, France",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -2823,7 +4478,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-05)",
-      "Application Link": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+      "Application Link": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -2841,7 +4496,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "MongoDB",
@@ -2875,7 +4537,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "MongoDB",
@@ -2909,7 +4578,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "MongoDB",
@@ -2943,7 +4619,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "MongoDB",
@@ -2977,7 +4660,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "MongoDB",
@@ -3011,7 +4701,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "MongoDB",
@@ -3045,7 +4742,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3079,7 +4783,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3113,7 +4824,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3147,7 +4865,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3181,7 +4906,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3215,7 +4947,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3249,7 +4988,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3283,7 +5029,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3317,7 +5070,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3351,7 +5111,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3385,7 +5152,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3419,7 +5193,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3453,7 +5234,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3487,7 +5275,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3521,7 +5316,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3555,7 +5357,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3589,7 +5398,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3623,7 +5439,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3657,7 +5480,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3691,7 +5521,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3725,7 +5562,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3759,7 +5603,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Coinbase",
@@ -3793,7 +5644,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "Engineering & Interdisciplinary",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Rubrik",
@@ -3827,7 +5685,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Rubrik",
@@ -3861,7 +5726,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Rubrik",
@@ -3895,7 +5767,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Rubrik",
@@ -3929,7 +5808,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Rubrik",
@@ -3963,7 +5849,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Rubrik",
@@ -3997,7 +5890,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Rubrik",
@@ -4031,7 +5931,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Rubrik",
@@ -4065,7 +5972,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Rubrik",
@@ -4099,7 +6013,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Rubrik",
@@ -4133,7 +6054,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Rubrik",
@@ -4167,7 +6095,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Notion",
@@ -4201,7 +6136,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Notion",
@@ -4235,7 +6177,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Notion",
@@ -4269,7 +6218,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Notion",
@@ -4303,7 +6259,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Notion",
@@ -4337,7 +6300,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Perplexity",
@@ -4371,7 +6341,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     },
     {
       "Organization": "Perplexity",
@@ -4405,7 +6382,14 @@
         12
       ],
       "is_paid": true,
-      "is_fully_funded": false
+      "is_fully_funded": false,
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
     }
   ]
 }

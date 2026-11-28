@@ -22,12 +22,16 @@ class TestGlobalInternshipsHub(unittest.TestCase):
         ):
             self.assertIn(expected, cats)
         self.assertEqual(len(cats), 4)
-        self.assertGreaterEqual(len(rows), 44)
+        self.assertGreaterEqual(len(rows), 75)
+        uni_count = sum(1 for r in rows if r["Category"] == "Top Universities & Labs")
+        self.assertGreaterEqual(uni_count, 45)
         for r in rows:
             self.assertTrue(r["Application Link"].startswith(("http://", "https://")), f"Invalid link: {r}")
 
         funded = filter_global.filter_opportunities(fully_funded_only=True)
-        self.assertGreaterEqual(len(funded), 10)
+        self.assertGreaterEqual(len(funded), 20)
+        self.assertIn("Masters", updater.infer_degree_levels("Enrolled Masters or PhD Students"))
+        self.assertEqual(updater.infer_domain_group("AI / ML & Security"), "AI, CS & Data")
 
     def test_status_and_month_parsing(self) -> None:
         self.assertEqual(updater.parse_open_months("Nov - Jan"), [1, 11, 12])
