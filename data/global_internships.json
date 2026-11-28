@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:50:32Z",
+  "generated_at": "2026-11-28T18:51:38Z",
   "as_of_date": "2026-11-28",
   "total": 207,
   "paid_count": 206,
@@ -36,13 +36,13 @@
     "zero_visa_remote": 11
   },
   "link_health": {
-    "checked_at": "2026-11-28T18:50:32Z",
+    "checked_at": "2026-11-28T18:51:38Z",
     "total_urls": 206,
     "summary": {
-      "ok": 154,
-      "protected": 31,
-      "broken": 0,
-      "unreachable": 21
+      "ok": 174,
+      "protected": 26,
+      "broken": 1,
+      "unreachable": 5
     }
   },
   "visa_guide": [
@@ -271,7 +271,7 @@
       "cluster_tags": [
         "zero_ielts_swiss_eu"
       ],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters"
@@ -423,7 +423,7 @@
       "cluster_tags": [
         "zero_ielts_swiss_eu"
       ],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters"
@@ -509,7 +509,7 @@
         "zero_ielts_swiss_eu",
         "cold_pi"
       ],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -558,7 +558,7 @@
         "zero_ielts_swiss_eu",
         "cold_pi"
       ],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters"
@@ -606,7 +606,7 @@
         "zero_ielts_swiss_eu",
         "cold_pi"
       ],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters"
@@ -643,7 +643,7 @@
       "cluster_tags": [
         "cold_pi"
       ],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG"
       ],
@@ -681,7 +681,7 @@
         "zero_ielts_swiss_eu",
         "cold_pi"
       ],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters"
@@ -760,7 +760,7 @@
         "zero_ielts_swiss_eu",
         "cold_pi"
       ],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters"
@@ -867,7 +867,7 @@
       "airfare_covered": true,
       "lor_estimate": "2 LORs",
       "cluster_tags": [],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG"
       ],
@@ -902,7 +902,7 @@
       "airfare_covered": true,
       "lor_estimate": "2 LORs",
       "cluster_tags": [],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG"
       ],
@@ -974,7 +974,7 @@
       "airfare_covered": true,
       "lor_estimate": "2 LORs",
       "cluster_tags": [],
-      "link_status": "unreachable",
+      "link_status": "broken",
       "degree_levels": [
         "UG"
       ],
@@ -1046,7 +1046,7 @@
       "cluster_tags": [
         "amgen"
       ],
-      "link_status": "unreachable",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
@@ -1157,7 +1157,7 @@
       "airfare_covered": false,
       "lor_estimate": "2 LORs",
       "cluster_tags": [],
-      "link_status": "unreachable",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
@@ -1355,7 +1355,7 @@
       "airfare_covered": true,
       "lor_estimate": "2 LORs",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG"
       ],
@@ -1429,7 +1429,7 @@
       "cluster_tags": [
         "zero_ielts_swiss_eu"
       ],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG"
       ],
@@ -1536,7 +1536,7 @@
       "cluster_tags": [
         "amgen"
       ],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG"
       ],
@@ -1882,7 +1882,7 @@
       "airfare_covered": true,
       "lor_estimate": "2 LORs",
       "cluster_tags": [],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters"
@@ -2110,7 +2110,7 @@
       "airfare_covered": false,
       "lor_estimate": "1–2 Refs",
       "cluster_tags": [],
-      "link_status": "unreachable",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
@@ -2311,7 +2311,7 @@
       "airfare_covered": true,
       "lor_estimate": "1–2 Refs",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "Masters",
         "PhD"
@@ -2490,7 +2490,7 @@
       "airfare_covered": false,
       "lor_estimate": "1–2 Refs",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters"
@@ -2711,7 +2711,7 @@
       "airfare_covered": false,
       "lor_estimate": "1–2 Refs",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "unreachable",
       "degree_levels": [
         "UG"
       ],
@@ -2781,7 +2781,7 @@
       "airfare_covered": false,
       "lor_estimate": "1–2 Refs",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "Masters",
         "PhD"
@@ -2900,7 +2900,7 @@
       "cluster_tags": [
         "zero_visa_remote"
       ],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters"
@@ -3377,7 +3377,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8333122",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8333074",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3461,7 +3461,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
       "Region": "North America",
-      "Location": "San Francisco, New York City, Seattle",
+      "Location": "Toronto",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3469,7 +3469,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8328662",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8328664",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3507,15 +3507,15 @@
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
       "Region": "North America",
-      "Location": "San Francisco, Seattle, New York City",
+      "Location": "Toronto",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
       "Open Window": "Live Opening",
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
-      "Perks": "Live Global ATS Opening (Updated 2026-11-23)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8332681",
+      "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8332683",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3552,8 +3552,8 @@
       "Program/Role": "Software Engineer, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "UK",
-      "Location": "London",
+      "Region": "Asia-Pacific",
+      "Location": "Singapore",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3561,7 +3561,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130867",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130883",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -5163,7 +5163,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Cloud Observability",
       "Region": "Europe",
-      "Location": "Madrid, Spain",
+      "Location": "Paris, France",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -5171,7 +5171,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-05)",
-      "Application Link": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+      "Application Link": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -5516,7 +5516,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5608,7 +5608,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5700,7 +5700,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5746,7 +5746,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5792,7 +5792,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5838,7 +5838,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5884,7 +5884,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5976,7 +5976,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -6022,7 +6022,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -6068,7 +6068,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -6114,7 +6114,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -6160,7 +6160,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -6482,7 +6482,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
