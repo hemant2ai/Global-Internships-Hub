@@ -10,6 +10,7 @@ on:
       - 'sources.json'
       - 'updater.py'
       - 'sync_global_live.py'
+      - 'link_checker.py'
   workflow_dispatch:
 
 permissions:
@@ -27,14 +28,14 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Sync Global ATS Boards & Rebuild Artifacts
+      - name: Sync Global ATS Feeds, Verify Link Health & Run Tests
         run: |
-          python updater.py
+          python updater.py --check-links
           python -m unittest discover -s tests -v
 
-      - name: Commit Updated Dataset, JSON, ICS, RSS & README
+      - name: Commit Updated Dataset, JSON, Link Health, ICS, RSS & README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add Global_Internships.csv data/global_internships.json assets/internships.ics assets/feed.xml README.md
-          git diff --cached --quiet || (git commit -m "chore: auto-sync global internships and live ATS feeds" && git push)
+          git add Global_Internships.csv data/global_internships.json data/link_health.json assets/internships.ics assets/feed.xml README.md
+          git diff --cached --quiet || (git commit -m "chore: auto-sync global internships, live ATS & link health" && git push)

@@ -11,7 +11,12 @@
     { "slug": "canonical", "organization": "Canonical", "category": "Private Tech & Quant", "domain": "Open Source / Linux" },
     { "slug": "elastic", "organization": "Elastic", "category": "Private Tech & Quant", "domain": "Search & AI" },
     { "slug": "twilio", "organization": "Twilio", "category": "Private Tech & Quant", "domain": "Cloud APIs" },
-    { "slug": "rubrik", "organization": "Rubrik", "category": "Private Tech & Quant", "domain": "Zero-Trust Cloud Security" }
+    { "slug": "rubrik", "organization": "Rubrik", "category": "Private Tech & Quant", "domain": "Zero-Trust Cloud Security" },
+    { "slug": "anthropic", "organization": "Anthropic", "category": "Private Tech & Quant", "domain": "Frontier AI Safety & Systems" },
+    { "slug": "scaleai", "organization": "Scale AI", "category": "Private Tech & Quant", "domain": "AI Data & ML Engineering" },
+    { "slug": "wikimedia", "organization": "Wikimedia Foundation", "category": "UN & Top NGOs", "domain": "Open Knowledge & Civic Tech" },
+    { "slug": "mozilla", "organization": "Mozilla Foundation", "category": "UN & Top NGOs", "domain": "Open Web & Responsible AI Policy" },
+    { "slug": "chanzuckerberginitiative", "organization": "Chan Zuckerberg Initiative", "category": "UN & Top NGOs", "domain": "Open Science & Bio-AI" }
   ],
   "lever_boards": [
     { "slug": "spotify", "organization": "Spotify", "category": "Private Tech & Quant", "domain": "Consumer Tech & Audio ML" }
@@ -21,7 +26,14 @@
     { "slug": "linear", "organization": "Linear", "category": "Private Tech & Quant", "domain": "Developer Tools" },
     { "slug": "supabase", "organization": "Supabase", "category": "Private Tech & Quant", "domain": "Remote Open-Source Backend" },
     { "slug": "perplexity", "organization": "Perplexity", "category": "Private Tech & Quant", "domain": "AI Search" },
-    { "slug": "replit", "organization": "Replit", "category": "Private Tech & Quant", "domain": "AI Developer Platforms" }
+    { "slug": "replit", "organization": "Replit", "category": "Private Tech & Quant", "domain": "AI Developer Platforms" },
+    { "slug": "openai", "organization": "OpenAI", "category": "Private Tech & Quant", "domain": "Frontier AI Research & Engineering" },
+    { "slug": "cohere", "organization": "Cohere", "category": "Private Tech & Quant", "domain": "Enterprise LLM & NLP" }
+  ],
+  "smartrecruiters_boards": [
+    { "slug": "CERN", "organization": "CERN (Live Careers)", "category": "Top Universities & Labs", "domain": "Physics / Computing / Engineering", "funding": "Paid / Stipend (CERN Fellow & Student Scale)" },
+    { "slug": "OECD", "organization": "OECD (Live Roles)", "category": "UN & Top NGOs", "domain": "Economics / Public Policy / Data", "funding": "Paid (OECD Paris Stipend Scale)" },
+    { "slug": "BoschGroup", "organization": "Bosch Global", "category": "Private Tech & Quant", "domain": "Autonomous Systems / Embedded / AI", "query": "intern" }
   ],
   "remotive": {
     "enabled": true,

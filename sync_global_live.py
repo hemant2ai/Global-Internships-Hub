@@ -1,10 +1,11 @@
-"""Fetch live international internships across public Greenhouse, Lever, Ashby & Remotive ATS feeds."""
+"""Fetch live international internships across Greenhouse, Lever, Ashby, SmartRecruiters & Remotive."""
 
 from __future__ import annotations
 
 import json
 import re
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -37,9 +38,16 @@ def infer_region_mode_visa(location: str, *, remote_flag: bool = False, workplac
     else:
         mode = "Onsite"
 
-    if any(t in low for t in ("united kingdom", "london", ", uk")):
+    if any(t in low for t in ("united kingdom", "london", ", uk", "gb")):
         region = "UK"
-    elif any(t in low for t in ("germany", "berlin", "munich", "switzerland", "zurich", "geneva", "france", "paris", "netherlands", "amsterdam", "dublin", "ireland", "europe", "emea", "stockholm", "poland", "spain", "belgium")):
+    elif any(
+        t in low
+        for t in (
+            "germany", "berlin", "munich", "stuttgart", "switzerland", "zurich", "geneva", "meyrin",
+            "france", "paris", "netherlands", "amsterdam", "dublin", "ireland", "europe", "emea",
+            "stockholm", "poland", "spain", "belgium", "ch", "fr", "de",
+        )
+    ):
         region = "Europe"
     elif any(t in low for t in ("singapore", "japan", "tokyo", "india", "bengaluru", "hyderabad", "sydney", "australia", "seoul", "taipei", "apac")):
         region = "Asia-Pacific"
@@ -69,8 +77,21 @@ def _parse_iso_date(value: Any) -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
 
-def _build_row(org: str, role: str, board: dict[str, Any], loc_raw: str, posted: str, url: str, source: str, *, remote_flag: bool = False, wp: str = "") -> dict[str, str]:
+def _build_row(
+    org: str,
+    role: str,
+    board: dict[str, Any],
+    loc_raw: str,
+    posted: str,
+    url: str,
+    source: str,
+    *,
+    remote_flag: bool = False,
+    wp: str = "",
+) -> dict[str, str]:
     region, clean_loc, mode, visa = infer_region_mode_visa(loc_raw, remote_flag=remote_flag, workplace_type=wp)
+    if board.get("visa"):
+        visa = str(board["visa"])
     return {
         "Organization": org,
         "Program/Role": role,
@@ -80,10 +101,10 @@ def _build_row(org: str, role: str, board: dict[str, Any], loc_raw: str, posted:
         "Location": clean_loc,
         "Mode": mode,
         "Visa/Citizenship Rule": visa,
-        "Eligibility": "UG / Masters / PhD Students Globally",
+        "Eligibility": board.get("eligibility") or "UG / Masters / PhD Students Globally",
         "Open Window": "Live Opening",
         "Deadline": "Rolling",
-        "Funding/Stipend": "Paid (Company Standard)",
+        "Funding/Stipend": board.get("funding") or "Paid (Company Standard)",
         "Perks": f"Live Global ATS Opening (Updated {posted})",
         "Application Link": url,
         "Status": "Rolling",
@@ -140,6 +161,26 @@ def fetch_ashby_board(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> lis
     return out
 
 
+def fetch_smartrecruiters_board(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
+    slug = board["slug"]
+    org = board.get("organization") or slug
+    q_param = f"&q={urllib.parse.quote(str(board['query']))}" if board.get("query") else ""
+    data = fetch_fn(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=50{q_param}")
+    out: list[dict[str, str]] = []
+    for job in (data.get("content", []) if isinstance(data, dict) else []):
+        title = str(job.get("name") or "").strip()
+        jid = str(job.get("id") or "").strip()
+        if not title or not jid or not INTERN_TITLE_RE.search(title):
+            continue
+        loc = job.get("location") or {}
+        parts = [str(loc.get("city") or "").strip(), str(loc.get("country") or "").strip().upper()]
+        loc_raw = ", ".join(p for p in parts if p)
+        url = f"https://jobs.smartrecruiters.com/{slug}/{jid}"
+        posted = _parse_iso_date(job.get("releasedDate"))
+        out.append(_build_row(org, title, board, loc_raw, posted, url, "SmartRecruiters", remote_flag=bool(loc.get("remote"))))
+    return out
+
+
 def fetch_remotive(url: str, fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
     data = fetch_fn(url)
     out: list[dict[str, str]] = []
@@ -162,7 +203,13 @@ def sync_global_opportunities(sources_path: Path, fetch_fn: Any = _fetch_json) -
     rows: list[dict[str, str]] = []
     errors: list[str] = []
 
-    for key, fn in (("greenhouse_boards", fetch_greenhouse_board), ("lever_boards", fetch_lever_board), ("ashby_boards", fetch_ashby_board)):
+    board_fetchers = (
+        ("greenhouse_boards", fetch_greenhouse_board),
+        ("lever_boards", fetch_lever_board),
+        ("ashby_boards", fetch_ashby_board),
+        ("smartrecruiters_boards", fetch_smartrecruiters_board),
+    )
+    for key, fn in board_fetchers:
         for board in cfg.get(key, []):
             try:
                 rows.extend(fn(board, fetch_fn=fetch_fn))

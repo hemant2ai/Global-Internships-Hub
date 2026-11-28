@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Global Internships Portal 2026 — 50+ Top Universities, UN/NGOs, Govts &amp; Tech</title>
+<title>Global Internships Portal — Top Universities, UN/NGOs, Govts &amp; Live Tech</title>
 <style>
   :root {
     --bg: #080d1a;
@@ -18,6 +18,7 @@
     --green: #22c55e;
     --amber: #f59e0b;
     --pink: #f472b6;
+    --red: #f87171;
   }
   * { box-sizing: border-box; }
   body {
@@ -28,84 +29,87 @@
     line-height: 1.5;
     min-height: 100vh;
   }
-  .container { max-width: 1360px; margin: 0 auto; padding: 26px 20px 64px; }
+  .container { max-width: 1380px; margin: 0 auto; padding: 24px 20px 84px; }
 
-  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 20px; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 18px; }
   h1 {
     margin: 0 0 6px; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.02em;
     background: linear-gradient(90deg, #38bdf8, #ffffff, #a855f7, #4ade80);
     -webkit-background-clip: text; -webkit-text-fill-color: transparent;
   }
-  .subtitle { margin: 0; color: var(--muted); font-size: 0.94rem; max-width: 790px; }
-  .header-actions { display: flex; flex-wrap: wrap; gap: 9px; }
+  .subtitle { margin: 0; color: var(--muted); font-size: 0.92rem; max-width: 780px; }
+  .header-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 
   .btn {
-    display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 10px;
-    font-size: 0.84rem; font-weight: 600; text-decoration: none; border: 1px solid var(--border);
+    display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 10px;
+    font-size: 0.82rem; font-weight: 600; text-decoration: none; border: 1px solid var(--border);
     color: var(--text); background: var(--surface); cursor: pointer; font-family: inherit;
   }
   .btn:hover { background: var(--surface-2); border-color: var(--accent); }
   .btn-primary { background: var(--accent-strong); border-color: var(--accent-strong); color: #fff; }
-  .btn-sm { padding: 5px 10px; font-size: 0.78rem; border-radius: 8px; }
+  .btn-sm { padding: 5px 9px; font-size: 0.76rem; border-radius: 8px; }
   .btn-saved { background: rgba(56,189,248,.16); border-color: var(--accent); color: #bae6fd; }
   .btn-applied { background: rgba(34,197,94,.18); border-color: var(--green); color: #86efac; }
+  .btn-compare { background: rgba(168,85,247,.18); border-color: var(--purple); color: #e9d5ff; }
 
-  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 16px; }
   .kpi-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
-  .kpi-label { color: var(--muted); font-size: 0.73rem; text-transform: uppercase; letter-spacing: 0.04em; }
-  .kpi-value { font-size: 1.5rem; font-weight: 700; margin-top: 4px; }
+  .kpi-label { color: var(--muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  .kpi-value { font-size: 1.48rem; font-weight: 700; margin-top: 4px; }
 
   .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
   .tab-btn {
     padding: 8px 14px; border-radius: 10px; border: 1px solid var(--border);
-    background: var(--surface); color: var(--muted); font-weight: 600; font-size: 0.86rem; cursor: pointer; font-family: inherit;
+    background: var(--surface); color: var(--muted); font-weight: 600; font-size: 0.85rem; cursor: pointer; font-family: inherit;
   }
   .tab-btn.active { background: rgba(56,189,248,.16); border-color: var(--accent); color: #fff; }
   .panel { display: none; }
   .panel.active { display: block; }
 
-  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 10px; }
   .chip {
-    padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
-    background: var(--surface); color: var(--muted); font-size: 0.8rem; font-weight: 600; cursor: pointer;
+    padding: 6px 11px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--muted); font-size: 0.78rem; font-weight: 600; cursor: pointer;
   }
   .chip:hover { border-color: var(--accent); color: var(--text); }
   .chip.active { background: rgba(56,189,248,.18); border-color: var(--accent); color: #fff; }
+  .chip-bundle { border-color: rgba(168,85,247,.45); color: #d8b4fe; }
+  .chip-bundle.active { background: rgba(168,85,247,.22); border-color: var(--purple); color: #fff; }
 
   .wizard-bar {
-    background: var(--surface); border: 1px solid rgba(56,189,248,.45); border-radius: 12px;
-    padding: 11px 14px; margin-bottom: 12px; display: flex; flex-direction: column; gap: 7px;
+    background: var(--surface); border: 1px solid rgba(56,189,248,.42); border-radius: 12px;
+    padding: 11px 14px; margin-bottom: 11px; display: flex; flex-direction: column; gap: 7px;
   }
   .wizard-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-  .wizard-row select { width: auto; padding: 6px 10px; font-size: 0.8rem; }
+  .wizard-row select { width: auto; padding: 6px 10px; font-size: 0.79rem; }
 
   .controls {
-    background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 13px;
-    display: grid; grid-template-columns: 1.8fr repeat(6, minmax(118px, 1fr)); gap: 9px; margin-bottom: 12px;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px;
+    display: grid; grid-template-columns: 1.8fr repeat(6, minmax(115px, 1fr)); gap: 9px; margin-bottom: 12px;
   }
   @media (max-width: 1180px) { .controls { grid-template-columns: repeat(3, 1fr); } .controls input { grid-column: 1 / -1; } }
   @media (max-width: 640px) { .controls { grid-template-columns: 1fr 1fr; } }
 
   input, select, textarea {
-    width: 100%; padding: 9px 11px; border-radius: 9px; border: 1px solid var(--border);
-    background: var(--bg); color: var(--text); font-size: 0.84rem; outline: none; font-family: inherit;
+    width: 100%; padding: 8px 10px; border-radius: 9px; border: 1px solid var(--border);
+    background: var(--bg); color: var(--text); font-size: 0.83rem; outline: none; font-family: inherit;
   }
   input:focus, select:focus, textarea:focus { border-color: var(--accent); }
 
-  .meta-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; font-size: 0.86rem; color: var(--muted); }
-  .meta-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .meta-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; font-size: 0.84rem; color: var(--muted); }
+  .meta-actions { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
 
   .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
-  table { width: 100%; border-collapse: collapse; font-size: 0.83rem; min-width: 1160px; }
-  th, td { padding: 11px 12px; border-bottom: 1px solid rgba(37,52,89,.7); text-align: left; vertical-align: middle; }
-  th { font-size: 0.72rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); background: var(--surface-2); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.82rem; min-width: 1180px; }
+  th, td { padding: 10px 11px; border-bottom: 1px solid rgba(37,52,89,.7); text-align: left; vertical-align: middle; }
+  th { font-size: 0.71rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); background: var(--surface-2); }
   tr:hover td { background: rgba(255,255,255,.025); }
 
-  .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(305px, 1fr)); gap: 14px; }
+  .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 14px; }
   .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
-  .small-sub { display: block; font-size: 0.74rem; color: var(--muted); margin-top: 2px; }
+  .small-sub { display: block; font-size: 0.73rem; color: var(--muted); margin-top: 2px; }
 
-  .pill { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; white-space: nowrap; }
+  .pill { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 0.69rem; font-weight: 700; white-space: nowrap; }
   .p-uni { background: rgba(56,189,248,.16); color: #bae6fd; border: 1px solid rgba(56,189,248,.4); }
   .p-ngo { background: rgba(34,197,94,.16); color: #86efac; border: 1px solid rgba(34,197,94,.4); }
   .p-gov { background: rgba(251,191,36,.16); color: #fde047; border: 1px solid rgba(251,191,36,.4); }
@@ -113,24 +117,36 @@
   .p-open { background: rgba(34,197,94,.2); color: #86efac; }
   .p-roll { background: rgba(56,189,248,.15); color: #7dd3fc; }
   .p-seas { background: rgba(251,191,36,.15); color: #fde047; }
+  .tag-mini { display: inline-block; padding: 1px 6px; margin: 2px 3px 0 0; border-radius: 6px; font-size: 0.68rem; background: rgba(255,255,255,.06); border: 1px solid var(--border); color: #cbd5e1; }
 
   .pagination-bar { display: flex; justify-content: center; align-items: center; gap: 12px; padding: 14px; border-top: 1px solid var(--border); background: var(--surface-2); }
   .months-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); gap: 8px; margin-bottom: 16px; }
   .m-box { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px; text-align: center; cursor: pointer; }
   .m-box.active { border-color: var(--accent); background: rgba(56,189,248,.16); }
-  .modal-bg { position: fixed; inset: 0; background: rgba(2,6,18,.82); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 60; }
+
+  .compare-tray {
+    position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+    background: var(--surface-2); border: 1px solid var(--purple); border-radius: 14px;
+    padding: 10px 14px; display: none; align-items: center; flex-wrap: wrap; gap: 10px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.6); z-index: 50; max-width: 94vw;
+  }
+  .compare-tray.show { display: flex; }
+
+  .modal-bg { position: fixed; inset: 0; background: rgba(2,6,18,.84); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 60; }
   .modal-bg.open { display: flex; }
-  .modal { background: var(--surface); border: 1px solid var(--accent); border-radius: 16px; max-width: 660px; width: 100%; padding: 20px; }
+  .modal { background: var(--surface); border: 1px solid var(--accent); border-radius: 16px; max-width: 680px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 20px; }
+  .modal-wide { max-width: 1080px; }
 </style>
 </head>
 <body>
 <div class="container">
   <header>
     <div>
-      <h1>Global Internships Portal 2026</h1>
-      <p class="subtitle">Largest open-source directory across <strong>50+ Global Universities &amp; Labs</strong> (CERN, ETH, EPFL, INSAIT, CISPA, Aalto, DESY, INRIA, Max Planck, CMU, Caltech, WHOI, LPI, Mitacs, KAUST, MBZUAI, OIST, UTokyo, NUS/NTU, HKUST), <strong>UN &amp; NGOs</strong>, <strong>Global Govts</strong>, and <strong>Live Private Tech / Quant ATS Boards</strong>.</p>
+      <h1>Global Internships Portal</h1>
+      <p class="subtitle">Auto-updating open directory spanning <strong>50+ Global Universities &amp; Labs</strong> (CERN, ETH Zurich, EPFL, INSAIT, CISPA, Aalto, DESY, INRIA, Max Planck, CMU, Caltech, WHOI, LPI, Mitacs, KAUST, MBZUAI, OIST, UTokyo, NUS/NTU, HKUST), <strong>UN &amp; NGOs</strong>, <strong>Global Govts</strong>, and <strong>Live ATS Feeds</strong>.</p>
     </div>
     <div class="header-actions">
+      <button class="btn" id="btn-share-link">Share Filtered Link</button>
       <a class="btn" href="Global_Internships.csv" download>Download CSV</a>
       <a class="btn" href="assets/internships.ics" download>Calendar (.ics)</a>
       <a class="btn" href="assets/feed.xml" target="_blank">RSS Alerts</a>
@@ -144,15 +160,15 @@
     <div class="kpi-card"><div class="kpi-label">Universities &amp; Labs</div><div class="kpi-value" style="color:var(--accent)" id="kpi-unis">—</div></div>
     <div class="kpi-card"><div class="kpi-label">Fully Funded (Flights+Housing)</div><div class="kpi-value" style="color:var(--green)" id="kpi-funded">—</div></div>
     <div class="kpi-card"><div class="kpi-label">UN / NGOs / Govts</div><div class="kpi-value" style="color:var(--amber)" id="kpi-un-gov">—</div></div>
-    <div class="kpi-card"><div class="kpi-label">My Tracker (Saved / Applied)</div><div class="kpi-value" style="color:var(--pink)" id="kpi-tracker">0 / 0</div></div>
+    <div class="kpi-card"><div class="kpi-label">My Pipeline (Saved / Active)</div><div class="kpi-value" style="color:var(--pink)" id="kpi-tracker">0 / 0</div></div>
   </section>
 
   <nav class="tabs">
     <button class="tab-btn active" data-tab="portal">Live Global Portal</button>
     <button class="tab-btn" data-tab="cal">12-Month Deadlines Calendar</button>
-    <button class="tab-btn" data-tab="tracker">My Tracker &amp; Visa/Docs Checklist</button>
+    <button class="tab-btn" data-tab="tracker">My Pipeline, GPA Converter &amp; Docs</button>
     <button class="tab-btn" data-tab="visa">Visa Rules &amp; Faculty Portals</button>
-    <button class="tab-btn" data-tab="templates">Motivation Letters, Templates &amp; Guide</button>
+    <button class="tab-btn" data-tab="templates">Cold-Email Builder &amp; Templates</button>
   </nav>
 
   <!-- TAB 1: MAIN PORTAL -->
@@ -160,30 +176,37 @@
     <div class="chips" id="quick-chips">
       <button class="chip active" data-chip="all">All International</button>
       <button class="chip" data-chip="uni">Top Universities &amp; Labs</button>
-      <button class="chip" data-chip="funded">Fully Funded (Flights+Housing)</button>
+      <button class="chip" data-chip="funded">Fully Funded</button>
       <button class="chip" data-chip="open">Open / Rolling Now</button>
-      <button class="chip" data-chip="ngo">UN Agencies &amp; NGOs</button>
+      <button class="chip" data-chip="ngo">UN &amp; Top NGOs</button>
       <button class="chip" data-chip="gov">Global Governments</button>
       <button class="chip" data-chip="tech">Private Tech &amp; Quant</button>
       <button class="chip" data-chip="remote">No-Visa Remote</button>
     </div>
 
-    <!-- INTERACTIVE GLOBAL ELIGIBILITY MATCHER -->
+    <div class="chips" id="cluster-chips">
+      <span style="font-size:0.76rem;color:#d8b4fe;font-weight:700;align-self:center;margin-right:4px">1-Effort Bundles:</span>
+      <button class="chip chip-bundle" data-cluster="amgen">Amgen Scholars Network (1 Rubric)</button>
+      <button class="chip chip-bundle" data-cluster="zero_ielts_swiss_eu">Zero-IELTS Swiss &amp; EU Cluster</button>
+      <button class="chip chip-bundle" data-cluster="cold_pi">Cold-PI Direct Outreach</button>
+      <button class="chip chip-bundle" data-cluster="zero_visa_remote">Zero-Visa Remote &amp; Open Source</button>
+    </div>
+
     <div class="wizard-bar">
       <div class="wizard-row">
-        <strong style="font-size:0.84rem;color:#7dd3fc">Global Eligibility Matcher:</strong>
+        <strong style="font-size:0.83rem;color:#7dd3fc">Eligibility &amp; Perks Matcher:</strong>
         <select id="w-degree">
           <option value="">Any Degree Level</option>
           <option value="UG">Undergraduate (B.Sc / B.Tech / B.A)</option>
-          <option value="Masters">Master's (M.Sc / M.Tech / MPP / MBA)</option>
-          <option value="PhD">PhD / Doctoral Researcher</option>
+          <option value="Masters">Master's (M.Sc / M.Tech / MPP)</option>
+          <option value="PhD">PhD / Doctoral</option>
           <option value="Recent Grad">Recent Graduate (&lt; 1 Yr)</option>
         </select>
         <select id="w-visa">
           <option value="">Any Nationality / Visa</option>
-          <option value="global">Outside US/EU (Open Globally + Visa Sponsored)</option>
-          <option value="novisa">No Passport/Visa Needed (100% Remote)</option>
-          <option value="partner">US / Canada / EU / Partner Countries</option>
+          <option value="global">Outside US/EU (Open Globally + Visa)</option>
+          <option value="novisa">No Passport/Visa Needed (Remote)</option>
+          <option value="partner">US / Canada / EU / Partner Quotas</option>
         </select>
         <select id="w-domain">
           <option value="">All Research &amp; Tech Fields</option>
@@ -192,13 +215,18 @@
           <option value="">English Exam Status</option>
           <option value="no_ielts">No IELTS / English Waiver Friendly</option>
         </select>
-        <button class="btn btn-sm" id="btn-w-reset">Reset</button>
+        <select id="w-perk">
+          <option value="">Any Housing / Flight Perks</option>
+          <option value="housing">Housing Included</option>
+          <option value="airfare">Airfare / Travel Covered</option>
+        </select>
+        <button class="btn btn-sm" id="btn-w-reset">Clear Matcher</button>
       </div>
       <div id="wizard-advice" style="font-size:0.78rem;color:#86efac"></div>
     </div>
 
     <div class="controls">
-      <input type="search" id="f-search" placeholder="Search KAUST, MBZUAI, INSAIT, CISPA, ETH, Mitacs, WHOI, UN, Python...">
+      <input type="search" id="f-search" placeholder="Search CERN, ETH, EPFL, INSAIT, KAUST, OIST, OECD, OpenAI, Python...">
       <select id="f-region"><option value="">All Regions</option></select>
       <select id="f-status"><option value="">All Statuses</option><option value="Open Now">Open Now</option><option value="Rolling">Rolling</option><option value="Seasonal Window">Seasonal Window</option></select>
       <select id="f-month">
@@ -212,10 +240,12 @@
         <option value="paid">All Paid / Stipend</option>
       </select>
       <select id="f-tracker">
-        <option value="">Tracker: All</option>
+        <option value="">Pipeline: All</option>
         <option value="saved">Saved Only</option>
-        <option value="applied">Applied Only</option>
-        <option value="todo">Not Applied Yet</option>
+        <option value="Emailed PI">Emailed PI</option>
+        <option value="Waiting LOR">Waiting on LOR</option>
+        <option value="Submitted">Submitted / Applied</option>
+        <option value="todo">Not Submitted Yet</option>
       </select>
       <select id="f-sort">
         <option value="recommended">Sort: Open First</option>
@@ -227,6 +257,7 @@
     <div class="meta-bar">
       <span id="result-count">Loading global opportunities...</span>
       <div class="meta-actions">
+        <span id="link-health-pill" class="pill p-roll" style="display:none"></span>
         <span id="last-updated"></span>
         <button class="btn btn-sm" id="btn-toggle-layout">Card View</button>
         <button class="btn btn-sm" id="btn-export-filtered">Export Filtered CSV</button>
@@ -242,10 +273,10 @@
             <th>Program / Field</th>
             <th>Category</th>
             <th>Region &amp; Visa Rule</th>
-            <th>Eligibility Criteria</th>
+            <th>Eligibility &amp; Perks</th>
             <th>Window &amp; Funding</th>
             <th>Status</th>
-            <th>Tracker / Apply</th>
+            <th>Actions / Apply</th>
           </tr>
         </thead>
         <tbody id="portal-tbody"></tbody>
@@ -268,19 +299,41 @@
     </div>
   </section>
 
-  <!-- TAB 3: TRACKER & CHECKLIST -->
+  <!-- TAB 3: PIPELINE TRACKER, GPA CONVERTER & CHECKLIST -->
   <section id="tab-tracker" class="panel">
     <div class="cards-grid">
       <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
-          <h2 style="margin:0">My International Applications</h2>
-          <button class="btn btn-sm" id="btn-export-tracker">Export Tracker CSV</button>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+          <h2 style="margin:0">My Application &amp; LOR Pipeline</h2>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <button class="btn btn-sm" id="btn-export-tracker">Export CSV</button>
+            <button class="btn btn-sm" id="btn-export-json">Backup JSON</button>
+            <label class="btn btn-sm" style="margin:0">Restore JSON<input type="file" id="inp-import-json" accept=".json" style="display:none"></label>
+          </div>
         </div>
         <div id="tracker-list"></div>
       </div>
-      <div class="card">
-        <h2 style="margin:0 0 8px">International Docs &amp; Passport Readiness (<span id="prep-pct">0%</span>)</h2>
-        <div id="doc-checklist"></div>
+
+      <div style="display:grid;gap:14px">
+        <div class="card">
+          <h2 style="margin:0 0 8px">International GPA &amp; Grade Converter</h2>
+          <span class="small-sub" style="margin-bottom:10px">Convert local scores for US (4.0) &amp; German ETH / DAAD / Max Planck Bavarian forms.</span>
+          <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:8px;margin-bottom:10px">
+            <select id="gpa-scale">
+              <option value="10">10-Point CGPA (India / SGPA)</option>
+              <option value="100">Percentage (% Marks)</option>
+              <option value="4">US 4.0 Scale</option>
+              <option value="de">German Bavarian Scale (1.0–4.0)</option>
+            </select>
+            <input type="number" id="gpa-val" step="0.01" value="8.8" min="0" max="100">
+          </div>
+          <div id="gpa-out" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:10px;font-size:0.82rem;display:grid;gap:4px"></div>
+        </div>
+
+        <div class="card">
+          <h2 style="margin:0 0 8px">International Docs &amp; Passport Readiness (<span id="prep-pct">0%</span>)</h2>
+          <div id="doc-checklist"></div>
+        </div>
       </div>
     </div>
   </section>
@@ -293,14 +346,15 @@
     </div>
   </section>
 
-  <!-- TAB 5: TEMPLATES -->
+  <!-- TAB 5: COLD EMAIL BUILDER & TEMPLATES -->
   <section id="tab-templates" class="panel">
     <div class="cards-grid" style="margin-bottom:14px">
       <div class="card">
-        <h2 style="margin-top:0">International Professor / UN Motivation Generator</h2>
+        <h2 style="margin-top:0">Interactive Professor / UN Cold-Email Builder</h2>
         <div style="display:grid;gap:9px">
+          <select id="e-lab-preset"><option value="">Quick Load Target Lab from Faculty Directory...</option></select>
           <select id="e-type"><option value="prof">Global Professor Cold Email (ETH / EPFL / Max Planck / MIT / KAUST)</option><option value="un">UN / UNDP / WHO / World Bank / EU Motivation Letter</option></select>
-          <input id="e-me" value="Priya Sharma, 3rd Year B.Tech Computer Science (GPA 9.1/10)">
+          <input id="e-me" value="Priya Sharma, 3rd Year B.Tech Computer Science (CGPA 8.8/10 | US ~3.7/4.0)">
           <input id="e-target" value="Prof. Mueller / Selection Committee">
           <input id="e-org" value="ETH Zurich — Machine Learning Systems Lab">
           <input id="e-proof" value="Built a reproducible PyTorch benchmark cutting distributed training memory by 32% (GitHub link)">
@@ -308,7 +362,7 @@
       </div>
       <div class="card">
         <h2 style="margin-top:0">Ready-to-Send Draft</h2>
-        <textarea id="e-out" rows="11"></textarea>
+        <textarea id="e-out" rows="12"></textarea>
         <button class="btn btn-primary" style="margin-top:10px" id="btn-copy-email">Copy Draft</button>
       </div>
     </div>
@@ -316,18 +370,61 @@
   </section>
 </div>
 
-<!-- DETAIL & PERSONAL NOTE MODAL -->
+<!-- COMPARE TRAY -->
+<div class="compare-tray" id="compare-tray">
+  <span style="font-size:0.82rem;font-weight:700;color:#e9d5ff">Compare (<span id="cmp-count">0</span>/4):</span>
+  <div id="cmp-pills" style="display:flex;gap:6px;flex-wrap:wrap"></div>
+  <button class="btn btn-primary btn-sm" id="btn-open-compare">Compare Side-by-Side</button>
+  <button class="btn btn-sm" id="btn-clear-compare">Clear</button>
+</div>
+
+<!-- COMPARE MODAL -->
+<div class="modal-bg" id="compare-modal">
+  <div class="modal modal-wide">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+      <h2 style="margin:0">Side-by-Side Fellowship &amp; Cost Comparison</h2>
+      <button class="btn btn-sm" onclick="document.getElementById('compare-modal').classList.remove('open')">Close</button>
+    </div>
+    <div class="table-wrap" id="compare-body"></div>
+  </div>
+</div>
+
+<!-- DETAIL, PIPELINE STAGE & LOR MODAL -->
 <div class="modal-bg" id="detail-modal">
   <div class="modal">
     <div style="display:flex;justify-content:space-between;align-items:start;gap:10px;margin-bottom:10px">
       <div><span class="pill p-uni" id="dm-cat"></span><h2 id="dm-title" style="margin:6px 0 0"></h2></div>
       <button class="btn btn-sm" onclick="document.getElementById('detail-modal').classList.remove('open')">Close</button>
     </div>
-    <div id="dm-body" style="font-size:0.86rem;display:grid;gap:7px;margin-bottom:12px"></div>
-    <textarea id="dm-note" rows="3" placeholder="Save personal note: Referee email status, passport renewal, Prof reply date..."></textarea>
+    <div id="dm-body" style="font-size:0.85rem;display:grid;gap:6px;margin-bottom:12px"></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px">
+      <div>
+        <label class="small-sub">Pipeline Stage</label>
+        <select id="dm-stage">
+          <option value="Saved">Saved</option>
+          <option value="Emailed PI">Emailed PI</option>
+          <option value="Waiting LOR">Waiting on LOR</option>
+          <option value="Submitted">Submitted / Applied</option>
+          <option value="Interview">Interview</option>
+          <option value="Offer">Offer</option>
+        </select>
+      </div>
+      <div>
+        <label class="small-sub">Reference Letters (LORs)</label>
+        <select id="dm-lor">
+          <option value="0/2 LORs">0/2 LORs Confirmed</option>
+          <option value="1/2 LORs">1/2 LORs Uploaded</option>
+          <option value="2/2 LORs Done">2/2 LORs Complete</option>
+          <option value="3/3 LORs Done">3/3 LORs Complete</option>
+          <option value="No LOR Needed">No LOR Needed</option>
+        </select>
+      </div>
+    </div>
+    <input id="dm-pi" placeholder="PI Name / Referee Email (e.g. prof@ethz.ch)" style="margin-bottom:8px" />
+    <textarea id="dm-note" rows="3" placeholder="Personal note: Follow-up date, passport status, paper notes..."></textarea>
     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
       <a class="btn btn-primary" id="dm-link" href="#" target="_blank">Open Official Portal -></a>
-      <button class="btn" id="dm-save-note">Save Note</button>
+      <button class="btn" id="dm-save-note">Save Pipeline Progress</button>
     </div>
   </div>
 </div>
@@ -340,7 +437,7 @@ const DOC_ITEMS = [
   "Valid Passport (6+ Months Beyond End of Internship)",
   "1-2 Page International Academic CV (PDF with GitHub/Scholar links)",
   "Official University Transcript + Grading Scale Explanation",
-  "English Medium Instruction Certificate / Waiver Letter (for EU/ETH/Mitacs)",
+  "English Medium Instruction Certificate / Waiver Letter (ETH/EPFL/Mitacs)",
   "2 Academic Referee Emails Briefed 4 Weeks Before Deadline",
   "500-Word Tailored Research Motivation / Policy Statement",
 ];
@@ -349,10 +446,12 @@ let hubData = { opportunities: [], visa_guide: [], faculty_portals: [], template
 let allOpps = [];
 let filteredOpps = [];
 let activeChip = "all";
+let activeCluster = "";
 let cardMode = false;
 let currentPage = 1;
 const PAGE_SIZE = 30;
 let selectedCalMonth = new Date().getMonth() + 1;
+let compareKeys = [];
 
 const esc = s => String(s || "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
 const oppKey = o => `${o.Organization}:::${o["Program/Role"]}`;
@@ -366,17 +465,59 @@ function saveTrackerMap(m) {
 }
 function updateTrackerKPIs() {
   const vals = Object.values(getTrackerMap());
-  document.getElementById("kpi-tracker").textContent =
-    `${vals.filter(v => v.saved || v.stage).length} / ${vals.filter(v => ["Applied","Interviewing","Offer"].includes(v.stage)).length}`;
+  const activeCount = vals.filter(v => ["Emailed PI","Waiting LOR","Submitted","Applied","Interview","Offer"].includes(v.stage)).length;
+  document.getElementById("kpi-tracker").textContent = `${vals.filter(v => v.saved || v.stage).length} / ${activeCount}`;
 }
 window.toggleTrackState = (key, targetStage) => {
   const m = getTrackerMap();
-  const cur = m[key] || { saved: false, stage: "", note: "" };
+  const cur = m[key] || { saved: false, stage: "", lor: "0/2 LORs", pi: "", note: "" };
   if (targetStage === "Saved") { cur.saved = !cur.saved; cur.stage = cur.saved ? (cur.stage || "Saved") : ""; }
   else { cur.stage = cur.stage === targetStage ? "Saved" : targetStage; cur.saved = true; }
   if (!cur.saved && !cur.note && !cur.stage) delete m[key]; else m[key] = cur;
   saveTrackerMap(m);
 };
+
+window.toggleCompare = (key) => {
+  const idx = compareKeys.indexOf(key);
+  if (idx >= 0) compareKeys.splice(idx, 1);
+  else if (compareKeys.length < 4) compareKeys.push(key);
+  else alert("Compare up to 4 programs side-by-side at once.");
+  renderCompareTray();
+  renderPortal();
+};
+
+function renderCompareTray() {
+  const tray = document.getElementById("compare-tray");
+  document.getElementById("cmp-count").textContent = compareKeys.length;
+  document.getElementById("cmp-pills").innerHTML = compareKeys.map(k => {
+    const [org] = k.split(":::");
+    return `<span class="pill p-uni" style="cursor:pointer" onclick="toggleCompare('${esc(k)}')">${esc(org)} ×</span>`;
+  }).join("");
+  tray.classList.toggle("show", compareKeys.length > 0);
+}
+
+function openCompareModal() {
+  const items = compareKeys.map(k => allOpps.find(o => oppKey(o) === k)).filter(Boolean);
+  if (!items.length) return;
+  const rows = [
+    ["Program", o => `<strong>${esc(o["Program/Role"])}</strong>`],
+    ["Category & Region", o => `${esc(o.Category)} • ${esc(o.Region)} (${esc(o.Mode)})`],
+    ["Visa / Eligibility", o => `${esc(o["Visa/Citizenship Rule"])}<div class="small-sub">${esc(o.Eligibility)}</div>`],
+    ["Open Window", o => `${esc(o["Open Window"])} (<span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span>)`],
+    ["Funding / Stipend", o => `<strong style="color:${o.is_fully_funded ? "#4ade80" : "#e9eefc"}">${esc(o["Funding/Stipend"])}</strong>`],
+    ["Housing Included?", o => o.housing_included ? `<span style="color:#4ade80">Yes (Dorm / Allowance)</span>` : `<span style="color:var(--muted)">Self-Arranged</span>`],
+    ["Airfare Covered?", o => o.airfare_covered ? `<span style="color:#4ade80">Yes (Flight / Travel)</span>` : `<span style="color:var(--muted)">No / Check Grant</span>`],
+    ["Reference Load", o => esc(o.lor_estimate || "—")],
+    ["Link Status", o => esc(o.link_status || "unchecked")],
+    ["Portal", o => `<a class="btn btn-primary btn-sm" href="${esc(o["Application Link"])}" target="_blank">Apply -></a>`],
+  ];
+  document.getElementById("compare-body").innerHTML = `
+    <table style="min-width:650px">
+      <thead><tr><th>Criterion</th>${items.map(o => `<th>${esc(o.Organization)}</th>`).join("")}</tr></thead>
+      <tbody>${rows.map(([lbl, fn]) => `<tr><td><strong>${lbl}</strong></td>${items.map(o => `<td>${fn(o)}</td>`).join("")}</tr>`).join("")}</tbody>
+    </table>`;
+  document.getElementById("compare-modal").classList.add("open");
+}
 
 function catBadge(cat) {
   if (cat.includes("Universities")) return "p-uni";
@@ -402,12 +543,39 @@ function updateWizardAdvice() {
   const deg = document.getElementById("w-degree").value;
   const visa = document.getElementById("w-visa").value;
   const ielts = document.getElementById("w-ielts").value;
+  const perk = document.getElementById("w-perk").value;
   const tips = [];
-  if (deg === "UG") tips.push("Undergrad Tip: Target CERN, ETH SSRF, EPFL, INSAIT, CMU RISS, Caltech SURF, KAUST, OIST & Amgen Scholars.");
-  if (deg === "Masters") tips.push("Master's Tip: Check IMF, World Bank, ADB, NII Japan, A*STAR SIPGA, ESA & CISPA.");
-  if (visa === "global") tips.push("Visa Filter Active: Hiding US-citizen-only & EU-citizen-only quotas so every shown program sponsors or accepts global applicants.");
-  if (ielts === "no_ielts") tips.push("No-IELTS Filter Active: Most EU/Swiss/Middle East research fellowships waive TOEFL/IELTS with a university English-medium letter.");
+  if (deg === "UG") tips.push("Undergrad: CERN, ETH SSRF, EPFL, INSAIT, CMU RISS, Caltech SURF, KAUST, OIST & Amgen.");
+  if (deg === "Masters") tips.push("Master's: IMF, World Bank, ADB, NII Japan, A*STAR SIPGA, ESA & CISPA.");
+  if (visa === "global") tips.push("Global Visa Safe: Hiding US/EU-citizen-only quotas.");
+  if (ielts === "no_ielts") tips.push("No-IELTS: University English-medium letter suffices.");
+  if (perk === "housing") tips.push("Housing Included: Cuts out $1k+/mo city rent.");
+  if (activeCluster === "amgen") tips.push("Cluster Active: 1 Amgen application rubric works across Kyoto, UTokyo, Tsinghua, Stanford, UCLA & UC Berkeley.");
   document.getElementById("wizard-advice").textContent = tips.join(" • ");
+}
+
+function syncUrlParams() {
+  const p = new URLSearchParams();
+  if (activeChip !== "all") p.set("chip", activeChip);
+  if (activeCluster) p.set("cluster", activeCluster);
+  const map = { degree:"w-degree", visa:"w-visa", domain:"w-domain", ielts:"w-ielts", perk:"w-perk", region:"f-region", status:"f-status", month:"f-month", funding:"f-funding", q:"f-search" };
+  Object.entries(map).forEach(([k, id]) => { const v = document.getElementById(id).value.trim(); if (v) p.set(k, v); });
+  const qs = p.toString();
+  window.history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
+}
+
+function loadUrlParams() {
+  const p = new URLSearchParams(location.search);
+  if (p.get("chip")) {
+    activeChip = p.get("chip");
+    document.querySelectorAll("#quick-chips .chip").forEach(c => c.classList.toggle("active", c.dataset.chip === activeChip));
+  }
+  if (p.get("cluster")) {
+    activeCluster = p.get("cluster");
+    document.querySelectorAll("#cluster-chips .chip").forEach(c => c.classList.toggle("active", c.dataset.cluster === activeCluster));
+  }
+  const map = { degree:"w-degree", visa:"w-visa", domain:"w-domain", ielts:"w-ielts", perk:"w-perk", region:"f-region", status:"f-status", month:"f-month", funding:"f-funding", q:"f-search" };
+  Object.entries(map).forEach(([k, id]) => { if (p.get(k)) document.getElementById(id).value = p.get(k); });
 }
 
 function applyFilters() {
@@ -416,6 +584,7 @@ function applyFilters() {
   const wVisa = document.getElementById("w-visa").value;
   const wDom = document.getElementById("w-domain").value;
   const wIelts = document.getElementById("w-ielts").value;
+  const wPerk = document.getElementById("w-perk").value;
 
   const reg = document.getElementById("f-region").value;
   const st = document.getElementById("f-status").value;
@@ -427,9 +596,12 @@ function applyFilters() {
 
   filteredOpps = allOpps.filter(o => {
     if (!matchesChip(o)) return false;
+    if (activeCluster && !(o.cluster_tags || []).includes(activeCluster)) return false;
     if (deg && !(o.degree_levels || []).includes(deg)) return false;
     if (wDom && o.domain_group !== wDom) return false;
     if (wIelts === "no_ielts" && !o.no_ielts_friendly) return false;
+    if (wPerk === "housing" && !o.housing_included) return false;
+    if (wPerk === "airfare" && !o.airfare_covered) return false;
 
     const vr = (o["Visa/Citizenship Rule"] || "").toLowerCase();
     if (wVisa === "global" && !/(open globally|all nationalities|no visa|sponsor|member)/.test(vr)) return false;
@@ -444,8 +616,8 @@ function applyFilters() {
 
     const state = trMap[oppKey(o)] || {};
     if (trF === "saved" && !state.saved) return false;
-    if (trF === "applied" && !["Applied","Interviewing","Offer"].includes(state.stage)) return false;
-    if (trF === "todo" && ["Applied","Interviewing","Offer"].includes(state.stage)) return false;
+    if (["Emailed PI","Waiting LOR","Submitted"].includes(trF) && state.stage !== trF && !(trF === "Submitted" && state.stage === "Applied")) return false;
+    if (trF === "todo" && ["Submitted","Applied","Interview","Offer"].includes(state.stage)) return false;
     if (q && !`${o.Organization} ${o["Program/Role"]} ${o.Category} ${o.Domain} ${o.Location} ${o.Region} ${o.Eligibility} ${o["Visa/Citizenship Rule"]} ${o["Funding/Stipend"]}`.toLowerCase().includes(q)) return false;
     return true;
   });
@@ -457,6 +629,8 @@ function applyFilters() {
     filteredOpps.sort((a, b) => rank(a.Status) - rank(b.Status));
   }
   currentPage = 1;
+  syncUrlParams();
+  updateWizardAdvice();
   renderPortal();
 }
 
@@ -470,18 +644,37 @@ window.openDetailModal = (idx) => {
     <div><strong>Location / Mode:</strong> ${esc(o.Location)} (${esc(o.Mode)})</div>
     <div><strong>Visa / Citizenship Rule:</strong> ${esc(o["Visa/Citizenship Rule"])}</div>
     <div><strong>Eligibility Criteria:</strong> ${esc(o.Eligibility)} (Levels: ${(o.degree_levels || []).join(", ")})</div>
-    <div><strong>Open Window &amp; Funding:</strong> ${esc(o["Open Window"])} • ${esc(o["Funding/Stipend"])}</div>
-    <div><strong>Highlights:</strong> ${esc(o.Perks)}</div>`;
+    <div><strong>Window &amp; Funding:</strong> ${esc(o["Open Window"])} • ${esc(o["Funding/Stipend"])}</div>
+    <div><strong>Perks &amp; LORs:</strong> ${o.housing_included ? "Housing Included • " : ""}${o.airfare_covered ? "Airfare Covered • " : ""}${esc(o.lor_estimate || "")}</div>`;
+  document.getElementById("dm-stage").value = st.stage || "Saved";
+  document.getElementById("dm-lor").value = st.lor || "0/2 LORs";
+  document.getElementById("dm-pi").value = st.pi || "";
   document.getElementById("dm-note").value = st.note || "";
   document.getElementById("dm-link").href = o["Application Link"];
   document.getElementById("dm-save-note").onclick = () => {
     const m = getTrackerMap();
-    const cur = m[key] || { saved: true, stage: "Saved", note: "" };
-    cur.note = document.getElementById("dm-note").value.trim(); cur.saved = true;
-    m[key] = cur; saveTrackerMap(m); document.getElementById("detail-modal").classList.remove("open");
+    m[key] = {
+      saved: true,
+      stage: document.getElementById("dm-stage").value,
+      lor: document.getElementById("dm-lor").value,
+      pi: document.getElementById("dm-pi").value.trim(),
+      note: document.getElementById("dm-note").value.trim(),
+    };
+    saveTrackerMap(m);
+    document.getElementById("detail-modal").classList.remove("open");
   };
   document.getElementById("detail-modal").classList.add("open");
 };
+
+function renderPerksTags(o) {
+  const tags = [];
+  if (o.housing_included) tags.push(`<span class="tag-mini">Housing</span>`);
+  if (o.airfare_covered) tags.push(`<span class="tag-mini">Airfare</span>`);
+  if (o.lor_estimate) tags.push(`<span class="tag-mini">${esc(o.lor_estimate)}</span>`);
+  if (o.link_status === "ok" || o.link_status === "protected") tags.push(`<span class="tag-mini" style="color:#86efac">✓ Link OK</span>`);
+  else if (o.link_status === "broken") tags.push(`<span class="tag-mini" style="color:var(--red)">⚠ Check Link</span>`);
+  return tags.join("");
+}
 
 function renderPortal() {
   const trMap = getTrackerMap();
@@ -493,20 +686,22 @@ function renderPortal() {
 
   document.getElementById("portal-tbody").innerHTML = pageRows.map((o, i) => {
     const absIdx = start + i, key = oppKey(o), st = trMap[key] || {};
-    const isApp = ["Applied","Interviewing","Offer"].includes(st.stage);
+    const isSub = ["Submitted","Applied","Interview","Offer"].includes(st.stage);
+    const isCmp = compareKeys.includes(key);
     return `
       <tr>
         <td><strong>${esc(o.Organization)}</strong><span class="small-sub">${esc(o.Source)}</span></td>
         <td><strong>${esc(o["Program/Role"])}</strong><span class="small-sub">${esc(o.Domain)}</span></td>
         <td><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span></td>
         <td><strong>${esc(o.Region)}</strong> • ${esc(o.Location)}<span class="small-sub">${esc(o["Visa/Citizenship Rule"])}</span></td>
-        <td style="max-width:210px;font-size:0.78rem">${esc(o.Eligibility)}<span class="small-sub">${(o.degree_levels||[]).join(" • ")}</span></td>
+        <td style="max-width:225px;font-size:0.77rem">${esc(o.Eligibility)}<div>${renderPerksTags(o)}</div></td>
         <td><strong>${esc(o["Open Window"])}</strong><span class="small-sub" style="color:${o.is_fully_funded ? "#4ade80" : "var(--muted)"}">${esc(o["Funding/Stipend"])}</span></td>
         <td><span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span></td>
         <td style="white-space:nowrap">
+          <button class="btn btn-sm ${isCmp ? "btn-compare" : ""}" onclick="toggleCompare('${esc(key)}')">${isCmp ? "Comparing" : "+ Compare"}</button>
           <button class="btn btn-sm ${st.saved ? "btn-saved" : ""}" onclick="toggleTrackState('${esc(key)}','Saved')">${st.saved ? "Saved" : "Save"}</button>
-          <button class="btn btn-sm ${isApp ? "btn-applied" : ""}" onclick="toggleTrackState('${esc(key)}','Applied')">${isApp ? "Applied ✓" : "Applied"}</button>
-          <button class="btn btn-sm" onclick="openDetailModal(${absIdx})">${st.note ? "Note ✓" : "Details"}</button>
+          <button class="btn btn-sm ${isSub ? "btn-applied" : ""}" onclick="toggleTrackState('${esc(key)}','Submitted')">${isSub ? (st.stage + " ✓") : "Track"}</button>
+          <button class="btn btn-sm" onclick="openDetailModal(${absIdx})">LOR / Note</button>
           <a class="btn btn-primary btn-sm" href="${esc(o["Application Link"])}" target="_blank">Apply</a>
         </td>
       </tr>`;
@@ -519,6 +714,7 @@ function renderPortal() {
 
   document.getElementById("cards-container").innerHTML = pageRows.map((o, i) => {
     const absIdx = start + i, key = oppKey(o), st = trMap[key] || {};
+    const isCmp = compareKeys.includes(key);
     return `
       <div class="card">
         <div style="display:flex;justify-content:space-between;align-items:center"><span class="pill ${catBadge(o.Category)}">${esc(o.Category)}</span><span class="pill ${statusBadge(o.Status)}">${esc(o.Status)}</span></div>
@@ -526,11 +722,13 @@ function renderPortal() {
         <span class="small-sub">${esc(o.Region)} • ${esc(o.Location)} (${esc(o.Mode)})</span>
         <span class="small-sub" style="color:#bae6fd">Visa: ${esc(o["Visa/Citizenship Rule"])}</span>
         <span class="small-sub">Eligibility: ${esc(o.Eligibility)}</span>
+        <div style="margin:4px 0">${renderPerksTags(o)}</div>
         <span class="small-sub" style="color:var(--green)">${esc(o["Funding/Stipend"])}</span>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">
           <a class="btn btn-primary btn-sm" href="${esc(o["Application Link"])}" target="_blank">Apply -></a>
+          <button class="btn btn-sm ${isCmp ? "btn-compare" : ""}" onclick="toggleCompare('${esc(key)}')">${isCmp ? "Comparing" : "+ Compare"}</button>
           <button class="btn btn-sm ${st.saved ? "btn-saved" : ""}" onclick="toggleTrackState('${esc(key)}','Saved')">${st.saved ? "Saved" : "Save"}</button>
-          <button class="btn btn-sm" onclick="openDetailModal(${absIdx})">Details</button>
+          <button class="btn btn-sm" onclick="openDetailModal(${absIdx})">LOR / Note</button>
         </div>
       </div>`;
   }).join("");
@@ -543,11 +741,36 @@ function renderTrackerTab() {
     ? entries.map(([key, val]) => {
         const [org, role] = key.split(":::");
         return `<div style="padding:10px;background:var(--bg);border:1px solid var(--border);border-radius:10px;margin-bottom:8px">
-          <strong>${esc(org)}</strong> — ${esc(role)} <span class="pill p-open">${esc(val.stage || "Saved")}</span>
+          <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">
+            <strong>${esc(org)} — ${esc(role)}</strong>
+            <span><span class="pill p-open">${esc(val.stage || "Saved")}</span> ${val.lor ? `<span class="pill p-roll">${esc(val.lor)}</span>` : ""}</span>
+          </div>
+          ${val.pi ? `<div class="small-sub" style="color:#bae6fd">PI / Contact: ${esc(val.pi)}</div>` : ""}
           ${val.note ? `<div class="small-sub" style="color:#fde047;margin-top:4px">Note: ${esc(val.note)}</div>` : ""}
         </div>`;
       }).join("")
-    : `<p class="small-sub">Click <strong>Save</strong> or <strong>Applied</strong> in Tab 1 to build your tracker.</p>`;
+    : `<p class="small-sub">Click <strong>Save</strong>, <strong>Track</strong>, or <strong>LOR / Note</strong> in Tab 1 to build your multi-stage pipeline.</p>`;
+}
+
+function updateGpa() {
+  const scale = document.getElementById("gpa-scale").value;
+  const val = parseFloat(document.getElementById("gpa-val").value);
+  if (Number.isNaN(val)) return;
+  let pct = 80;
+  if (scale === "10") pct = Math.min(100, Math.max(40, val * 10));
+  else if (scale === "100") pct = Math.min(100, Math.max(40, val));
+  else if (scale === "4") pct = Math.min(100, Math.max(40, (val / 4.0) * 100));
+  else if (scale === "de") pct = Math.min(100, Math.max(50, ((4.0 - Math.min(4.0, Math.max(1.0, val))) / 3.0) * 50 + 50));
+
+  const us4 = Math.min(4.0, Math.max(0, ((pct - 50) / 50) * 1.5 + 2.5)).toFixed(2);
+  const deGrade = Math.min(4.0, Math.max(1.0, 1 + 3 * ((100 - pct) / 50))).toFixed(2);
+  const cgpa10 = (pct / 10).toFixed(2);
+  const uk = pct >= 70 ? "First Class Honours (1st)" : pct >= 60 ? "Upper Second (2:1)" : "Lower Second (2:2)";
+  document.getElementById("gpa-out").innerHTML = `
+    <div><strong>US 4.0 Estimate:</strong> ${us4} / 4.0</div>
+    <div><strong>German (Bavarian) Scale:</strong> ${deGrade} (1.0 is highest; ≤2.0 is competitive for ETH/DAAD/MPI)</div>
+    <div><strong>10-Point CGPA / %:</strong> ${cgpa10} / 10 (${pct.toFixed(1)}%)</div>
+    <div><strong>UK Classification:</strong> ${uk}</div>`;
 }
 
 function renderChecklist() {
@@ -555,7 +778,7 @@ function renderChecklist() {
   const done = DOC_ITEMS.filter((_, i) => Boolean(s[i])).length;
   document.getElementById("prep-pct").textContent = `${Math.round((done / DOC_ITEMS.length) * 100)}%`;
   document.getElementById("doc-checklist").innerHTML = DOC_ITEMS.map((item, idx) => `
-    <label style="display:flex;gap:8px;align-items:center;padding:8px;background:var(--bg);border:1px solid var(--border);border-radius:8px;margin-bottom:6px;cursor:pointer;font-size:0.82rem">
+    <label style="display:flex;gap:8px;align-items:center;padding:8px;background:var(--bg);border:1px solid var(--border);border-radius:8px;margin-bottom:6px;cursor:pointer;font-size:0.81rem">
       <input type="checkbox" ${s[idx] ? "checked" : ""} onchange="toggleDoc(${idx}, this.checked)" style="width:auto">
       <span>${esc(item)}</span>
     </label>`).join("");
@@ -589,8 +812,8 @@ function updateEmailGen() {
         target = document.getElementById("e-target").value.trim(), org = document.getElementById("e-org").value.trim(),
         proof = document.getElementById("e-proof").value.trim();
   document.getElementById("e-out").value = t === "prof"
-    ? `Subject: International Summer Research Internship — ${org}\n\nDear ${target},\n\nI am ${me}, writing to inquire about a funded research internship at ${org}.\n\nEvidence of work:\n- ${proof}\n\nMy Academic CV and transcripts are attached; I hold a valid passport and can join for 8-12 weeks.\n\nRegards,\n${me}`
-    : `Dear ${target},\n\nI am applying for an internship within ${org}. Combining ${me} with quantified impact:\n- ${proof}\n\nI am eager to support your unit's upcoming deliverables in a multicultural environment.\n\nSincerely,\n${me}`;
+    ? `Subject: International Summer Research Internship — ${org}\n\nDear ${target},\n\nI am ${me}, writing to inquire about a funded research internship in your group at ${org}.\n\nEvidence of work:\n- ${proof}\n\nMy Academic CV and transcripts are attached; I hold a valid passport and can join for 8-12 weeks.\n\nRegards,\n${me}`
+    : `Dear ${target},\n\nI am applying for an internship within ${org}. Combining ${me} with quantified impact:\n- ${proof}\n\nI am eager to support your team's upcoming deliverables in a multicultural environment.\n\nSincerely,\n${me}`;
 }
 
 document.querySelectorAll(".tab-btn").forEach(b => b.onclick = () => {
@@ -602,11 +825,37 @@ document.querySelectorAll("#quick-chips .chip").forEach(c => c.onclick = () => {
   document.querySelectorAll("#quick-chips .chip").forEach(x => x.classList.remove("active"));
   c.classList.add("active"); activeChip = c.dataset.chip; applyFilters();
 });
-["f-search","f-region","f-status","f-month","f-funding","f-tracker","f-sort"].forEach(id => document.getElementById(id).oninput = applyFilters);
-["w-degree","w-visa","w-domain","w-ielts"].forEach(id => document.getElementById(id).oninput = () => { updateWizardAdvice(); applyFilters(); });
-document.getElementById("btn-w-reset").onclick = () => { ["w-degree","w-visa","w-domain","w-ielts"].forEach(id => document.getElementById(id).value = ""); updateWizardAdvice(); applyFilters(); };
-["e-type","e-me","e-target","e-org","e-proof"].forEach(id => document.getElementById(id).oninput = updateEmailGen);
+document.querySelectorAll("#cluster-chips .chip").forEach(c => c.onclick = () => {
+  const cl = c.dataset.cluster;
+  activeCluster = activeCluster === cl ? "" : cl;
+  document.querySelectorAll("#cluster-chips .chip").forEach(x => x.classList.toggle("active", x.dataset.cluster === activeCluster));
+  applyFilters();
+});
 
+["f-search","f-region","f-status","f-month","f-funding","f-tracker","f-sort","w-degree","w-visa","w-domain","w-ielts","w-perk"].forEach(id => document.getElementById(id).oninput = applyFilters);
+document.getElementById("btn-w-reset").onclick = () => {
+  activeCluster = "";
+  document.querySelectorAll("#cluster-chips .chip").forEach(x => x.classList.remove("active"));
+  ["w-degree","w-visa","w-domain","w-ielts","w-perk"].forEach(id => document.getElementById(id).value = "");
+  applyFilters();
+};
+["e-type","e-me","e-target","e-org","e-proof"].forEach(id => document.getElementById(id).oninput = updateEmailGen);
+document.getElementById("e-lab-preset").onchange = (e) => {
+  const fp = (hubData.faculty_portals || [])[Number(e.target.value)];
+  if (!fp) return;
+  document.getElementById("e-org").value = `${fp.university} (${fp.country})`;
+  document.getElementById("e-target").value = "Prof. [Faculty Name] / Host Lab";
+  updateEmailGen();
+};
+["gpa-scale","gpa-val"].forEach(id => document.getElementById(id).oninput = updateGpa);
+
+document.getElementById("btn-open-compare").onclick = openCompareModal;
+document.getElementById("btn-clear-compare").onclick = () => { compareKeys = []; renderCompareTray(); renderPortal(); };
+document.getElementById("btn-share-link").onclick = () => {
+  navigator.clipboard.writeText(location.href);
+  document.getElementById("btn-share-link").textContent = "Copied Link ✓";
+  setTimeout(() => document.getElementById("btn-share-link").textContent = "Share Filtered Link", 1400);
+};
 document.getElementById("btn-toggle-layout").onclick = () => {
   cardMode = !cardMode;
   document.getElementById("table-container").style.display = cardMode ? "none" : "block";
@@ -614,11 +863,12 @@ document.getElementById("btn-toggle-layout").onclick = () => {
   document.getElementById("btn-toggle-layout").textContent = cardMode ? "Table View" : "Card View";
 };
 document.getElementById("btn-reset").onclick = () => {
-  activeChip = "all";
+  activeChip = "all"; activeCluster = "";
   document.querySelectorAll("#quick-chips .chip").forEach((c, i) => c.classList.toggle("active", i === 0));
-  ["f-search","f-region","f-status","f-month","f-funding","f-tracker","w-degree","w-visa","w-domain","w-ielts"].forEach(id => document.getElementById(id).value = "");
+  document.querySelectorAll("#cluster-chips .chip").forEach(x => x.classList.remove("active"));
+  ["f-search","f-region","f-status","f-month","f-funding","f-tracker","w-degree","w-visa","w-domain","w-ielts","w-perk"].forEach(id => document.getElementById(id).value = "");
   document.getElementById("f-sort").value = "recommended";
-  updateWizardAdvice(); applyFilters();
+  applyFilters();
 };
 document.getElementById("btn-export-filtered").onclick = () => {
   const cols = ["Organization","Program/Role","Category","Region","Location","Visa/Citizenship Rule","Eligibility","Open Window","Funding/Stipend","Application Link"];
@@ -627,8 +877,22 @@ document.getElementById("btn-export-filtered").onclick = () => {
 };
 document.getElementById("btn-export-tracker").onclick = () => {
   const m = getTrackerMap();
-  const lines = ["Organization,Program,Stage,Note", ...Object.entries(m).map(([k, v]) => `"${k.replace(":::",'","')}","${v.stage}","${String(v.note||"").replace(/"/g,'""')}"`)];
+  const lines = ["Organization,Program,Stage,LOR,PI,Note", ...Object.entries(m).map(([k, v]) => `"${k.replace(":::",'","')}","${v.stage}","${v.lor||""}","${String(v.pi||"").replace(/"/g,'""')}","${String(v.note||"").replace(/"/g,'""')}"`)];
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" })); a.download = "my_global_tracker.csv"; a.click();
+};
+document.getElementById("btn-export-json").onclick = () => {
+  const blob = new Blob([JSON.stringify({ tracker: getTrackerMap(), docs: JSON.parse(localStorage.getItem(DOCS_KEY) || "{}") }, null, 2)], { type: "application/json" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "global_internships_backup.json"; a.click();
+};
+document.getElementById("inp-import-json").onchange = (ev) => {
+  const file = ev.target.files[0]; if (!file) return;
+  file.text().then(txt => {
+    const parsed = JSON.parse(txt);
+    if (parsed.tracker) localStorage.setItem(TRACKER_KEY, JSON.stringify(parsed.tracker));
+    if (parsed.docs) localStorage.setItem(DOCS_KEY, JSON.stringify(parsed.docs));
+    updateTrackerKPIs(); renderTrackerTab(); renderChecklist(); renderPortal();
+    alert("Backup restored successfully!");
+  }).catch(() => alert("Invalid JSON backup file."));
 };
 document.getElementById("btn-copy-email").onclick = () => {
   navigator.clipboard.writeText(document.getElementById("e-out").value);
@@ -648,6 +912,14 @@ fetch("data/global_internships.json")
     document.getElementById("kpi-un-gov").textContent = (c["UN & Top NGOs"] || 0) + (c["Global Govts & Agencies"] || 0);
     document.getElementById("last-updated").textContent = `Synced ${(d.generated_at || "").slice(0, 10)}`;
 
+    const lh = d.link_health || {};
+    if (lh.total_urls) {
+      const okCnt = (lh.summary?.ok || 0) + (lh.summary?.protected || 0);
+      const pill = document.getElementById("link-health-pill");
+      pill.style.display = "inline-block";
+      pill.textContent = `Links Verified: ${okCnt}/${lh.total_urls}`;
+    }
+
     const regSel = document.getElementById("f-region");
     Object.keys(d.region_counts || {}).sort().forEach(r => { const opt = document.createElement("option"); opt.value = r; opt.textContent = `${r} (${d.region_counts[r]})`; regSel.appendChild(opt); });
     const domSel = document.getElementById("w-domain");
@@ -660,12 +932,17 @@ fetch("data/global_internships.json")
         <div class="small-sub"><strong>Language:</strong> ${esc(v.english_test)}</div>
         <div class="small-sub" style="color:var(--amber)">${esc(v.timeline_warning)}</div>
       </div>`).join("");
-    document.getElementById("faculty-list").innerHTML = (d.faculty_portals || []).map(f => `
+
+    const fps = d.faculty_portals || [];
+    const labPreset = document.getElementById("e-lab-preset");
+    fps.forEach((f, idx) => { const opt = document.createElement("option"); opt.value = idx; opt.textContent = `${f.university} (${f.country})`; labPreset.appendChild(opt); });
+    document.getElementById("faculty-list").innerHTML = fps.map(f => `
       <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px;margin-bottom:10px">
         <div style="display:flex;justify-content:space-between;align-items:center"><strong>${esc(f.university)} (${esc(f.country)})</strong><a class="btn btn-sm" href="${esc(f.directory_url)}" target="_blank">Directory</a></div>
         <div class="small-sub"><strong>Window:</strong> ${esc(f.window)}</div>
         <div class="small-sub" style="color:var(--green)">${esc(f.tip)}</div>
       </div>`).join("");
+
     window._tpls = d.templates || [];
     document.getElementById("templates-list").innerHTML = window._tpls.map((t, i) => `
       <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px">
@@ -673,6 +950,7 @@ fetch("data/global_internships.json")
         <pre style="white-space:pre-wrap;font-size:0.75rem;color:var(--muted);max-height:150px;overflow-y:auto;font-family:inherit">${esc(t.content)}</pre>
       </div>`).join("");
 
+    loadUrlParams();
     applyFilters();
     renderCalendar();
   }).catch(() => {});
@@ -680,6 +958,7 @@ fetch("data/global_internships.json")
 updateTrackerKPIs();
 renderTrackerTab();
 renderChecklist();
+updateGpa();
 updateEmailGen();
 </script>
 </body>

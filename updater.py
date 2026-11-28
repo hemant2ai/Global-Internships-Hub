@@ -12,6 +12,7 @@ from pathlib import Path
 from typing import Any
 from xml.sax.saxutils import escape as xml_escape
 
+from link_checker import check_links_health
 from sync_global_live import sync_global_opportunities
 
 REPO_ROOT = Path(__file__).resolve().parent
@@ -19,6 +20,7 @@ CSV_PATH = REPO_ROOT / "Global_Internships.csv"
 JSON_PATH = REPO_ROOT / "data" / "global_internships.json"
 VISA_PATH = REPO_ROOT / "data" / "visa_and_funding_guide.json"
 FACULTY_PATH = REPO_ROOT / "data" / "university_faculty_portals.json"
+LINK_HEALTH_PATH = REPO_ROOT / "data" / "link_health.json"
 TEMPLATES_DIR = REPO_ROOT / "templates"
 ICS_PATH = REPO_ROOT / "assets" / "internships.ics"
 RSS_PATH = REPO_ROOT / "assets" / "feed.xml"
@@ -245,8 +247,62 @@ def infer_domain_group(domain_text: str) -> str:
     return "Engineering & Interdisciplinary"
 
 
-def write_json_export(rows: list[dict[str, str]], json_path: Path = JSON_PATH, today: date | None = None) -> dict[str, Any]:
+def has_housing(row: dict[str, str]) -> bool:
+    low = f"{row.get('Funding/Stipend', '')} {row.get('Perks', '')}".lower()
+    return is_fully_funded(row.get("Funding/Stipend", "")) or any(
+        k in low for k in ("housing", "dorm", "dorms", "apartment", "guest house", "accomm", "relocation")
+    )
+
+
+def has_airfare(row: dict[str, str]) -> bool:
+    low = f"{row.get('Funding/Stipend', '')} {row.get('Perks', '')}".lower()
+    return is_fully_funded(row.get("Funding/Stipend", "")) or any(
+        k in low for k in ("flight", "flights", "airfare", "travel", "relocation")
+    )
+
+
+def infer_lor_estimate(row: dict[str, str]) -> str:
+    cat = row.get("Category", "")
+    if "Universities" in cat:
+        return "2 LORs"
+    if "UN" in cat or "Govts" in cat:
+        return "1–2 Refs"
+    return "0 (CV / PRs)"
+
+
+def infer_clusters(row: dict[str, str]) -> list[str]:
+    text = f"{row.get('Organization', '')} {row.get('Program/Role', '')} {row.get('Perks', '')} {row.get('Visa/Citizenship Rule', '')} {row.get('Open Window', '')}".lower()
+    clusters: list[str] = []
+    if "amgen" in text:
+        clusters.append("amgen")
+    if row.get("Region") in ("Europe", "UK") and ("no ielts" in text or "open globally" in text) and "Universities" in row.get("Category", ""):
+        clusters.append("zero_ielts_swiss_eu")
+    if any(k in text for k in ("direct pi", "caltech", "max planck", "ista", "inria", "kaust", "nus", "ntu", "kth", "utoronto", "oxford")):
+        clusters.append("cold_pi")
+    if row.get("Mode") == "Remote" or any(k in text for k in ("gsoc", "lfx", "outreachy", "mlh", "no visa")):
+        clusters.append("zero_visa_remote")
+    return clusters
+
+
+def _load_link_health(path: Path = LINK_HEALTH_PATH) -> dict[str, Any]:
+    if not path.exists():
+        return {"checked_at": "", "total_urls": 0, "summary": {}, "urls": {}}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {"checked_at": "", "total_urls": 0, "summary": {}, "urls": {}}
+    except json.JSONDecodeError:
+        return {"checked_at": "", "total_urls": 0, "summary": {}, "urls": {}}
+
+
+def write_json_export(
+    rows: list[dict[str, str]],
+    json_path: Path = JSON_PATH,
+    today: date | None = None,
+    link_health: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     ref = today or datetime.now(timezone.utc).date()
+    lh = link_health if link_health is not None else _load_link_health()
+    url_map = lh.get("urls") or {}
     cat_counts = Counter(r["Category"] for r in rows)
     reg_counts = Counter(r["Region"] for r in rows)
     st_counts = Counter(r["Status"] for r in rows)
@@ -255,15 +311,26 @@ def write_json_export(rows: list[dict[str, str]], json_path: Path = JSON_PATH, t
 
     enriched: list[dict[str, Any]] = []
     domain_counts: Counter[str] = Counter()
+    cluster_counts: Counter[str] = Counter()
     for r in rows:
         d_group = infer_domain_group(r.get("Domain", ""))
         domain_counts[d_group] += 1
+        c_tags = infer_clusters(r)
+        for ct in c_tags:
+            cluster_counts[ct] += 1
+        link = r.get("Application Link", "")
+        l_status = (url_map.get(link) or {}).get("status", "unchecked")
         enriched.append(
             {
                 **r,
                 "open_months": parse_open_months(r.get("Open Window", "")),
                 "is_paid": is_paid(r["Funding/Stipend"]),
                 "is_fully_funded": is_fully_funded(r["Funding/Stipend"]),
+                "housing_included": has_housing(r),
+                "airfare_covered": has_airfare(r),
+                "lor_estimate": infer_lor_estimate(r),
+                "cluster_tags": c_tags,
+                "link_status": l_status,
                 "degree_levels": infer_degree_levels(r.get("Eligibility", "")),
                 "domain_group": d_group,
                 "no_ielts_friendly": "no ielts" in f"{r.get('Eligibility','')} {r.get('Perks','')}".lower() or "open globally" in r.get("Visa/Citizenship Rule", "").lower(),
@@ -280,6 +347,12 @@ def write_json_export(rows: list[dict[str, str]], json_path: Path = JSON_PATH, t
         "category_counts": dict(cat_counts),
         "region_counts": dict(reg_counts),
         "domain_counts": dict(domain_counts),
+        "cluster_counts": dict(cluster_counts),
+        "link_health": {
+            "checked_at": lh.get("checked_at", ""),
+            "total_urls": lh.get("total_urls", 0),
+            "summary": lh.get("summary", {}),
+        },
         "visa_guide": _load_json_list(VISA_PATH),
         "faculty_portals": _load_json_list(FACULTY_PATH),
         "templates": _load_templates(),
@@ -337,10 +410,10 @@ def update_readme(rows: list[dict[str, str]], payload: dict[str, Any], readme_pa
     readme_path.write_text(content, encoding="utf-8")
 
 
-def run_update(*, sync_network: bool = True, today: date | None = None) -> dict[str, Any]:
+def run_update(*, sync_network: bool = True, check_links: bool = False, today: date | None = None) -> dict[str, Any]:
     ref_date = today or datetime.now(timezone.utc).date()
     raw_rows = load_csv()
-    live_sources = {"Greenhouse", "Lever", "Ashby", "Remotive"}
+    live_sources = {"Greenhouse", "Lever", "Ashby", "SmartRecruiters", "Remotive"}
     preserved = [normalize_row(r, today=ref_date) for r in raw_rows if r.get("Source") not in live_sources]
     previous_live = [normalize_row(r, today=ref_date) for r in raw_rows if r.get("Source") in live_sources]
 
@@ -361,8 +434,10 @@ def run_update(*, sync_network: bool = True, today: date | None = None) -> dict[
         seen.add(key)
         merged.append(item)
 
+    link_health = check_links_health(merged, LINK_HEALTH_PATH) if check_links else _load_link_health()
+
     write_csv(merged)
-    payload = write_json_export(merged, today=ref_date)
+    payload = write_json_export(merged, today=ref_date, link_health=link_health)
     generate_ics_calendar(merged, year=ref_date.year)
     generate_rss_feed(merged)
     update_readme(merged, payload)
@@ -373,8 +448,9 @@ def run_update(*, sync_network: bool = True, today: date | None = None) -> dict[
 def main() -> None:
     parser = argparse.ArgumentParser(description="Update Global Internships Hub.")
     parser.add_argument("--no-sync", action="store_true", help="Rebuild from local CSV without hitting external ATS APIs.")
+    parser.add_argument("--check-links", action="store_true", help="Verify application URLs concurrently and update link_health.json.")
     args = parser.parse_args()
-    res = run_update(sync_network=not args.no_sync)
+    res = run_update(sync_network=not args.no_sync, check_links=args.check_links)
     print(
         f"Synced {res['total']} global opportunities ({res['fully_funded_count']} fully funded, {res['paid_count']} paid) | "
         f"Categories: {res['category_counts']} | Live errors: {len(res['sync_errors'])}"

@@ -5,6 +5,7 @@ from pathlib import Path
 
 import filter_global
 import issue_ingest
+import link_checker
 import notify_webhooks
 import sync_global_live
 import updater
@@ -32,6 +33,11 @@ class TestGlobalInternshipsHub(unittest.TestCase):
         self.assertGreaterEqual(len(funded), 20)
         self.assertIn("Masters", updater.infer_degree_levels("Enrolled Masters or PhD Students"))
         self.assertEqual(updater.infer_domain_group("AI / ML & Security"), "AI, CS & Data")
+        sample = {"Category": "Top Universities & Labs", "Funding/Stipend": "Fully Funded (Housing + Flight)", "Perks": "No IELTS", "Region": "Europe", "Organization": "EPFL", "Program/Role": "Summer@EPFL", "Visa/Citizenship Rule": "Open Globally", "Open Window": "Nov - Jan"}
+        self.assertTrue(updater.has_housing(sample))
+        self.assertTrue(updater.has_airfare(sample))
+        self.assertEqual(updater.infer_lor_estimate(sample), "2 LORs")
+        self.assertIn("zero_ielts_swiss_eu", updater.infer_clusters(sample))
 
     def test_status_and_month_parsing(self) -> None:
         self.assertEqual(updater.parse_open_months("Nov - Jan"), [1, 11, 12])
@@ -40,6 +46,12 @@ class TestGlobalInternshipsHub(unittest.TestCase):
 
     def test_region_visa_inference_and_mocked_ats(self) -> None:
         def fake_fetch(url: str):
+            if "smartrecruiters.com" in url:
+                return {
+                    "content": [
+                        {"id": "12345", "name": "Summer Computing Intern", "location": {"city": "Meyrin", "country": "ch", "remote": False}, "releasedDate": "2026-11-01T10:00:00Z"},
+                    ]
+                }
             return {
                 "jobs": [
                     {"title": "Backend Software Intern", "absolute_url": "https://boards.greenhouse.io/stripe/jobs/1", "location": {"name": "Dublin, Ireland"}},
@@ -51,6 +63,21 @@ class TestGlobalInternshipsHub(unittest.TestCase):
         self.assertEqual(len(res), 2)
         self.assertEqual(res[0]["Region"], "Europe")
         self.assertEqual(res[1]["Visa/Citizenship Rule"], "No Visa Needed (Remote)")
+
+        sr = sync_global_live.fetch_smartrecruiters_board({"slug": "CERN", "organization": "CERN (Live Careers)", "category": "Top Universities & Labs"}, fetch_fn=fake_fetch)
+        self.assertEqual(len(sr), 1)
+        self.assertEqual(sr[0]["Region"], "Europe")
+        self.assertEqual(sr[0]["Application Link"], "https://jobs.smartrecruiters.com/CERN/12345")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            lh_path = Path(tmp) / "link_health.json"
+            rep = link_checker.check_links_health(
+                [{"Application Link": "https://example.org/ok"}, {"Application Link": "https://example.org/broken"}],
+                lh_path,
+                probe_fn=lambda u, t: {"status": "ok" if u.endswith("/ok") else "broken", "code": 200 if u.endswith("/ok") else 404},
+            )
+            self.assertEqual(rep["summary"]["ok"], 1)
+            self.assertEqual(rep["summary"]["broken"], 1)
 
     def test_ics_rss_issue_ingest_and_templates(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
