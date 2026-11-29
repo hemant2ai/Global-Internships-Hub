@@ -18,7 +18,7 @@
 An **auto-updating international internships & research fellowships hub** spanning **Top Global Universities** (CERN, ETH Zurich, EPFL, Mitacs Canada, OIST Japan, Max Planck, Caltech, Amgen Scholars, UTokyo, NUS/NTU, Oxford/Cambridge), **UN & Top NGOs** (UNDP, UN Women, World Bank, IMF, WHO, ADB, OECD, WTO, Wikimedia, Mozilla, CZI, Amnesty, HRW, WWF, MSF), **Global Governments** (EU Blue Book, European Parliament Schuman, ESA Space, NASA I², METI Japan, Alan Turing Institute UK), and **Private Tech / Quant / Frontier AI** (`Global_Internships.csv` + live ATS boards synced every 6 hours).
 
 <!-- LIVE_STATS:START -->
-_Last auto-sync: `2026-11-29T05:44:41Z` • **207 Global Opportunities** • **31 Fully Funded (Flights+Housing)** • **206 Paid**_
+_Last auto-sync: `2026-11-29T15:06:46Z` • **205 Global Opportunities** • **31 Fully Funded (Flights+Housing)** • **204 Paid**_
 <!-- LIVE_STATS:END -->
 
 ---
@@ -28,10 +28,10 @@ _Last auto-sync: `2026-11-29T05:44:41Z` • **207 Global Opportunities** • **3
 <!-- CATEGORY_BREAKDOWN:START -->
 | Category | Count | Key Institutions |
 |---|---:|---|
-| **Top Universities & Labs** | 64 | CERN, ETH Zurich, EPFL, INSAIT, CISPA, Aalto, DESY, INRIA, Max Planck, ISTA, CMU RISS, Caltech, WHOI, LPI, Mitacs, KAUST, MBZUAI, OIST, NII, UTokyo, Kyoto, A*STAR SIPGA, NUS/NTU, CUHK/HKUST/HKU, Westlake, Tsinghua, Amgen Scholars |
+| **Top Universities & Labs** | 63 | CERN, ETH Zurich, EPFL, INSAIT, CISPA, Aalto, DESY, INRIA, Max Planck, ISTA, CMU RISS, Caltech, WHOI, LPI, Mitacs, KAUST, MBZUAI, OIST, NII, UTokyo, Kyoto, A*STAR SIPGA, NUS/NTU, CUHK/HKUST/HKU, Westlake, Tsinghua, Amgen Scholars |
 | **UN & Top NGOs** | 13 | UNDP, UN Women, World Bank, IMF, WHO, ADB, OECD, WTO, Amnesty, HRW, WWF, Gates Foundation, MSF |
 | **Global Govts & Agencies** | 6 | EU Blue Book, European Parliament Schuman, ESA Space, NASA I², METI Japan, Alan Turing Institute UK |
-| **Private Tech & Quant** | 124 | Google, Microsoft, NVIDIA, Jane Street, Citadel, McKinsey/BCG, Goldman, GSoC/LFX/Outreachy + Live ATS Feeds |
+| **Private Tech & Quant** | 123 | Google, Microsoft, NVIDIA, Jane Street, Citadel, McKinsey/BCG, Goldman, GSoC/LFX/Outreachy + Live ATS Feeds |
 <!-- CATEGORY_BREAKDOWN:END -->
 
 ---
@@ -264,7 +264,6 @@ Read the 5-step international applicant guide in **[TUTORIAL.md](TUTORIAL.md)**.
 | `Top Universities & Labs` | **CERN (Live Careers)** | Short Term Internship 2027 - Electronics Engineering | Europe | Check Regional Sponsorship / Campus Track | Paid / Stipend (CERN Fellow & Student Scale) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/CERN/744000159632039) |
 | `Top Universities & Labs` | **CERN (Live Careers)** | Short Term Internship 2027 - Electrical Engineering | Europe | Check Regional Sponsorship / Campus Track | Paid / Stipend (CERN Fellow & Student Scale) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/CERN/744000159628364) |
 | `Top Universities & Labs` | **CERN (Live Careers)** | Short Term Internship 2027 - Data Science, AI & Analytics | Europe | Check Regional Sponsorship / Campus Track | Paid / Stipend (CERN Fellow & Student Scale) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/CERN/744000159629244) |
-| `Top Universities & Labs` | **CERN (Live Careers)** | Short Term Internship 2027 - Civil Engineering | Europe | Check Regional Sponsorship / Campus Track | Paid / Stipend (CERN Fellow & Student Scale) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/CERN/744000159628329) |
 | `UN & Top NGOs` | **OECD (Live Roles)** | Internship Programme | Europe | Check Regional Sponsorship / Campus Track | Paid (OECD Paris Stipend Scale) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/OECD/744000159414159) |
 | `Private Tech & Quant` | **Bosch Global** | Technical Sales Internship | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000164035109) |
 | `Private Tech & Quant` | **Bosch Global** | Undergraduate Placement Year 2027 – Customer Training Intern | UK | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000163991439) |
@@ -279,5 +278,4 @@ Read the 5-step international applicant guide in **[TUTORIAL.md](TUTORIAL.md)**.
 | `Private Tech & Quant` | **Bosch Global** | [BD] JavaScript Developer Intern (6-month fulltime internship) | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000163835629) |
 | `Private Tech & Quant` | **Bosch Global** | [SX/EIT-MM] SAP Consultant Intern | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000163833780) |
 | `Private Tech & Quant` | **Bosch Global** | Extracurricular Internship: Demand Planner (f/m/div.) | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000163824439) |
-| `Private Tech & Quant` | **Bosch Global** | 【BTC】Internship: Bosch Training Center East Asia | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000163813869) |
 <!-- LIVE_TABLE:END -->
