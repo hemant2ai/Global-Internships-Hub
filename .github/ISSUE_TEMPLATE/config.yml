@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Looking or Applying for an International Fellowship? (Open Live Portal)
+    url: https://hemant2ai.github.io/Global-Internships-Hub/
+    about: Do NOT open an issue to request an internship for yourself. Use the Global Eligibility Matcher, Compare Modal, and Apply links inside our live portal.
+  - name: Subscribe to Live RSS & Calendar (.ics) Alerts
+    url: https://github.com/hemant2ai/Global-Internships-Hub/blob/main/TUTORIAL.md
+    about: Follow our 5-step guide to import Nov–Jan global deadlines into your calendar.

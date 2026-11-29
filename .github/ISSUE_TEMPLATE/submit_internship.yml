@@ -3,6 +3,18 @@ description: Add a Top University lab, UN/NGO program, Foreign Government traine
 title: "[Global Opportunity]: "
 labels: ["global-submission"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        > **READ BEFORE SUBMITTING:** This form is **ONLY** to contribute an official University, UN/NGO, Government, or Tech internship link (`https://...`) to the directory.
+        > - **Looking for an internship or fellowship for yourself?** Do **NOT** open an issue—search and filter programs using the **[Live Global Web Portal](https://hemant2ai.github.io/Global-Internships-Hub/)**.
+  - type: checkboxes
+    id: confirm_submission
+    attributes:
+      label: Submission Confirmation
+      options:
+        - label: I confirm I am submitting a verified official program link (`https://...`), NOT a personal job-search request.
+          required: true
   - type: input
     id: org
     attributes:
