@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T18:51:38Z",
-  "as_of_date": "2026-11-28",
+  "generated_at": "2026-11-29T05:44:41Z",
+  "as_of_date": "2026-11-29",
   "total": 207,
   "paid_count": 206,
   "fully_funded_count": 31,
@@ -10,17 +10,17 @@
     "Rolling": 142
   },
   "category_counts": {
-    "Top Universities & Labs": 63,
+    "Top Universities & Labs": 64,
     "UN & Top NGOs": 13,
     "Global Govts & Agencies": 6,
-    "Private Tech & Quant": 125
+    "Private Tech & Quant": 124
   },
   "region_counts": {
-    "Europe": 79,
-    "UK": 16,
-    "North America": 76,
+    "Europe": 82,
+    "UK": 17,
+    "North America": 73,
     "Global / Remote": 15,
-    "Asia-Pacific": 21
+    "Asia-Pacific": 20
   },
   "domain_counts": {
     "AI, CS & Data": 154,
@@ -36,13 +36,13 @@
     "zero_visa_remote": 11
   },
   "link_health": {
-    "checked_at": "2026-11-28T18:51:38Z",
+    "checked_at": "2026-11-29T05:44:41Z",
     "total_urls": 206,
     "summary": {
-      "ok": 174,
-      "protected": 26,
+      "ok": 167,
+      "protected": 30,
       "broken": 1,
-      "unreachable": 5
+      "unreachable": 8
     }
   },
   "visa_guide": [
@@ -643,7 +643,7 @@
       "cluster_tags": [
         "cold_pi"
       ],
-      "link_status": "ok",
+      "link_status": "unreachable",
       "degree_levels": [
         "UG"
       ],
@@ -2490,7 +2490,7 @@
       "airfare_covered": false,
       "lor_estimate": "1–2 Refs",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters"
@@ -2677,7 +2677,7 @@
       "airfare_covered": true,
       "lor_estimate": "1–2 Refs",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "unreachable",
       "degree_levels": [
         "Masters"
       ],
@@ -2746,7 +2746,7 @@
       "airfare_covered": true,
       "lor_estimate": "1–2 Refs",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "unreachable",
       "degree_levels": [
         "UG"
       ],
@@ -3368,8 +3368,8 @@
       "Program/Role": "Master's Machine Learning Engineer, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "Europe",
-      "Location": "San Francisco, New York City, Seattle",
+      "Region": "North America",
+      "Location": "Toronto",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3377,7 +3377,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8333074",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8333122",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3460,8 +3460,8 @@
       "Program/Role": "PhD Machine Learning Engineer, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "North America",
-      "Location": "Toronto",
+      "Region": "Europe",
+      "Location": "San Francisco, New York City, Seattle",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3469,7 +3469,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8328664",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8328662",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3506,16 +3506,16 @@
       "Program/Role": "Product Design Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "North America",
-      "Location": "Toronto",
+      "Region": "Europe",
+      "Location": "San Francisco, Seattle, New York City",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
       "Open Window": "Live Opening",
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
-      "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8332683",
+      "Perks": "Live Global ATS Opening (Updated 2026-11-23)",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8332681",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3552,8 +3552,8 @@
       "Program/Role": "Software Engineer, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "Asia-Pacific",
-      "Location": "Singapore",
+      "Region": "UK",
+      "Location": "London",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3561,7 +3561,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130883",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130867",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -5163,7 +5163,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Cloud Observability",
       "Region": "Europe",
-      "Location": "Paris, France",
+      "Location": "Madrid, Spain",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -5171,7 +5171,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-05)",
-      "Application Link": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+      "Application Link": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -5608,7 +5608,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5838,7 +5838,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5884,7 +5884,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
@@ -6114,7 +6114,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
@@ -6160,7 +6160,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
@@ -7232,8 +7232,8 @@
       "Program/Role": "Software Engineering Intern (Summer 2027)",
       "Category": "Private Tech & Quant",
       "Domain": "AI Data & ML Engineering",
-      "Region": "North America",
-      "Location": "Doha, Qatar",
+      "Region": "Europe",
+      "Location": "San Francisco, CA",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -7241,7 +7241,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-18)",
-      "Application Link": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
+      "Application Link": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -8392,6 +8392,52 @@
       "no_ielts_friendly": false
     },
     {
+      "Organization": "CERN (Live Careers)",
+      "Program/Role": "Short Term Internship 2027 - Civil Engineering",
+      "Category": "Top Universities & Labs",
+      "Domain": "Physics / Computing / Engineering",
+      "Region": "Europe",
+      "Location": "Geneva, CH",
+      "Mode": "Onsite",
+      "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
+      "Eligibility": "UG / Masters / PhD Students Globally",
+      "Open Window": "Live Opening",
+      "Deadline": "Rolling",
+      "Funding/Stipend": "Paid / Stipend (CERN Fellow & Student Scale)",
+      "Perks": "Live Global ATS Opening (Updated 2026-11-04)",
+      "Application Link": "https://jobs.smartrecruiters.com/CERN/744000159628329",
+      "Status": "Rolling",
+      "Source": "SmartRecruiters",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "housing_included": false,
+      "airfare_covered": false,
+      "lor_estimate": "2 LORs",
+      "cluster_tags": [],
+      "link_status": "ok",
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
+    },
+    {
       "Organization": "OECD (Live Roles)",
       "Program/Role": "Internship Programme",
       "Category": "UN & Top NGOs",
@@ -9050,52 +9096,6 @@
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-26)",
       "Application Link": "https://jobs.smartrecruiters.com/BoschGroup/744000163813869",
-      "Status": "Rolling",
-      "Source": "SmartRecruiters",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true,
-      "is_fully_funded": false,
-      "housing_included": false,
-      "airfare_covered": false,
-      "lor_estimate": "0 (CV / PRs)",
-      "cluster_tags": [],
-      "link_status": "ok",
-      "degree_levels": [
-        "UG",
-        "Masters",
-        "PhD"
-      ],
-      "domain_group": "AI, CS & Data",
-      "no_ielts_friendly": false
-    },
-    {
-      "Organization": "Bosch Global",
-      "Program/Role": "[BSV] Embedded Software Intern (C/C++, Modeling Language)",
-      "Category": "Private Tech & Quant",
-      "Domain": "Autonomous Systems / Embedded / AI",
-      "Region": "North America",
-      "Location": "Hanoi, VN",
-      "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
-      "Eligibility": "UG / Masters / PhD Students Globally",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Funding/Stipend": "Paid (Company Standard)",
-      "Perks": "Live Global ATS Opening (Updated 2026-11-26)",
-      "Application Link": "https://jobs.smartrecruiters.com/BoschGroup/744000163812900",
       "Status": "Rolling",
       "Source": "SmartRecruiters",
       "open_months": [
