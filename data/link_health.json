@@ -1,34 +1,18 @@
 {
-  "checked_at": "2026-12-05T06:09:37Z",
+  "checked_at": "2026-12-05T19:54:38Z",
   "total_urls": 189,
   "summary": {
-    "ok": 157,
-    "protected": 25,
-    "broken": 2,
-    "unreachable": 5
+    "ok": 158,
+    "protected": 24,
+    "broken": 1,
+    "unreachable": 6
   },
   "urls": {
     "https://amgenscholars.stanford.edu": {
       "status": "unreachable",
       "code": 0
     },
-    "https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004": {
+    "https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004": {
       "status": "ok",
       "code": 200
     },
@@ -36,7 +20,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958": {
+    "https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790": {
       "status": "ok",
       "code": 200
     },
@@ -44,15 +28,35 @@
       "status": "ok",
       "code": 200
     },
+    "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197": {
+      "status": "ok",
+      "code": 200
+    },
     "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211": {
       "status": "ok",
       "code": 200
     },
-    "https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004": {
+    "https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://boards.greenhouse.io/cloudflare/jobs/8332008?gh_jid=8332008": {
       "status": "ok",
       "code": 200
     },
     "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://boards.greenhouse.io/figma/jobs/6219995004?gh_jid=6219995004": {
       "status": "ok",
       "code": 200
     },
@@ -64,14 +68,6 @@
       "status": "ok",
       "code": 200
     },
-    "https://amgenscholars.com": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://boards.greenhouse.io/figma/jobs/6219995004?gh_jid=6219995004": {
-      "status": "ok",
-      "code": 200
-    },
     "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004": {
       "status": "ok",
       "code": 200
@@ -80,7 +76,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161": {
+    "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440": {
       "status": "ok",
       "code": 200
     },
@@ -88,27 +84,11 @@
       "status": "ok",
       "code": 200
     },
-    "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440": {
+    "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186": {
       "status": "ok",
       "code": 200
     },
-    "https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://careers.un.org": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002": {
+    "https://amgenscholars.com": {
       "status": "ok",
       "code": 200
     },
@@ -116,15 +96,39 @@
       "status": "ok",
       "code": 200
     },
-    "https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002": {
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002": {
       "status": "ok",
       "code": 200
     },
-    "https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002": {
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002": {
       "status": "ok",
       "code": 200
     },
     "https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://careers.un.org": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002": {
       "status": "ok",
       "code": 200
     },
@@ -136,19 +140,11 @@
       "status": "ok",
       "code": 200
     },
-    "https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002": {
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002": {
       "status": "ok",
       "code": 200
     },
-    "https://bioscience.ucla.edu": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://job-boards.greenhouse.io/scaleai/jobs/4565836005": {
+    "https://careers.cern": {
       "status": "ok",
       "code": 200
     },
@@ -160,11 +156,11 @@
       "status": "ok",
       "code": 200
     },
-    "https://job-boards.greenhouse.io/scaleai/jobs/4660340005": {
+    "https://job-boards.greenhouse.io/scaleai/jobs/4565836005": {
       "status": "ok",
       "code": 200
     },
-    "https://job-boards.greenhouse.io/scaleai/jobs/4591782005": {
+    "https://cispa.de": {
       "status": "ok",
       "code": 200
     },
@@ -172,15 +168,23 @@
       "status": "ok",
       "code": 200
     },
+    "https://job-boards.greenhouse.io/scaleai/jobs/4730834005": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://job-boards.greenhouse.io/scaleai/jobs/4660340005": {
+      "status": "ok",
+      "code": 200
+    },
     "https://job-boards.greenhouse.io/scaleai/jobs/4689947005": {
       "status": "ok",
       "code": 200
     },
-    "https://job-boards.greenhouse.io/scaleai/jobs/4730845005": {
+    "https://job-boards.greenhouse.io/scaleai/jobs/4591782005": {
       "status": "ok",
       "code": 200
     },
-    "https://job-boards.greenhouse.io/scaleai/jobs/4735665005": {
+    "https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92": {
       "status": "ok",
       "code": 200
     },
@@ -192,31 +196,15 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92": {
-      "status": "ok",
-      "code": 200
-    },
     "https://insait.ai": {
       "status": "ok",
       "code": 200
     },
-    "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c": {
+    "https://job-boards.greenhouse.io/scaleai/jobs/4735665005": {
       "status": "ok",
       "code": 200
     },
-    "https://cispa.de": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785": {
+    "https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2": {
       "status": "ok",
       "code": 200
     },
@@ -228,15 +216,15 @@
       "status": "ok",
       "code": 200
     },
+    "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c": {
+      "status": "ok",
+      "code": 200
+    },
     "https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56": {
       "status": "ok",
       "code": 200
     },
@@ -244,11 +232,15 @@
       "status": "ok",
       "code": 200
     },
-    "https://careers.cern": {
+    "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f": {
       "status": "ok",
       "code": 200
     },
-    "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f": {
+    "https://ep-stages.gestmax.eu": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947": {
       "status": "ok",
       "code": 200
     },
@@ -256,15 +248,19 @@
       "status": "ok",
       "code": 200
     },
-    "https://internshipprogram.go.jp/english": {
+    "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56": {
       "status": "ok",
       "code": 200
     },
-    "https://jobs.smartrecruiters.com/BoschGroup/744000165018059": {
+    "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304": {
       "status": "ok",
       "code": 200
     },
     "https://jobs.smartrecruiters.com/BoschGroup/744000165018169": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.smartrecruiters.com/BoschGroup/744000165018059": {
       "status": "ok",
       "code": 200
     },
@@ -280,7 +276,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.smartrecruiters.com/CERN/744000159635099": {
+    "https://jobs.smartrecruiters.com/BoschGroup/744000165021749": {
       "status": "ok",
       "code": 200
     },
@@ -292,7 +288,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.smartrecruiters.com/CERN/744000159636901": {
+    "https://jobs.smartrecruiters.com/CERN/744000159635099": {
       "status": "ok",
       "code": 200
     },
@@ -300,7 +296,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://ep-stages.gestmax.eu": {
+    "https://jobs.smartrecruiters.com/CERN/744000159636901": {
       "status": "ok",
       "code": 200
     },
@@ -308,19 +304,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.smartrecruiters.com/BoschGroup/744000165021749": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.smartrecruiters.com/CERN/744000161308760": {
-      "status": "ok",
-      "code": 200
-    },
     "https://jobs.smartrecruiters.com/CERN/744000159640320": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://oge.mit.edu/msrp": {
       "status": "ok",
       "code": 200
     },
@@ -328,11 +312,23 @@
       "status": "protected",
       "code": 403
     },
+    "https://mbzuai.ac.ae": {
+      "status": "protected",
+      "code": 403
+    },
+    "https://oge.mit.edu/msrp": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.smartrecruiters.com/CERN/744000161308760": {
+      "status": "ok",
+      "code": 200
+    },
     "https://jobs.smartrecruiters.com/OECD/744000159414159": {
       "status": "ok",
       "code": 200
     },
-    "https://careers.microsoft.com/students": {
+    "https://nyuad.nyu.edu": {
       "status": "ok",
       "code": 200
     },
@@ -340,7 +336,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://mbzuai.ac.ae": {
+    "https://seo.harvard.edu": {
       "status": "protected",
       "code": 403
     },
@@ -348,15 +344,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://seo.harvard.edu": {
-      "status": "protected",
-      "code": 403
-    },
-    "https://stripe.com/jobs/search?gh_jid=8128745": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://stripe.com/jobs/search?gh_jid=8097801": {
+    "https://careers.microsoft.com/students": {
       "status": "ok",
       "code": 200
     },
@@ -364,7 +352,27 @@
       "status": "ok",
       "code": 200
     },
-    "https://stripe.com/jobs/search?gh_jid=8130883": {
+    "https://stemgateway.nasa.gov": {
+      "status": "unreachable",
+      "code": 0
+    },
+    "https://en.westlake.edu.cn": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://openlab.cern/education": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://stripe.com/jobs/search?gh_jid=8130805": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://stripe.com/jobs/search?gh_jid=8097801": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://stripe.com/jobs/search?gh_jid=8130867": {
       "status": "ok",
       "code": 200
     },
@@ -372,19 +380,23 @@
       "status": "unreachable",
       "code": 0
     },
-    "https://stripe.com/jobs/search?gh_jid=8186367": {
+    "https://stripe.com/jobs/search?gh_jid=8186442": {
       "status": "ok",
       "code": 200
     },
-    "https://stemgateway.nasa.gov": {
-      "status": "unreachable",
-      "code": 0
+    "https://internshipprogram.go.jp/english": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://stripe.com/jobs/search?gh_jid=8186367": {
+      "status": "ok",
+      "code": 200
     },
     "https://stripe.com/jobs/search?gh_jid=8194285": {
       "status": "ok",
       "code": 200
     },
-    "https://stripe.com/jobs/search?gh_jid=8186442": {
+    "https://summerofcode.withgoogle.com": {
       "status": "ok",
       "code": 200
     },
@@ -396,15 +408,11 @@
       "status": "ok",
       "code": 200
     },
+    "https://stripe.com/jobs/search?gh_jid=8332681": {
+      "status": "ok",
+      "code": 200
+    },
     "https://stripe.com/jobs/search?gh_jid=8328664": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://summerofcode.withgoogle.com": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://openlab.cern/education": {
       "status": "ok",
       "code": 200
     },
@@ -412,19 +420,11 @@
       "status": "ok",
       "code": 200
     },
-    "https://stripe.com/jobs/search?gh_jid=8332681": {
-      "status": "ok",
-      "code": 200
-    },
     "https://phd.ista.ac.at": {
       "status": "ok",
       "code": 200
     },
-    "https://nyuad.nyu.edu": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://riss.ri.cmu.edu": {
+    "https://summer.epfl.ch": {
       "status": "ok",
       "code": 200
     },
@@ -436,15 +436,15 @@
       "status": "protected",
       "code": 403
     },
-    "https://summer.epfl.ch": {
-      "status": "ok",
-      "code": 200
-    },
     "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315": {
       "status": "ok",
       "code": 200
     },
     "https://www.amnesty.org/en/careers": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://summerstudents.desy.de": {
       "status": "ok",
       "code": 200
     },
@@ -456,11 +456,11 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.aalto.fi/en/aalto-science-institute-asci": {
-      "status": "ok",
-      "code": 200
+    "https://wwf.panda.org/jobs_wwf": {
+      "status": "protected",
+      "code": 403
     },
-    "https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366": {
+    "https://www.aalto.fi/en/aalto-science-institute-asci": {
       "status": "ok",
       "code": 200
     },
@@ -468,7 +468,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991": {
+    "https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363": {
       "status": "ok",
       "code": 200
     },
@@ -480,33 +480,29 @@
       "status": "ok",
       "code": 200
     },
-    "https://summerstudents.desy.de": {
+    "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441": {
       "status": "ok",
       "code": 200
     },
-    "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471": {
+    "https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366": {
       "status": "ok",
       "code": 200
     },
-    "https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432": {
+    "https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447": {
       "status": "ok",
       "code": 200
     },
-    "https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363": {
+    "https://tigp.sinica.edu.tw": {
       "status": "ok",
       "code": 200
-    },
-    "https://wwf.panda.org/jobs_wwf": {
-      "status": "protected",
-      "code": 403
-    },
-    "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517": {
-      "status": "protected",
-      "code": 429
     },
     "https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556": {
       "status": "protected",
       "code": 429
+    },
+    "https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432": {
+      "status": "ok",
+      "code": 200
     },
     "https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569": {
       "status": "protected",
@@ -516,23 +512,11 @@
       "status": "protected",
       "code": 429
     },
-    "https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241": {
-      "status": "protected",
-      "code": 429
-    },
     "https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238": {
       "status": "protected",
       "code": 429
     },
-    "https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084": {
-      "status": "protected",
-      "code": 429
-    },
-    "https://tsinghuaamgenscholars.com": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441": {
+    "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471": {
       "status": "ok",
       "code": 200
     },
@@ -540,7 +524,27 @@
       "status": "protected",
       "code": 429
     },
-    "https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447": {
+    "https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084": {
+      "status": "protected",
+      "code": 429
+    },
+    "https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241": {
+      "status": "protected",
+      "code": 429
+    },
+    "https://tsinghuaamgenscholars.com": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.ed.ac.uk": {
       "status": "ok",
       "code": 200
     },
@@ -552,7 +556,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510": {
+    "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517": {
       "status": "ok",
       "code": 200
     },
@@ -560,31 +564,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.ed.ac.uk": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.imf.org/external/np/adm/rec/recruit.htm": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://tigp.sinica.edu.tw": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.hku.hk": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.lpi.usra.edu/lpiintern": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.mitacs.ca": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.inria.fr/en": {
+    "https://vsrp.kaust.edu.sa": {
       "status": "ok",
       "code": 200
     },
@@ -592,11 +572,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.csiro.au": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://vsrp.kaust.edu.sa": {
+    "https://www.imf.org/external/np/adm/rec/recruit.htm": {
       "status": "ok",
       "code": 200
     },
@@ -604,11 +580,15 @@
       "status": "protected",
       "code": 403
     },
-    "https://www.kyoto-u.ac.jp": {
+    "https://www.mitacs.ca": {
       "status": "ok",
       "code": 200
     },
-    "https://www.kaist.ac.kr": {
+    "https://www.lpi.usra.edu/lpiintern": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.kth.se": {
       "status": "ok",
       "code": 200
     },
@@ -616,15 +596,11 @@
       "status": "ok",
       "code": 200
     },
-    "https://en.westlake.edu.cn": {
+    "https://www.hku.hk": {
       "status": "ok",
       "code": 200
     },
-    "https://www.mongodb.com/careers/job/?gh_jid=8346144": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.mongodb.com/careers/job/?gh_jid=8346138": {
+    "https://www.inria.fr/en": {
       "status": "ok",
       "code": 200
     },
@@ -632,11 +608,23 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.mongodb.com/careers/job/?gh_jid=8301842": {
+    "https://www.mongodb.com/careers/job/?gh_jid=8267099": {
       "status": "ok",
       "code": 200
     },
-    "https://www.nims.go.jp/eng/": {
+    "https://www.mongodb.com/careers/job/?gh_jid=8346138": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.mongodb.com/careers/job/?gh_jid=8346144": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.mongodb.com/careers/job/?gh_jid=8258279": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.mongodb.com/careers/job/?gh_jid=8301842": {
       "status": "ok",
       "code": 200
     },
@@ -644,13 +632,21 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.ntu.edu.sg": {
+    "https://www.kaist.ac.kr": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting": {
       "status": "ok",
       "code": 200
     },
     "https://www.oecd.org/careers/internship-programme": {
       "status": "protected",
       "code": 403
+    },
+    "https://www.ntu.edu.sg": {
+      "status": "ok",
+      "code": 200
     },
     "https://www.mpg.de/en": {
       "status": "ok",
@@ -660,23 +656,27 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting": {
-      "status": "broken",
-      "code": 404
-    },
-    "https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424": {
-      "status": "protected",
-      "code": 403
-    },
-    "https://www.mongodb.com/careers/job/?gh_jid=8267099": {
+    "https://www.nims.go.jp/eng/": {
       "status": "ok",
       "code": 200
     },
-    "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283": {
+    "https://www.kyoto-u.ac.jp": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.ox.ac.uk": {
       "status": "protected",
       "code": 403
     },
-    "https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601": {
+    "https://www.csiro.au": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157": {
+      "status": "protected",
+      "code": 403
+    },
+    "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283": {
       "status": "protected",
       "code": 403
     },
@@ -684,15 +684,19 @@
       "status": "protected",
       "code": 403
     },
-    "https://www.outreachy.org": {
-      "status": "ok",
-      "code": 200
-    },
     "https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766": {
       "status": "protected",
       "code": 403
     },
-    "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157": {
+    "https://www.outreachy.org": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424": {
+      "status": "protected",
+      "code": 403
+    },
+    "https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601": {
       "status": "protected",
       "code": 403
     },
@@ -700,15 +704,15 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.turing.ac.uk/work-turing/studentships": {
-      "status": "protected",
-      "code": 403
-    },
     "https://www.undp.org/careers": {
       "status": "protected",
       "code": 403
     },
-    "https://www.nus.edu.sg": {
+    "https://www.turing.ac.uk/work-turing/studentships": {
+      "status": "protected",
+      "code": 403
+    },
+    "https://www.who.int/careers": {
       "status": "ok",
       "code": 200
     },
@@ -720,15 +724,15 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.who.int/careers": {
+    "https://www.wto.org/english/thewto_e/vacan_e/iypp_e.htm": {
       "status": "ok",
       "code": 200
     },
-    "https://www.ox.ac.uk": {
-      "status": "protected",
-      "code": 403
+    "https://www.nus.edu.sg": {
+      "status": "ok",
+      "code": 200
     },
-    "https://www.wto.org/english/thewto_e/vacan_e/iypp_e.htm": {
+    "https://riss.ri.cmu.edu": {
       "status": "ok",
       "code": 200
     },
@@ -736,7 +740,15 @@
       "status": "unreachable",
       "code": 0
     },
+    "https://www.whoi.edu/what-we-do/educate/undergraduate/summer-student-fellowship": {
+      "status": "broken",
+      "code": 404
+    },
     "https://www.s.u-tokyo.ac.jp/en/utrip": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.weizmann.ac.il": {
       "status": "ok",
       "code": 200
     },
@@ -744,21 +756,9 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.whoi.edu/what-we-do/educate/undergraduate/summer-student-fellowship": {
-      "status": "broken",
-      "code": 404
-    },
-    "https://www.mongodb.com/careers/job/?gh_jid=8258279": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.kth.se": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.weizmann.ac.il": {
-      "status": "ok",
-      "code": 200
+    "https://bioscience.ucla.edu": {
+      "status": "unreachable",
+      "code": 0
     },
     "https://www.mckinsey.com/careers/students": {
       "status": "unreachable",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:09:37Z",
+  "generated_at": "2026-12-05T19:54:38Z",
   "as_of_date": "2026-12-05",
   "total": 190,
   "paid_count": 189,
@@ -16,11 +16,11 @@
     "Private Tech & Quant": 112
   },
   "region_counts": {
-    "Europe": 72,
-    "UK": 16,
-    "North America": 65,
+    "Europe": 70,
+    "UK": 17,
+    "North America": 67,
     "Global / Remote": 16,
-    "Asia-Pacific": 21
+    "Asia-Pacific": 20
   },
   "domain_counts": {
     "AI, CS & Data": 137,
@@ -36,13 +36,13 @@
     "zero_visa_remote": 11
   },
   "link_health": {
-    "checked_at": "2026-12-05T06:09:37Z",
+    "checked_at": "2026-12-05T19:54:38Z",
     "total_urls": 189,
     "summary": {
-      "ok": 157,
-      "protected": 25,
-      "broken": 2,
-      "unreachable": 5
+      "ok": 158,
+      "protected": 24,
+      "broken": 1,
+      "unreachable": 6
     }
   },
   "visa_guide": [
@@ -1197,7 +1197,7 @@
       "cluster_tags": [
         "amgen"
       ],
-      "link_status": "ok",
+      "link_status": "unreachable",
       "degree_levels": [
         "UG"
       ],
@@ -3096,7 +3096,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "broken",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "PhD"
@@ -3552,8 +3552,8 @@
       "Program/Role": "Software Engineer, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "Asia-Pacific",
-      "Location": "Singapore",
+      "Region": "UK",
+      "Location": "London",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3561,7 +3561,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130883",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130867",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3598,8 +3598,8 @@
       "Program/Role": "Software Engineer, Intern (Summer)",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "Europe",
-      "Location": "San Francisco, Seattle, New York City",
+      "Region": "North America",
+      "Location": "Toronto",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3607,7 +3607,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8128745",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130805",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -5071,7 +5071,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Cloud Observability",
       "Region": "Europe",
-      "Location": "Madrid, Spain",
+      "Location": "Paris, France",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -5079,7 +5079,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-05)",
-      "Application Link": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+      "Application Link": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -5976,7 +5976,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -6864,8 +6864,8 @@
       "Program/Role": "Software Engineering Intern (Summer 2027)",
       "Category": "Private Tech & Quant",
       "Domain": "AI Data & ML Engineering",
-      "Region": "Europe",
-      "Location": "San Francisco, CA",
+      "Region": "North America",
+      "Location": "Doha, Qatar",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -6873,7 +6873,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-18)",
-      "Application Link": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
+      "Application Link": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
