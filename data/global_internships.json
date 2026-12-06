@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:19:08Z",
+  "generated_at": "2026-12-06T23:57:11Z",
   "as_of_date": "2026-12-06",
   "total": 190,
   "paid_count": 189,
@@ -16,11 +16,11 @@
     "Private Tech & Quant": 112
   },
   "region_counts": {
-    "Europe": 70,
-    "UK": 17,
-    "North America": 67,
+    "Europe": 72,
+    "UK": 16,
+    "North America": 65,
     "Global / Remote": 16,
-    "Asia-Pacific": 20
+    "Asia-Pacific": 21
   },
   "domain_counts": {
     "AI, CS & Data": 137,
@@ -36,12 +36,12 @@
     "zero_visa_remote": 11
   },
   "link_health": {
-    "checked_at": "2026-12-06T15:19:08Z",
+    "checked_at": "2026-12-06T23:57:11Z",
     "total_urls": 189,
     "summary": {
-      "ok": 160,
-      "protected": 21,
-      "broken": 2,
+      "ok": 159,
+      "protected": 23,
+      "broken": 1,
       "unreachable": 6
     }
   },
@@ -643,7 +643,7 @@
       "cluster_tags": [
         "cold_pi"
       ],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG"
       ],
@@ -1197,7 +1197,7 @@
       "cluster_tags": [
         "amgen"
       ],
-      "link_status": "ok",
+      "link_status": "unreachable",
       "degree_levels": [
         "UG"
       ],
@@ -3096,7 +3096,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "broken",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "PhD"
@@ -3184,8 +3184,8 @@
       "Program/Role": "Data Analyst, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "Europe",
-      "Location": "New York, Seattle, South San Francisco HQ",
+      "Region": "North America",
+      "Location": "Toronto",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3193,7 +3193,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8194291",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8194287",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3368,8 +3368,8 @@
       "Program/Role": "Master's Machine Learning Engineer, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "North America",
-      "Location": "Toronto",
+      "Region": "Europe",
+      "Location": "San Francisco, New York City, Seattle",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3377,7 +3377,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8333122",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8333074",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3460,8 +3460,8 @@
       "Program/Role": "PhD Machine Learning Engineer, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "North America",
-      "Location": "Toronto",
+      "Region": "Europe",
+      "Location": "San Francisco, New York City, Seattle",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3469,7 +3469,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8328664",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8328662",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3552,8 +3552,8 @@
       "Program/Role": "Software Engineer, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "UK",
-      "Location": "London",
+      "Region": "Asia-Pacific",
+      "Location": "Singapore",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3561,7 +3561,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130867",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130883",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3598,8 +3598,8 @@
       "Program/Role": "Software Engineer, Intern (Summer)",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "North America",
-      "Location": "Toronto",
+      "Region": "Europe",
+      "Location": "San Francisco, Seattle, New York City",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3607,7 +3607,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8130805",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8128745",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -5286,7 +5286,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5746,7 +5746,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
