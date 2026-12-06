@@ -18,7 +18,7 @@
 An **auto-updating international internships & research fellowships hub** spanning **Top Global Universities** (CERN, ETH Zurich, EPFL, Mitacs Canada, OIST Japan, Max Planck, Caltech, Amgen Scholars, UTokyo, NUS/NTU, Oxford/Cambridge), **UN & Top NGOs** (UNDP, UN Women, World Bank, IMF, WHO, ADB, OECD, WTO, Wikimedia, Mozilla, CZI, Amnesty, HRW, WWF, MSF), **Global Governments** (EU Blue Book, European Parliament Schuman, ESA Space, NASA I², METI Japan, Alan Turing Institute UK), and **Private Tech / Quant / Frontier AI** (`Global_Internships.csv` + live ATS boards synced every 6 hours).
 
 <!-- LIVE_STATS:START -->
-_Last auto-sync: `2026-12-05T19:54:38Z` • **190 Global Opportunities** • **31 Fully Funded (Flights+Housing)** • **189 Paid**_
+_Last auto-sync: `2026-12-06T05:55:43Z` • **190 Global Opportunities** • **31 Fully Funded (Flights+Housing)** • **189 Paid**_
 <!-- LIVE_STATS:END -->
 
 ---
