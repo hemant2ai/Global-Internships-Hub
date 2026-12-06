@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:55:43Z",
+  "generated_at": "2026-12-06T15:19:08Z",
   "as_of_date": "2026-12-06",
   "total": 190,
   "paid_count": 189,
@@ -36,11 +36,11 @@
     "zero_visa_remote": 11
   },
   "link_health": {
-    "checked_at": "2026-12-06T05:55:43Z",
+    "checked_at": "2026-12-06T15:19:08Z",
     "total_urls": 189,
     "summary": {
-      "ok": 156,
-      "protected": 25,
+      "ok": 160,
+      "protected": 21,
       "broken": 2,
       "unreachable": 6
     }
@@ -5240,7 +5240,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5286,7 +5286,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "unreachable",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5700,7 +5700,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5746,7 +5746,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5976,7 +5976,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -6022,7 +6022,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
