@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:10:28Z",
+  "generated_at": "2026-12-12T21:37:17Z",
   "as_of_date": "2026-12-12",
   "total": 178,
   "paid_count": 177,
@@ -36,13 +36,13 @@
     "zero_visa_remote": 9
   },
   "link_health": {
-    "checked_at": "2026-12-12T05:10:28Z",
+    "checked_at": "2026-12-12T21:37:17Z",
     "total_urls": 177,
     "summary": {
-      "ok": 144,
-      "protected": 24,
-      "broken": 1,
-      "unreachable": 8
+      "ok": 143,
+      "protected": 27,
+      "broken": 2,
+      "unreachable": 5
     }
   },
   "visa_guide": [
@@ -1197,7 +1197,7 @@
       "cluster_tags": [
         "amgen"
       ],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG"
       ],
@@ -3096,7 +3096,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "broken",
       "degree_levels": [
         "UG",
         "PhD"
@@ -3460,8 +3460,8 @@
       "Program/Role": "PhD Machine Learning Engineer, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "Europe",
-      "Location": "San Francisco, New York City, Seattle",
+      "Region": "North America",
+      "Location": "Toronto",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3469,7 +3469,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-19)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8328662",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8328664",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -4979,7 +4979,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Cloud Observability",
       "Region": "Europe",
-      "Location": "Madrid, Spain",
+      "Location": "Paris, France",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -4987,7 +4987,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-12-11)",
-      "Application Link": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+      "Application Link": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -5102,7 +5102,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5148,7 +5148,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5562,7 +5562,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5838,7 +5838,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5884,7 +5884,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5952,7 +5952,7 @@
       "Open Window": "Live Opening",
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
-      "Perks": "Live Global ATS Opening (Updated 2026-11-25)",
+      "Perks": "Live Global ATS Opening (Updated 2026-12-12)",
       "Application Link": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
       "Status": "Rolling",
       "Source": "Greenhouse",
@@ -6726,8 +6726,8 @@
       "Program/Role": "Software Engineering Intern (Summer 2027)",
       "Category": "Private Tech & Quant",
       "Domain": "AI Data & ML Engineering",
-      "Region": "North America",
-      "Location": "Doha, Qatar",
+      "Region": "Europe",
+      "Location": "San Francisco, CA",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -6735,7 +6735,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-11-18)",
-      "Application Link": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
+      "Application Link": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
