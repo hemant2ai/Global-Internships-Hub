@@ -18,7 +18,7 @@
 An **auto-updating international internships & research fellowships hub** spanning **Top Global Universities** (CERN, ETH Zurich, EPFL, Mitacs Canada, OIST Japan, Max Planck, Caltech, Amgen Scholars, UTokyo, NUS/NTU, Oxford/Cambridge), **UN & Top NGOs** (UNDP, UN Women, World Bank, IMF, WHO, ADB, OECD, WTO, Wikimedia, Mozilla, CZI, Amnesty, HRW, WWF, MSF), **Global Governments** (EU Blue Book, European Parliament Schuman, ESA Space, NASA I², METI Japan, Alan Turing Institute UK), and **Private Tech / Quant / Frontier AI** (`Global_Internships.csv` + live ATS boards synced every 6 hours).
 
 <!-- LIVE_STATS:START -->
-_Last auto-sync: `2026-12-17T04:44:42Z` • **168 Global Opportunities** • **31 Fully Funded (Flights+Housing)** • **167 Paid**_
+_Last auto-sync: `2026-12-17T12:25:56Z` • **169 Global Opportunities** • **31 Fully Funded (Flights+Housing)** • **168 Paid**_
 <!-- LIVE_STATS:END -->
 
 ---
@@ -31,7 +31,7 @@ _Last auto-sync: `2026-12-17T04:44:42Z` • **168 Global Opportunities** • **3
 | **Top Universities & Labs** | 50 | CERN, ETH Zurich, EPFL, INSAIT, CISPA, Aalto, DESY, INRIA, Max Planck, ISTA, CMU RISS, Caltech, WHOI, LPI, Mitacs, KAUST, MBZUAI, OIST, NII, UTokyo, Kyoto, A*STAR SIPGA, NUS/NTU, CUHK/HKUST/HKU, Westlake, Tsinghua, Amgen Scholars |
 | **UN & Top NGOs** | 14 | UNDP, UN Women, World Bank, IMF, WHO, ADB, OECD, WTO, Amnesty, HRW, WWF, Gates Foundation, MSF |
 | **Global Govts & Agencies** | 6 | EU Blue Book, European Parliament Schuman, ESA Space, NASA I², METI Japan, Alan Turing Institute UK |
-| **Private Tech & Quant** | 98 | Google, Microsoft, NVIDIA, Jane Street, Citadel, McKinsey/BCG, Goldman, GSoC/LFX/Outreachy + Live ATS Feeds |
+| **Private Tech & Quant** | 99 | Google, Microsoft, NVIDIA, Jane Street, Citadel, McKinsey/BCG, Goldman, GSoC/LFX/Outreachy + Live ATS Feeds |
 <!-- CATEGORY_BREAKDOWN:END -->
 
 ---
@@ -154,11 +154,11 @@ Read the 5-step international applicant guide in **[TUTORIAL.md](TUTORIAL.md)**.
 | `Private Tech & Quant` | **Stripe** | Data Analyst, Intern | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://stripe.com/jobs/search?gh_jid=8194291) |
 | `Private Tech & Quant` | **Stripe** | Financial Data Analyst Intern, Technical Operations | Asia-Pacific | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://stripe.com/jobs/search?gh_jid=8186442) |
 | `Private Tech & Quant` | **Stripe** | High School Internship, Software Engineering (Summer 2027) | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://stripe.com/jobs/search?gh_jid=8241260) |
-| `Private Tech & Quant` | **Stripe** | Master's Machine Learning Engineer, Intern | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://stripe.com/jobs/search?gh_jid=8333122) |
+| `Private Tech & Quant` | **Stripe** | Master's Machine Learning Engineer, Intern | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://stripe.com/jobs/search?gh_jid=8333074) |
 | `Private Tech & Quant` | **Stripe** | PhD Data Scientist, Intern | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://stripe.com/jobs/search?gh_jid=8194285) |
 | `Private Tech & Quant` | **Stripe** | PhD Machine Learning Engineer, Intern | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://stripe.com/jobs/search?gh_jid=8328662) |
 | `Private Tech & Quant` | **Stripe** | Product Design Intern | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://stripe.com/jobs/search?gh_jid=8332681) |
-| `Private Tech & Quant` | **Stripe** | Software Engineer, Intern | Asia-Pacific | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://stripe.com/jobs/search?gh_jid=8130883) |
+| `Private Tech & Quant` | **Stripe** | Software Engineer, Intern | UK | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://stripe.com/jobs/search?gh_jid=8130867) |
 | `Private Tech & Quant` | **Stripe** | Software Engineer, Intern (Summer) | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://stripe.com/jobs/search?gh_jid=8128745) |
 | `Private Tech & Quant` | **Stripe** | Software Engineer, Intern (Summer or Winter) | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://stripe.com/jobs/search?gh_jid=8097801) |
 | `Private Tech & Quant` | **Databricks** | Data Science Intern (2027 Start) | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002) |
@@ -213,7 +213,6 @@ Read the 5-step international applicant guide in **[TUTORIAL.md](TUTORIAL.md)**.
 | `Private Tech & Quant` | **Rubrik** | Product Growth Intern (MBA), Summer 2027 | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424) |
 | `Private Tech & Quant` | **Rubrik** | Product Management Intern | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
 | `Private Tech & Quant` | **Rubrik** | Sales Engineering Intern (London), Summer 2027 | UK | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://www.rubrik.com/company/careers/departments/job.8351223?gh_jid=8351223) |
-| `Private Tech & Quant` | **Rubrik** | Software Engineer (UI) - Winter Intern | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) |
 | `Private Tech & Quant` | **Scale AI** | Finance Fellow - Human Frontier Collective | UK | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://job-boards.greenhouse.io/scaleai/jobs/4565836005) |
 | `Private Tech & Quant` | **Scale AI** | Legal Fellow - Human Frontier Collective | UK | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://job-boards.greenhouse.io/scaleai/jobs/4565834005) |
 | `Private Tech & Quant` | **Scale AI** | Machine Learning Fellow - Human Frontier Collective | UK | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://job-boards.greenhouse.io/scaleai/jobs/4660340005) |
@@ -230,17 +229,19 @@ Read the 5-step international applicant guide in **[TUTORIAL.md](TUTORIAL.md)**.
 | `Private Tech & Quant` | **Perplexity** | Internship - Search Machine Learning Engineer | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2) |
 | `Private Tech & Quant` | **Perplexity** | Internship - Search Backend Infra Engineer | Europe | No Visa Needed (Remote) | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92) |
 | `UN & Top NGOs` | **OECD (Live Roles)** | Internship Programme | Europe | Check Regional Sponsorship / Campus Track | Paid (OECD Paris Stipend Scale) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/OECD/744000159414159) |
+| `Private Tech & Quant` | **Bosch Global** | [Internship] Digital Engagement & Operations Assistant Intern | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167642602) |
+| `Private Tech & Quant` | **Bosch Global** | Undergraduate Placement Year 2027 – Customer Logistics Internship | UK | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167624239) |
+| `Private Tech & Quant` | **Bosch Global** | Internship for Batch 2027 (Open for Voluntary Internships) | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167622126) |
+| `Private Tech & Quant` | **Bosch Global** | AI-Native Software Engineering Intern | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167596321) |
+| `Private Tech & Quant` | **Bosch Global** | Intern, Workshop Network Development & Digital Excellence | Asia-Pacific | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167591909) |
 | `Private Tech & Quant` | **Bosch Global** | Administration and Recruitment Support Internship | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167462299) |
 | `Private Tech & Quant` | **Bosch Global** | Project management trainee | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167431815) |
 | `Private Tech & Quant` | **Bosch Global** | Junior Managers Program (Trainee) - Start your Leadership Journey in Sales Industrial Technology | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167388819) |
-| `Private Tech & Quant` | **Bosch Global** | Undergraduate Placement Year 2026 to 2027 – Customer Logistics Internship | UK | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167386409) |
 | `Private Tech & Quant` | **Bosch Global** | [Bosch HcP - Internship] Quality Intern - BQMS | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167369704) |
 | `Private Tech & Quant` | **Bosch Global** | Tax Admin Intern (VAT) | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167369139) |
 | `Private Tech & Quant` | **Bosch Global** | Hardware Internship for High-Performance Computing Platform (3–6 Months) | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167365129) |
 | `Private Tech & Quant` | **Bosch Global** | Sales Data Analyst Intern | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167364609) |
 | `Private Tech & Quant` | **Bosch Global** | [Bosch HcP - Internship] Project and Calibration Intern | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167354689) |
-| `Private Tech & Quant` | **Bosch Global** | Extracurricular Internship \| Learning Services – Course Administration & Event Management (f/m/div.) | North America | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167207569) |
-| `Private Tech & Quant` | **Bosch Global** | Junior Managers Program (Trainee) - Start your Leadership Journey in Corporate Research | Europe | Check Regional Sponsorship / Campus Track | Paid (Company Standard) | `Rolling` | [Portal](https://jobs.smartrecruiters.com/BoschGroup/744000167204014) |
 <!-- LIVE_TABLE:END -->
 ---
 
