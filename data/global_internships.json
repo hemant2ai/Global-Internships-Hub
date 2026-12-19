@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T21:37:46Z",
-  "as_of_date": "2026-12-18",
+  "generated_at": "2026-12-19T03:56:59Z",
+  "as_of_date": "2026-12-19",
   "total": 175,
   "paid_count": 174,
   "fully_funded_count": 31,
@@ -16,9 +16,9 @@
     "Private Tech & Quant": 105
   },
   "region_counts": {
-    "Europe": 62,
+    "Europe": 63,
     "UK": 15,
-    "North America": 63,
+    "North America": 62,
     "Global / Remote": 16,
     "Asia-Pacific": 19
   },
@@ -36,13 +36,13 @@
     "zero_visa_remote": 9
   },
   "link_health": {
-    "checked_at": "2026-12-18T21:37:46Z",
+    "checked_at": "2026-12-19T03:56:59Z",
     "total_urls": 174,
     "summary": {
-      "ok": 141,
-      "protected": 25,
+      "ok": 145,
+      "protected": 22,
       "broken": 1,
-      "unreachable": 7
+      "unreachable": 6
     }
   },
   "visa_guide": [
@@ -1197,7 +1197,7 @@
       "cluster_tags": [
         "amgen"
       ],
-      "link_status": "unreachable",
+      "link_status": "ok",
       "degree_levels": [
         "UG"
       ],
@@ -3184,8 +3184,8 @@
       "Program/Role": "Data Analyst, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "North America",
-      "Location": "Toronto",
+      "Region": "Europe",
+      "Location": "New York, Seattle, South San Francisco HQ",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3193,7 +3193,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-12-15)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8194287",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8194291",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3414,8 +3414,8 @@
       "Program/Role": "PhD Data Scientist, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "Europe",
-      "Location": "New York, Seattle, South San Francisco HQ",
+      "Region": "North America",
+      "Location": "Toronto",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3423,7 +3423,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-12-15)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8194283",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8194285",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3506,8 +3506,8 @@
       "Program/Role": "Product Design Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "North America",
-      "Location": "Toronto",
+      "Region": "Europe",
+      "Location": "San Francisco, Seattle, New York City",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3515,7 +3515,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-12-15)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8332683",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8332681",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -4515,6 +4515,52 @@
     },
     {
       "Organization": "Cloudflare",
+      "Program/Role": "Intern Program Manager (12 month contract)",
+      "Category": "Private Tech & Quant",
+      "Domain": "Edge Cloud & Security",
+      "Region": "North America",
+      "Location": "Hybrid",
+      "Mode": "Hybrid",
+      "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
+      "Eligibility": "UG / Masters / PhD Students Globally",
+      "Open Window": "Live Opening",
+      "Deadline": "Rolling",
+      "Funding/Stipend": "Paid (Company Standard)",
+      "Perks": "Live Global ATS Opening (Updated 2026-12-18)",
+      "Application Link": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
+      "Status": "Rolling",
+      "Source": "Greenhouse",
+      "open_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "is_paid": true,
+      "is_fully_funded": false,
+      "housing_included": false,
+      "airfare_covered": false,
+      "lor_estimate": "0 (CV / PRs)",
+      "cluster_tags": [],
+      "link_status": "ok",
+      "degree_levels": [
+        "UG",
+        "Masters",
+        "PhD"
+      ],
+      "domain_group": "AI, CS & Data",
+      "no_ielts_friendly": false
+    },
+    {
+      "Organization": "Cloudflare",
       "Program/Role": "People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)",
       "Category": "Private Tech & Quant",
       "Domain": "Edge Cloud & Security",
@@ -4841,7 +4887,7 @@
       "Category": "Private Tech & Quant",
       "Domain": "Cloud Observability",
       "Region": "North America",
-      "Location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+      "Location": "New York, New York, USA",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -4849,7 +4895,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-12-17)",
-      "Application Link": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
+      "Application Link": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -5378,7 +5424,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5792,7 +5838,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "protected",
+      "link_status": "ok",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5845,52 +5891,6 @@
         "PhD"
       ],
       "domain_group": "Engineering & Interdisciplinary",
-      "no_ielts_friendly": false
-    },
-    {
-      "Organization": "Rubrik",
-      "Program/Role": "Product Growth Intern (MBA), Summer 2027",
-      "Category": "Private Tech & Quant",
-      "Domain": "Zero-Trust Cloud Security",
-      "Region": "North America",
-      "Location": "Palo Alto, CA",
-      "Mode": "Onsite",
-      "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
-      "Eligibility": "UG / Masters / PhD Students Globally",
-      "Open Window": "Live Opening",
-      "Deadline": "Rolling",
-      "Funding/Stipend": "Paid (Company Standard)",
-      "Perks": "Live Global ATS Opening (Updated 2026-12-14)",
-      "Application Link": "https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424",
-      "Status": "Rolling",
-      "Source": "Greenhouse",
-      "open_months": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "is_paid": true,
-      "is_fully_funded": false,
-      "housing_included": false,
-      "airfare_covered": false,
-      "lor_estimate": "0 (CV / PRs)",
-      "cluster_tags": [],
-      "link_status": "protected",
-      "degree_levels": [
-        "UG",
-        "Masters",
-        "PhD"
-      ],
-      "domain_group": "AI, CS & Data",
       "no_ielts_friendly": false
     },
     {
