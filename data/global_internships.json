@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:56:59Z",
+  "generated_at": "2026-12-19T11:31:03Z",
   "as_of_date": "2026-12-19",
   "total": 175,
   "paid_count": 174,
@@ -16,9 +16,9 @@
     "Private Tech & Quant": 105
   },
   "region_counts": {
-    "Europe": 63,
+    "Europe": 61,
     "UK": 15,
-    "North America": 62,
+    "North America": 64,
     "Global / Remote": 16,
     "Asia-Pacific": 19
   },
@@ -36,11 +36,11 @@
     "zero_visa_remote": 9
   },
   "link_health": {
-    "checked_at": "2026-12-19T03:56:59Z",
+    "checked_at": "2026-12-19T11:31:03Z",
     "total_urls": 174,
     "summary": {
-      "ok": 145,
-      "protected": 22,
+      "ok": 143,
+      "protected": 24,
       "broken": 1,
       "unreachable": 6
     }
@@ -3184,8 +3184,8 @@
       "Program/Role": "Data Analyst, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "Europe",
-      "Location": "New York, Seattle, South San Francisco HQ",
+      "Region": "North America",
+      "Location": "Toronto",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3193,7 +3193,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-12-15)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8194291",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8194287",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -3368,8 +3368,8 @@
       "Program/Role": "Master's Machine Learning Engineer, Intern",
       "Category": "Private Tech & Quant",
       "Domain": "Fintech / Distributed Systems",
-      "Region": "Europe",
-      "Location": "San Francisco, New York City, Seattle",
+      "Region": "North America",
+      "Location": "Toronto",
       "Mode": "Onsite",
       "Visa/Citizenship Rule": "Check Regional Sponsorship / Campus Track",
       "Eligibility": "UG / Masters / PhD Students Globally",
@@ -3377,7 +3377,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-12-15)",
-      "Application Link": "https://stripe.com/jobs/search?gh_jid=8333074",
+      "Application Link": "https://stripe.com/jobs/search?gh_jid=8333122",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -4527,7 +4527,7 @@
       "Deadline": "Rolling",
       "Funding/Stipend": "Paid (Company Standard)",
       "Perks": "Live Global ATS Opening (Updated 2026-12-18)",
-      "Application Link": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
+      "Application Link": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
       "Status": "Rolling",
       "Source": "Greenhouse",
       "open_months": [
@@ -5700,7 +5700,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
@@ -5838,7 +5838,7 @@
       "airfare_covered": false,
       "lor_estimate": "0 (CV / PRs)",
       "cluster_tags": [],
-      "link_status": "ok",
+      "link_status": "protected",
       "degree_levels": [
         "UG",
         "Masters",
